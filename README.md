@@ -76,7 +76,7 @@ The textbook pages open inside the app, with the lines past questions came from 
 That licence sets conditions, so please keep to them:
 
 - **Not commercial.** No fees, subscriptions or advertising on anything that shows these pages.
-- **Unchanged.** The pictures are the full pages. The highlights are drawn over them by the app and are not part of the pictures.
+- **Unchanged.** The pictures are the full pages, and `text.json` beside them holds the same words for reading aloud. The highlights are drawn over them by the app and are not part of the pictures.
 - **Credited.** The credit under the pages has to stay.
 
 The same books on ncert.nic.in are marked "not to be republished" and do not carry this licence. Never commit or host those files.
@@ -181,6 +181,7 @@ Use it to decide what to study first, not what to skip.
 | `neet/mail.py`, `neet/weak.json` | Email codes, and the words a password may not lean on |
 | `neet/admin.py` | Visit counts and the owner's figures |
 | `neet/pages.py`, `public/ncert/` | The textbook page pictures and the program that makes them |
+| `neet/speech.py` | Writes the words of each page, in reading order, so Reading mode can say them |
 | `neet/ncert.py`, `neet/study.py` | Links to the NCERT books, focus map and revision list |
 | `neet/ingest.py`, `neet/classify.py`, `neet/keys.py` | Builds and labels the question data |
 | `neet/backtest.py`, `neet/freeze.py` | Accuracy test and sealed predictions |

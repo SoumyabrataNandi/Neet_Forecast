@@ -1,0 +1,1 @@
+import{i as e,n as t,s as n}from"./prefs-7v7SXZt7.js";var r=n(`#top`);t(),addEventListener(`scroll`,()=>r?.classList.toggle(`scrolled`,scrollY>8),{passive:!0}),e(`[data-in]`).length&&fetch(`/api/auth/me`).then(e=>e.json()).then(t=>{(t.user||!t.accounts)&&(e(`[data-in]`).forEach(e=>{e.hidden=!1}),e(`[data-out]`).forEach(e=>{e.hidden=!0}))}).catch(()=>{});

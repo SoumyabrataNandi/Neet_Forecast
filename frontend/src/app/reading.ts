@@ -1,8 +1,9 @@
-/** Reading mode for textbook chapters and revision notes: everything but the pages steps aside. */
+/** Reading mode for textbook chapters and revision notes: everything but the pages steps aside, and the browser reads them aloud. */
 import { $, all, hit, maybe, readJson, writeJson } from "../lib/dom";
 import { swap } from "../lib/motion";
 import { borrowLook } from "../lib/prefs";
 import { meta, st, toast, view } from "./core";
+import { listen, player, playerKey, unlock } from "./speak";
 
 const TONES = { white: "White", warm: "Warm", night: "Night" } as const;
 type Tone = keyof typeof TONES;
@@ -17,7 +18,7 @@ const pieces = (): HTMLElement[] => all(place() === "book" ? ".pages figure" : "
 
 const knob = '<i class="knob" aria-hidden="true"></i>';
 /** The switch that sections put on their page. */
-export const readSwitch = (): string => `<button type="button" class="btn small switch read-switch" role="switch" aria-checked="${now.on}" data-read data-tip="Shows only the pages. Press R to switch it on or off.">Reading mode ${knob}</button>`;
+export const readSwitch = (): string => `<button type="button" class="btn small switch read-switch" role="switch" aria-checked="${now.on}" data-read data-tip="Shows only the pages and reads them aloud. Press R to switch it on or off.">Reading mode ${knob}</button>`;
 
 const bar = document.createElement("div");
 bar.className = "read-bar"; bar.hidden = true; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Reading mode");
@@ -44,7 +45,7 @@ export function showReading(): void {
   if (on) { root.dataset.reading = place()!; root.dataset.readMarks = now.marks ? "on" : "off"; } else { delete root.dataset.reading; delete root.dataset.readMarks; }
   borrowLook(on ? (now.tone === "white" ? { mode: "light" } : { theme: "paper", mode: now.tone === "warm" ? "light" : "dark" }) : null);
   root.toggleAttribute("data-night", on && now.tone === "night");
-  bar.hidden = !on; all(".read-switch", view).forEach(b => b.setAttribute("aria-checked", String(now.on)));
+  bar.hidden = !on; player(on && !(place() === "book" && meta.viewer !== "image")); all(".read-switch", view).forEach(b => b.setAttribute("aria-checked", String(now.on)));
   if (!on) return;
   $(".read-where strong", bar).textContent = place() === "book" ? maybe(".reader h2", view)?.textContent ?? "" : "Revision notes";
   all("[data-tone]", bar).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tone === now.tone)));
@@ -57,10 +58,10 @@ const save = (): void => writeJson("neet:reading", now);
 function toggle(): void {
   if (!place()) return;
   const el = pieces().find(p => p.getBoundingClientRect().bottom > 120), top = Math.min(el?.getBoundingClientRect().top ?? 0, innerWidth > 760 ? 86 : 126); // clear of the bar
-  now.on = !now.on; save();
+  now.on = !now.on; save(); if (now.on) unlock();
   void swap(() => { showReading(); if (el) scrollBy({ top: el.getBoundingClientRect().top - top, behavior: "instant" }); where(); }, "set")
-    .then(() => (now.on ? maybe("#read-exit") : maybe(".read-switch", view))?.focus({ preventScroll: true }));
-  toast(now.on ? "Reading mode on. Press Esc to leave" : "Reading mode off");
+    .then(() => { (now.on ? maybe("#listen") ?? maybe("#read-exit") : maybe(".read-switch", view))?.focus({ preventScroll: true }); if (now.on && !maybe(".player")?.hidden) void listen(); });
+  toast(now.on ? "Reading aloud. Press any line to jump to it" : "Reading mode off");
 }
 document.addEventListener("click", e => { if (hit(e, "[data-read]")) toggle(); });
 bar.addEventListener("click", e => {
@@ -71,5 +72,6 @@ bar.addEventListener("click", e => {
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open], #theme-panel:not([hidden])")) return;
   if (e.target instanceof HTMLElement && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))) return;
+  if (active() && playerKey(e)) { e.preventDefault(); return; }
   if (e.key.toLowerCase() === "r" || (e.key === "Escape" && active())) { e.preventDefault(); toggle(); }
 });

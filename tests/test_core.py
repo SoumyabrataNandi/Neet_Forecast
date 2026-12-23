@@ -1,3 +1,4 @@
+import json
 import os
 import random
 import pytest
@@ -193,7 +194,11 @@ def test_every_textbook_page_is_stored_with_an_open_licence():
     assert set(x) == set(books) and len(x) == 79
     for f, c in x.items():
         assert c["licence"] in pages.ALLOWED and c["url"].startswith("https://obj.diksha.gov.in/")
-        assert {p.name for p in (pages.OUT / f).iterdir()} == {f"{i}.webp" for i in range(len(c["pages"]))}
+        assert {p.name for p in (pages.OUT / f).iterdir()} == {f"{i}.webp" for i in range(len(c["pages"]))} | {"text.json"}
+        said = json.loads((pages.OUT / f / "text.json").read_text(encoding="utf8")); assert len(said) == len(c["pages"]) and sum(map(len, said)) > 60
+        for text, boxes in (s for p in said for s in p):
+            assert text and len(text) < 270 and boxes and all(x >= 0 and y >= 0 and w > 0 and x + w <= 100.5 and y + h <= 100.5 for x, y, w, h in boxes), (f, text)
+            assert "reprint 20" not in text.lower() and "republished" not in text
     assert [f for f, c in x.items() if c["licence"] == "CC BY-ND 4.0"] == ["leph204"]        # the page viewer names this licence
     lost = sum(v is None for c in x.values() for v in c["moved"].values()); assert lost < 60
     for f in books:
