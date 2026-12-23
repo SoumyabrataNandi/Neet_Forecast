@@ -1,0 +1,5 @@
+{
+  "words": ["password", "passwort", "passcode", "qwertyuiop", "qwerty", "asdfghjkl", "asdfgh", "zxcvbnm", "zxcvbn", "iloveyou", "welcome", "letmein", "admin", "administrator", "login", "secret", "student", "teacher", "doctor", "medical", "mbbs", "aiims", "neetforecast", "neet", "forecast", "exam", "india", "bharat", "cricket", "krishna", "ganesh", "football", "pokemon", "sunshine", "princess", "monkey", "dragon", "superman", "batman", "master", "test", "user", "pass", "hello"],
+  "runs": ["abcdefghijklmnopqrstuvwxyz", "zyxwvutsrqponmlkjihgfedcba", "01234567890", "09876543210", "qwertyuiop", "poiuytrewq", "asdfghjkl", "lkjhgfdsa", "zxcvbnm", "mnbvcxz", "1qaz2wsx3edc"],
+  "swaps": {"@": "a", "4": "a", "3": "e", "1": "i", "!": "i", "0": "o", "5": "s", "$": "s", "7": "t"}
+}

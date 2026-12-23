@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="berry" data-mode="light" data-scale="md">
+<head>
+<!-- head -->
+<title>Confirm your email · NEET Forecast</title>
+<meta name="description" content="Enter the code we sent you.">
+<meta name="robots" content="noindex">
+</head>
+<body class="site auth-body">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top site-top" id="top">
+  <a class="brand" href="/" aria-label="NEET Forecast home"><!-- mark --><span class="brand-text"><span class="brand-name"><strong>NEET</strong> Forecast</span></span></a>
+  
+  <div class="site-actions"><!-- mode --></div>
+</header>
+
+<main id="main" class="auth" tabindex="-1">
+  <aside class="auth-side" aria-hidden="true"><canvas id="sky"></canvas><p>180 questions.<br>Know which page to read next.</p></aside>
+  <section class="auth-card">
+    <h1>Check your email</h1><p class="sub">We sent a code to <b data-email>your address</b>. It works for 15 minutes. Look in spam too.</p>
+    <form id="verify" novalidate><p class="msg form-msg" id="form-err" role="alert"></p><div class="f"><label for="code">Six-digit code</label><input class="code" id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="6" required aria-describedby="code-err"><p class="msg" id="code-err"></p></div><button class="primary big" type="submit">Confirm email</button></form>
+    <p class="alt"><button type="button" class="linkish" id="resend">Send a new code</button> <span class="hint" id="resend-note" role="status"></span></p>
+    <p class="alt">Wrong address? <a href="/signup" data-keep>Start again</a></p>
+  </section>
+</main>
+<!-- footer -->
+<script type="module" src="/src/auth.ts"></script>
+</body>
+</html>

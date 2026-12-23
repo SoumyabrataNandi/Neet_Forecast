@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="128" height="128" role="img" aria-label="NEET Forecast logo">
+  <defs>
+    <linearGradient id="nf-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c2185b"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="nf-glow" cx="30" cy="10" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-bg)"/>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-glow)"/>
+  <rect x="2.25" y="2.25" width="35.5" height="35.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Subtle OMR sheet motif -->
+  <circle cx="10.5" cy="11" r="2.1" fill="none" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1.4"/>
+  <circle cx="17" cy="11" r="2.1" fill="#ffffff" fill-opacity="0.48"/>
+  <circle cx="10.5" cy="17.5" r="2.1" fill="#ffffff" fill-opacity="0.34"/>
+  <!-- Forecast vertical guide under peak -->
+  <line x1="29.5" y1="16.5" x2="29.5" y2="30" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
+  <!-- Medical pulse to rising forecast trajectory -->
+  <path d="M 7.5 26.5 L 12 26.5 L 15 19.5 L 18.8 30 L 23.2 17 L 28.8 11.8" fill="none" stroke="#ffffff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Peak OMR beacon -->
+  <circle cx="29.5" cy="11" r="6" fill="#ffffff" fill-opacity="0.2"/>
+  <circle cx="29.5" cy="11" r="3.6" fill="#ffffff"/>
+  <circle cx="29.5" cy="11" r="1.5" fill="#7e22ce"/>
+</svg>

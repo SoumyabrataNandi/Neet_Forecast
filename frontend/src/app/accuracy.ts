@@ -1,0 +1,42 @@
+import { $, all, esc, pct } from "../lib/dom";
+import { calm, reveal } from "../lib/motion";
+import type { Backtest, YearResult } from "../lib/types";
+import { color, get, meta, SUBJECTS, view, type Draw } from "./core";
+
+const PAPERS: Record<string, string> = { 2025: "Real paper of 4 May 2025", 2026: "Official re-exam of 21 June 2026" };
+
+export async function accuracy(): Promise<Draw> {
+  const b = await get<Backtest>("/api/backtest");
+  return () => {
+    const Y = Object.entries(b.years), first = Y[0], last = Y[1]; if (!first || !last) return;
+    const names = Object.keys(first[1].baselines);
+    const cmp = (r: YearResult): string => ([["This forecast", r.topic, true], ["Improved version†", r.improved.topic, false], ...names.map(n => [n, r.baselines[n]?.topic ?? 0, false] as const), ["Perfect forecast*", r.ceiling_topic, false]] as [string, number, boolean][]).map(([n, v, me]) => `<span>${n}</span><span class="t ${me ? "me" : ""}"><i style="--w:${v}"></i></span><b>${pct(v)}</b>`).join("");
+    const avg = (f: (r: Backtest["rolling"][number]) => number): number => b.rolling.reduce((s, r) => s + f(r), 0) / b.rolling.length;
+    const dumb = (r: YearResult): string => SUBJECTS.map(s => {
+      const cs = r.chapters.filter(c => c.subject === s), m = 10; const X = (v: number): number => 2 + v / m * 96;
+      const ticks = [0, 2, 4, 6, 8, 10].map(t => `<line x1="${X(t)}%" x2="${X(t)}%" y1="6" y2="20" stroke="var(--line)" stroke-dasharray="2 2"/>`).join("");
+      return `<div class="dumb-card"><h3><i class="sw" style="background:${color(s)}"></i>${s}</h3>${cs.sort((a, z) => z.actual - a.actual || z.predicted - a.predicted).map(c => `<div class="dr" tabindex="0" data-tip="${esc(c.name)}: predicted ${c.predicted}, actual ${c.actual}"><span>${esc(c.name)}</span><svg role="img" aria-label="Predicted ${c.predicted}, actual ${c.actual}">${ticks}<line x1="${X(0)}%" x2="${X(m)}%" y1="13" y2="13" stroke="var(--line)"/><line x1="${X(c.predicted)}%" x2="${X(c.actual)}%" y1="13" y2="13" stroke="var(--line-strong)" stroke-width="2"/><circle cx="${X(c.actual)}%" cy="13" r="6" fill="${color(s)}" stroke="var(--surface)" stroke-width="2"/><circle cx="${X(c.predicted)}%" cy="13" r="${c.predicted === c.actual ? 9 : 5}" fill="none" stroke="var(--ink)" stroke-width="2"/></svg></div>`).join("")}</div>`;
+    }).join("");
+    view.innerHTML = `
+    <nav class="acc-nav" aria-label="Jump to section">
+      <a href="#acc-sealed">Sealed test</a><a href="#acc-subject">By subject</a><a href="#acc-chapter">By chapter</a><a href="#acc-cal">Calibration</a><a href="#acc-history">Earlier years</a><a href="#acc-limits">Limitations</a>
+    </nav>
+    <section class="block" id="acc-sealed"><h2>The sealed test</h2><p>A topic match means the real paper asked a question on a topic the forecast had given a slot to, counted one for one. “Structure of the nephron” and “RAAS” are different topics, so this is stricter than matching a chapter.</p>
+      <div class="verdict">${Y.map(([y, r]) => `<div class="sheet"><div class="sheet-head"><div><h3>NEET ${y}</h3><p>${PAPERS[y] ?? ""}</p></div><span class="pill med">Sealed test</span></div><dl class="stats"><div><dt>matched by chapter</dt><dd>${pct(r.chapter)}</dd></div><div><dt>matched by topic</dt><dd>${pct(r.topic)}</dd></div><div><dt>of ${r.literal.checked} questions word for word</dt><dd>${r.literal.near_identical}</dd></div></dl><p style="margin-bottom:10px;color:var(--ink)"><b>Topic match against simpler methods</b></p><div class="cmp">${cmp(r)}</div></div>`).join("")}</div>
+      <p style="margin-top:16px">*The score a perfectly informed forecast would get on average, because which topics appear in one paper is partly chance. A single paper can land above or below it. In 2026 the sealed forecast scored below both the plain average of past papers and the equal-chapters guess, so treat its edge over simple methods as small.</p>
+      <p style="margin-top:12px">†The portal now runs an improved version: the topic labels on past questions were corrected and the forecast formula was retuned on 2015 to 2024. It matched ${Y.map(([y, r]) => `${pct(r.improved.chapter)} by chapter and ${pct(r.improved.topic)} by topic in ${y}`).join(", ")}. It was finished after both papers had been opened, so this is a check, not a second sealed test. On these scores it is about level with the plain average.</p></section>
+    <section class="block" id="acc-subject"><h2>By subject</h2><p>From the sealed test.</p><div class="scroll"><table class="plain"><thead><tr><th>Topic match</th>${Y.map(([y]) => `<th>${y}</th>`).join("")}</tr></thead><tbody>${SUBJECTS.map(s => `<tr><td><i class="sw" style="background:${color(s)};margin-right:8px;vertical-align:-1px"></i>${s}</td>${Y.map(([, r]) => `<td>${pct(r.subjects[s].topic)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></section>
+    <section class="block" id="acc-chapter"><h2>Predicted and actual questions per chapter</h2><p>From the sealed test. The closer the ring is to the dot, the better. Scale runs from 0 to 10 questions.</p><div class="tools" style="margin-top:14px"><div class="seg" role="group" aria-label="Paper year">${Y.map(([y], i) => `<button type="button" data-dy="${y}" aria-pressed="${!i}">${y}</button>`).join("")}</div></div>
+      <div class="legend"><span><svg width="18" height="18"><circle cx="9" cy="9" r="6" fill="none" stroke="var(--ink)" stroke-width="2"/></svg>Predicted</span><span><svg width="18" height="18"><circle cx="9" cy="9" r="6" fill="var(--ink-2)"/></svg>Actual, in the subject colour</span></div><div class="dumb" id="dumb"></div></section>
+    <section class="block" id="acc-cal"><h2>Does “high chance” mean it?</h2><p>For every topic in 2025 and 2026: the chance the improved version gave it, and how often it appeared. The two mostly agree, but topics given 10% to 30% came up more often than forecast, so a “long shot” still deserves revision.</p>
+      <div class="scroll" style="max-width:660px"><table class="plain"><thead><tr><th>Forecast chance</th><th>Topics</th><th>Average forecast</th><th>Actually appeared</th></tr></thead><tbody>${b.calibration.map(c => `<tr><td>${pct(c.lo)} to ${pct(c.hi)}</td><td>${c.n}</td><td>${pct(c.predicted)}</td><td>${pct(c.actual)}</td></tr>`).join("")}</tbody></table></div></section>
+    <section class="block" id="acc-history"><h2>Earlier years</h2><p>Each year from 2016 to 2024, predicted from the papers before it. This is the improved version. These years were also used to choose its settings, so they are a weaker test than 2025 and 2026.</p>
+      <div class="scroll"><table class="plain"><thead><tr><th>Topic match</th>${b.rolling.map(r => `<th>${r.year}</th>`).join("")}<th>Average</th></tr></thead><tbody>
+      <tr><td><b>This forecast</b></td>${b.rolling.map(r => `<td>${pct(r.topic)}</td>`).join("")}<td><b>${pct(avg(r => r.topic))}</b></td></tr>${names.map(n => `<tr><td>${n}</td>${b.rolling.map(r => `<td>${pct(r.baselines[n]?.topic ?? 0)}</td>`).join("")}<td>${pct(avg(r => r.baselines[n]?.topic ?? 0))}</td></tr>`).join("")}</tbody></table></div></section>
+    <section class="block" id="acc-limits"><h2>What it cannot do</h2><ul class="limits"><li><b>It cannot give you the real paper.</b> NTA writes new questions in secret each year. None of the ${last[1].literal.checked} real 2026 questions was a near copy of any of the ${meta.bank.toLocaleString()} past questions in our bank.</li><li><b>2028 and later look much like 2027.</b> With no newer papers to learn from, the topic forecast stays the same and only the questions change.</li><li><b>Diagram questions are left out.</b> Every question here works as text alone.</li><li><b>Topic labels are partly automatic.</b> For questions with no human label, the classifier picks the right chapter about three times in four, which adds noise to the history.</li></ul></section>`;
+    all<HTMLAnchorElement>(".acc-nav a", view).forEach(a => a.addEventListener("click", e => { e.preventDefault(); $(a.getAttribute("href") ?? "").scrollIntoView({ behavior: calm() ? "auto" : "smooth" }); }));
+    const draw = (y: string): void => { const r = b.years[y]; if (r) $("#dumb").innerHTML = dumb(r); }; draw(first[0]);
+    const years = all("[data-dy]", view); years.forEach(x => x.addEventListener("click", () => { years.forEach(z => z.setAttribute("aria-pressed", String(z === x))); draw(x.dataset.dy ?? ""); }));
+    reveal(all(".sheet, .dumb-card", view));
+  };
+}

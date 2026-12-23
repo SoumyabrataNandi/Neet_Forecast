@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="berry" data-mode="light" data-scale="md">
+<head>
+<!-- head -->
+<title>Sign in · NEET Forecast</title>
+<meta name="description" content="Sign in to your NEET practice papers.">
+<link rel="canonical" href="https://neet-forecast.vercel.app/signin">
+</head>
+<body class="site auth-body">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top site-top" id="top">
+  <a class="brand" href="/" aria-label="NEET Forecast home"><!-- mark --><span class="brand-text"><span class="brand-name"><strong>NEET</strong> Forecast</span></span></a>
+  
+  <div class="site-actions"><!-- mode --></div>
+</header>
+
+<main id="main" class="auth" tabindex="-1">
+  <aside class="auth-side" aria-hidden="true"><canvas id="sky"></canvas><p>180 questions.<br>Know which page to read next.</p></aside>
+  <section class="auth-card">
+    <h1>Sign in</h1><p class="sub">Your papers, answers and revision list are waiting where you left them.</p>
+    <form id="signin" novalidate><p class="msg form-msg" id="form-err" role="alert"></p><div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="email-err"><p class="msg" id="email-err"></p></div><div class="f"><label for="password">Password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200" aria-describedby="password-err"><button type="button" data-show="password" aria-pressed="false">Show</button></div><p class="msg" id="password-err"></p></div><button class="primary big" type="submit">Sign in</button></form>
+    <p class="alt" id="forgot-link" hidden><a href="/reset" data-keep>Forgot your password?</a></p>
+    <p class="alt">New here? <a href="/signup" data-keep>Create an account</a></p>
+  </section>
+</main>
+<!-- footer -->
+<script type="module" src="/src/auth.ts"></script>
+</body>
+</html>

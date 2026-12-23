@@ -1,0 +1,5005 @@
+{
+"frozen_at": "2026-12-23T12:07:03",
+"sha256": {
+"neet/taxonomy.txt": "b59cf8873e4c22f6a8c5045d8775be0245dcd0e3b5f4430255221e4cc553aff0",
+"neet/syllabus.py": "102df88752f021ae413828980e69ba62d6820a582b08d93215c77cee09da4e09",
+"neet/classify.py": "368cb35228b5f6f56068d7c09b42dc0b65e37e69b919dfd00e5128d4ccd4b663",
+"neet/ingest.py": "2f3353063d79094c5f55a8e8acfa87a4247485c8edc8cce9fbe18a14ef8f37ca",
+"neet/keys.py": "91c64728e5a245ce496d3ce6aa86abbd8e40dc4c3027cf24fc7570321d5be444",
+"neet/forecast.py": "952307b1f9c475a58db520ea6b42bf164e20a4a8f10faa924e33e28427a87a52",
+"neet/generate.py": "35a97adab687c93c48c1b7e7766b38f558f733ba2ba32a1b0128d70383c6bb87",
+"neet/paper.py": "21b1cf3af02f2827fe8b05b07265bb13ac15190bf3a8437ecbbfc14eed7e9e94",
+"data/params.json": "1128304e842f335796d4837f0ca6f225f61f1434192e6e32a4f2169a756cdcd1",
+"data/corpus.json": "9b2e013d5c9b5c06b3ff89b573ffecd60184d365353943c8b62ebbe65b93aed5"
+},
+"years": {
+"2025": {
+"topics": {
+"P-units-and-measurements/0": 1,
+"P-units-and-measurements/1": 1,
+"P-units-and-measurements/2": 1,
+"P-motion-in-a-straight-line/0": 1,
+"P-motion-in-a-plane/0": 1,
+"P-laws-of-motion/0": 1,
+"P-laws-of-motion/1": 1,
+"P-work-energy-and-power/0": 1,
+"P-system-of-particles-and-rotational-motion/0": 1,
+"P-gravitation/0": 1,
+"P-gravitation/3": 1,
+"P-mechanical-properties-of-solids/0": 1,
+"P-mechanical-properties-of-fluids/0": 1,
+"P-thermal-properties-of-matter/1": 1,
+"P-thermodynamics/0": 1,
+"P-kinetic-theory/0": 1,
+"P-oscillations/0": 2,
+"P-waves/0": 1,
+"P-electric-charges-and-fields/0": 1,
+"P-electric-charges-and-fields/1": 1,
+"P-electric-charges-and-fields/3": 1,
+"P-current-electricity/0": 4,
+"P-current-electricity/1": 1,
+"P-current-electricity/2": 1,
+"P-moving-charges-and-magnetism/0": 2,
+"P-magnetism-and-matter/0": 1,
+"P-electromagnetic-induction/0": 1,
+"P-alternating-current/0": 1,
+"P-electromagnetic-waves/0": 1,
+"P-ray-optics-and-optical-instruments/0": 1,
+"P-ray-optics-and-optical-instruments/2": 1,
+"P-ray-optics-and-optical-instruments/3": 1,
+"P-wave-optics/0": 1,
+"P-dual-nature-of-radiation-and-matter/0": 2,
+"P-dual-nature-of-radiation-and-matter/1": 1,
+"P-atoms/0": 1,
+"P-nuclei/0": 1,
+"P-semiconductor-electronics/0": 1,
+"P-semiconductor-electronics/1": 1,
+"C-some-basic-concepts-of-chemistry/0": 1,
+"C-some-basic-concepts-of-chemistry/1": 1,
+"C-structure-of-atom/0": 1,
+"C-structure-of-atom/1": 1,
+"C-classification-of-elements-and-periodicity/0": 2,
+"C-classification-of-elements-and-periodicity/1": 1,
+"C-chemical-bonding-and-molecular-structure/0": 3,
+"C-chemical-bonding-and-molecular-structure/1": 1,
+"C-chemical-bonding-and-molecular-structure/2": 1,
+"C-chemical-bonding-and-molecular-structure/3": 1,
+"C-equilibrium/0": 2,
+"C-equilibrium/4": 1,
+"C-equilibrium/5": 1,
+"C-redox-reactions/0": 1,
+"C-redox-reactions/1": 1,
+"C-hydrocarbons/0": 2,
+"C-hydrocarbons/1": 1,
+"C-hydrocarbons/3": 1,
+"C-solutions/0": 1,
+"C-solutions/1": 1,
+"C-electrochemistry/0": 1,
+"C-electrochemistry/1": 1,
+"C-electrochemistry/2": 1,
+"C-chemical-kinetics/0": 2,
+"C-coordination-compounds/0": 2,
+"C-coordination-compounds/2": 2,
+"C-haloalkanes-and-haloarenes/0": 1,
+"C-haloalkanes-and-haloarenes/1": 1,
+"C-alcohols-phenols-and-ethers/0": 1,
+"C-alcohols-phenols-and-ethers/1": 1,
+"C-aldehydes-ketones-and-carboxylic-acids/0": 2,
+"C-aldehydes-ketones-and-carboxylic-acids/1": 1,
+"C-amines/0": 2,
+"C-biomolecules-chemistry/0": 1,
+"C-biomolecules-chemistry/1": 1,
+"B-the-living-world/0": 1,
+"B-biological-classification/0": 1,
+"B-biological-classification/2": 1,
+"B-plant-kingdom/0": 1,
+"B-plant-kingdom/4": 1,
+"B-animal-kingdom/0": 2,
+"B-animal-kingdom/1": 1,
+"B-morphology-of-flowering-plants/0": 1,
+"B-morphology-of-flowering-plants/1": 2,
+"B-anatomy-of-flowering-plants/0": 2,
+"B-anatomy-of-flowering-plants/1": 1,
+"B-anatomy-of-flowering-plants/2": 1,
+"B-structural-organisation-in-animals/0": 2,
+"B-structural-organisation-in-animals/1": 1,
+"B-cell-the-unit-of-life/0": 1,
+"B-cell-the-unit-of-life/1": 1,
+"B-cell-the-unit-of-life/2": 1,
+"B-cell-the-unit-of-life/3": 1,
+"B-biomolecules/0": 1,
+"B-biomolecules/1": 2,
+"B-biomolecules/2": 1,
+"B-cell-cycle-and-cell-division/0": 1,
+"B-cell-cycle-and-cell-division/1": 1,
+"B-cell-cycle-and-cell-division/2": 1,
+"B-photosynthesis-in-higher-plants/0": 1,
+"B-photosynthesis-in-higher-plants/1": 1,
+"B-respiration-in-plants/0": 1,
+"B-respiration-in-plants/2": 1,
+"B-plant-growth-and-development/0": 2,
+"B-breathing-and-exchange-of-gases/0": 1,
+"B-breathing-and-exchange-of-gases/1": 1,
+"B-body-fluids-and-circulation/0": 1,
+"B-body-fluids-and-circulation/1": 1,
+"B-excretory-products-and-their-elimination/0": 2,
+"B-locomotion-and-movement/0": 1,
+"B-locomotion-and-movement/1": 1,
+"B-locomotion-and-movement/2": 1,
+"B-neural-control-and-coordination/1": 1,
+"B-neural-control-and-coordination/2": 1,
+"B-chemical-coordination-and-integration/0": 2,
+"B-sexual-reproduction-in-flowering-plants/0": 1,
+"B-sexual-reproduction-in-flowering-plants/1": 1,
+"B-sexual-reproduction-in-flowering-plants/2": 1,
+"B-sexual-reproduction-in-flowering-plants/3": 1,
+"B-human-reproduction/0": 1,
+"B-human-reproduction/1": 1,
+"B-human-reproduction/2": 1,
+"B-human-reproduction/3": 1,
+"B-reproductive-health/0": 2,
+"B-principles-of-inheritance-and-variation/0": 3,
+"B-principles-of-inheritance-and-variation/1": 1,
+"B-principles-of-inheritance-and-variation/2": 1,
+"B-molecular-basis-of-inheritance/0": 1,
+"B-molecular-basis-of-inheritance/1": 1,
+"B-molecular-basis-of-inheritance/2": 2,
+"B-molecular-basis-of-inheritance/5": 1,
+"B-evolution/0": 1,
+"B-evolution/1": 1,
+"B-evolution/2": 1,
+"B-human-health-and-disease/0": 2,
+"B-human-health-and-disease/1": 1,
+"B-microbes-in-human-welfare/0": 2,
+"B-microbes-in-human-welfare/1": 1,
+"B-biotechnology-principles-and-processes/0": 3,
+"B-biotechnology-principles-and-processes/1": 1,
+"B-biotechnology-and-its-applications/0": 1,
+"B-biotechnology-and-its-applications/1": 1,
+"B-organisms-and-populations/0": 1,
+"B-organisms-and-populations/1": 1,
+"B-ecosystem/0": 1,
+"B-ecosystem/1": 1,
+"B-biodiversity-and-conservation/0": 1,
+"B-biodiversity-and-conservation/1": 1,
+"B-biodiversity-and-conservation/2": 1
+},
+"questions": [
+{
+"q": "If E and G respectively denote energy and gravitational constant, then E/G has the dimensions of :",
+"options": [
+"[M] [L0] [T0]",
+"[M2] [L-2] [T-1]",
+"[M2] [L-1] [T0]",
+"[M] [L-1] [T-1]"
+],
+"topic": "P-units-and-measurements/0",
+"chapter": "P-units-and-measurements",
+"source": "past",
+"likelihood": 0.513
+},
+{
+"q": "A screw gauge has a pitch of 1 mm and 100 divisions on its circular scale. It has a zero error of \\(-5\\) divisions. While measuring the diameter of a wire, the main scale reads 6 mm and the circular scale reads 42. The diameter of the wire is",
+"options": [
+"6.04 mm",
+"6.37 mm",
+"6.42 mm",
+"6.47 mm"
+],
+"topic": "P-units-and-measurements/2",
+"chapter": "P-units-and-measurements",
+"source": "new",
+"likelihood": 0.327
+},
+{
+"q": "A physical quantity is given by \\(X = \\dfrac{a^{2} b^{3}}{c^{1}}\\). The percentage errors in the measurement of a, b and c are 1%, 3% and 2% respectively. The maximum percentage error in X is",
+"options": [
+"9 %",
+"13 %",
+"6 %",
+"15 %"
+],
+"topic": "P-units-and-measurements/1",
+"chapter": "P-units-and-measurements",
+"source": "new",
+"likelihood": 0.324
+},
+{
+"q": "A bullet from a gun is fired on a rectangular wooden block with velocity \\( u \\). When bullet travels 24 cm through the block along its length horizontally, velocity of bullet becomes \\( \\frac { u } { 3 } \\). Then it further penetrates into the block in the same direction before coming to rest exactly at the other end of the block. The total length of the block is :",
+"options": [
+"30 cm",
+"27 cm",
+"24 cm",
+"28 cm"
+],
+"topic": "P-motion-in-a-straight-line/0",
+"chapter": "P-motion-in-a-straight-line",
+"source": "past",
+"likelihood": 0.391
+},
+{
+"q": "A bullet is fired from a gun at the speed of \\( 280 \\mathrm{~m} \\mathrm{~s}^{-1} \\) in the direction \\( 30^{\\circ} \\) above the horizontal. The maximum height attained by the bullet is \\( \\left( \\mathrm{g} = 9.8 \\mathrm{~m} \\mathrm{~s}^{-2}, \\sin 30^{\\circ} = 0.5 \\right) \\):",
+"options": [
+"3000 m",
+"2800 m",
+"2000 m",
+"1000 m"
+],
+"topic": "P-motion-in-a-plane/0",
+"chapter": "P-motion-in-a-plane",
+"source": "past",
+"likelihood": 0.561
+},
+{
+"q": "A block of mass 5 kg on a rough horizontal surface (\\(\\mu = 0.2\\)) is pulled by a horizontal force of 30 N. Its acceleration is (g = 10 m s\\(^{-2}\\))",
+"options": [
+"6 m s\\(^{-2}\\)",
+"8 m s\\(^{-2}\\)",
+"4 m s\\(^{-2}\\)",
+"2.5 m s\\(^{-2}\\)"
+],
+"topic": "P-laws-of-motion/0",
+"chapter": "P-laws-of-motion",
+"source": "new",
+"likelihood": 0.667
+},
+{
+"q": "Two bodies of masses 5 kg and 3 kg are tied to the ends of a light string passing over a frictionless pulley. The acceleration of the system is (g = 10 m s\\(^{-2}\\))",
+"options": [
+"6 m s\\(^{-2}\\)",
+"6.25 m s\\(^{-2}\\)",
+"2.5 m s\\(^{-2}\\)",
+"1.25 m s\\(^{-2}\\)"
+],
+"topic": "P-laws-of-motion/1",
+"chapter": "P-laws-of-motion",
+"source": "new",
+"likelihood": 0.424
+},
+{
+"q": "A force \\(F = 3 + 6x\\) newton acts on a particle along the x-direction, where x is in metres. The work done in displacing it from x = 0 to x = 5 m is",
+"options": [
+"82.5 J",
+"165 J",
+"33 J",
+"90 J"
+],
+"topic": "P-work-energy-and-power/0",
+"chapter": "P-work-energy-and-power",
+"source": "new",
+"likelihood": 0.654
+},
+{
+"q": "The radius of gyration of a uniform disc about a tangent in its plane, in terms of its radius R, is",
+"options": [
+"\\(\\sqrt{\\frac{3}{2}}\\,R\\)",
+"\\(\\sqrt{\\frac{5}{4}}\\,R\\)",
+"\\(\\sqrt{\\frac{7}{5}}\\,R\\)",
+"\\(\\sqrt{\\frac{1}{2}}\\,R\\)"
+],
+"topic": "P-system-of-particles-and-rotational-motion/0",
+"chapter": "P-system-of-particles-and-rotational-motion",
+"source": "new",
+"likelihood": 0.64
+},
+{
+"q": "At what height from the surface of earth the gravitational potential and the value of g are -5.4 x 10-7J kg-2 and 6.0 ms-2 respectively ? Take the radius of earth as 6400 km.",
+"options": [
+"2000 km",
+"2600 km",
+"1600 km",
+"1400 km"
+],
+"topic": "P-gravitation/0",
+"chapter": "P-gravitation",
+"source": "past",
+"likelihood": 0.604
+},
+{
+"q": "Two astronauts are floating in gravitational free space after having lost contact with their spaceship. The two will:",
+"options": [
+"keep floating at the same distance between them.",
+"move towards each other.",
+"move away from each other.",
+"will become stationary."
+],
+"topic": "P-gravitation/3",
+"chapter": "P-gravitation",
+"source": "past",
+"likelihood": 0.449
+},
+{
+"q": "Two wires are made of the same material and have the same volume. The first wire has cross-sectional area A and the second wire has cross-sectional area 3A. If the length of the first wire is increased by \\( \\Delta l \\) on applying a force F , how much force is needed to stretch the second wire by the same amount?",
+"options": [
+"4 F",
+"6 F",
+"9 F",
+"F"
+],
+"topic": "P-mechanical-properties-of-solids/0",
+"chapter": "P-mechanical-properties-of-solids",
+"source": "past",
+"likelihood": 0.559
+},
+{
+"q": "A thin flat circular disc of radius 4.5 cm is placed gently over the surface of water. If the surface tension of water is 0.07 Nm-1, then the excess force required to take it away from the surface is:",
+"options": [
+"198 N",
+"1.98 mN",
+"99 N",
+"19.8 mN"
+],
+"topic": "P-mechanical-properties-of-fluids/0",
+"chapter": "P-mechanical-properties-of-fluids",
+"source": "past",
+"likelihood": 0.574
+},
+{
+"q": "The two ends of a metal rod are maintained at temperatures 100°C and 110°C. the rate of heat flow in the rod is found to be 4.0 J/s. If the ends are maintained at temperatures 200°C and 210°C, the rate of heat flow will be:",
+"options": [
+"4.0 J/s",
+"44.0 J/s",
+"16.8 J/s",
+"8.0 J/s"
+],
+"topic": "P-thermal-properties-of-matter/1",
+"chapter": "P-thermal-properties-of-matter",
+"source": "past",
+"likelihood": 0.326
+},
+{
+"q": "A gas is allowed to expand in a well insulated container against a constant external pressure of 2.5 atm from an initial volume of 2.50 L to a final volume of 4.50 L. The change in internal energy ΔU of the gas in joules will be",
+"options": [
+"500 J",
+"505 J",
+"+505 J",
+"1136.25 J"
+],
+"topic": "P-thermodynamics/0",
+"chapter": "P-thermodynamics",
+"source": "past",
+"likelihood": 0.662
+},
+{
+"q": "The temperature of a gas is \\( - 50 ^ { \\circ } \\mathrm { C } \\). To what temperature the gas should be heated so that the rms speed is increased by 3 times?",
+"options": [
+"223 K",
+"\\( 669 ^ { \\circ } \\mathrm { C } \\)",
+"\\( 3295 ^ { \\circ } \\mathrm { C } \\)",
+"3097 K"
+],
+"topic": "P-kinetic-theory/0",
+"chapter": "P-kinetic-theory",
+"source": "past",
+"likelihood": 0.627
+},
+{
+"q": "A pendulum is hung from the roof of sufficiently high building and is moving freely to and fro like a simple harmonic oscillator. The acceleration of the bob of the pendulum is \\( 20 \\mathrm {~m} / \\mathrm { s } ^ { 2 } \\) at a distance of 5 m from the mean position. The time period of oscillation is",
+"options": [
+"2 s",
+"\\( \\pi \\mathrm { s } \\)",
+"\\( 2 \\pi \\mathrm {~s} \\)",
+"1 s"
+],
+"topic": "P-oscillations/0",
+"chapter": "P-oscillations",
+"source": "past",
+"likelihood": 0.696
+},
+{
+"q": "A particle executes SHM given by \\(x = 5\\sin(2t + \\pi/4)\\), x in cm and t in s. The magnitude of its maximum acceleration is",
+"options": [
+"20 cm s\\(^{-2}\\)",
+"50 cm s\\(^{-2}\\)",
+"4 cm s\\(^{-2}\\)",
+"10 cm s\\(^{-2}\\)"
+],
+"topic": "P-oscillations/0",
+"chapter": "P-oscillations",
+"source": "new",
+"likelihood": 0.334
+},
+{
+"q": "An air column closed at one end has a length of 85 cm. Its fundamental frequency is (speed of sound = 340 m s\\(^{-1}\\))",
+"options": [
+"100 Hz",
+"50 Hz",
+"200 Hz",
+"300 Hz"
+],
+"topic": "P-waves/0",
+"chapter": "P-waves",
+"source": "new",
+"likelihood": 0.398
+},
+{
+"q": "If \\( \\oint _ { S } \\vec { E } \\cdot \\overrightarrow { d S } = 0 \\) over a surface, then :",
+"options": [
+"the electric field inside the surface is necessarily uniform.",
+"the number of flux lines entering the surface must be equal to the number of flux lines leaving it.",
+"the magnitude of electric field on the surface is constant.",
+"all the charges must necessarily be inside the surface."
+],
+"topic": "P-electric-charges-and-fields/0",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.668
+},
+{
+"q": "A thin diamagnetic rod is placed vertically between the poles of an electromagnet. When the current in the electromagnet is switched on, then the diamagnetic rod is pushed up, out of the horizontal magnetic field. Hence the rod gains gravitational potential energy. The work required to do this comes from",
+"options": [
+"the lattice structure of the material of the rod",
+"the magnetic field",
+"the current source",
+"the induced electric field due to the changing magnetic field"
+],
+"topic": "P-electric-charges-and-fields/1",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.438
+},
+{
+"q": "Polar molecules are the molecules :",
+"options": [
+"acquire a dipole moment only in the presence of electric field due to displacement of charges.",
+"acquire a dipole moment only when magnetic field is absent.",
+"having a permanent electric dipole moment.",
+"having zero dipole moment."
+],
+"topic": "P-electric-charges-and-fields/3",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.382
+},
+{
+"q": "A uniform wire of diameter \\( d \\) carries a current of 100 mA when the mean drift velocity of electrons in the wire is \\( v \\). For a wire of diameter \\( \\frac { d } { 2 } \\) of the same material to carry a current of 200 mA , the mean drift velocity of electrons in the wire is",
+"options": [
+"\\( 4 v \\)",
+"\\( 8 v \\)",
+"\\( v \\)",
+"\\( 2 v \\)"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.949
+},
+{
+"q": "A wire of resistance 2 Ω is stretched uniformly to 4 times its original length. Its new resistance is",
+"options": [
+"128 Ω",
+"8 Ω",
+"0.5 Ω",
+"32 Ω"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "new",
+"likelihood": 0.797
+},
+{
+"q": "Resistance of a carbon resistor determined from color codes is Ω. The colour of the third band must be",
+"options": [
+"Red",
+"Green",
+"Orange",
+"Yellow"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.571
+},
+{
+"q": "A cell of emf 10 V and internal resistance 1 Ω delivers a current of 2 A to an external resistor. The terminal voltage of the cell is",
+"options": [
+"8 V",
+"12 V",
+"10 V",
+"2 V"
+],
+"topic": "P-current-electricity/2",
+"chapter": "P-current-electricity",
+"source": "new",
+"likelihood": 0.531
+},
+{
+"q": "A uniform metal wire of length / has \\( 10 \\Omega \\) resistance. Now this wire is stretched to a length \\( 2 / \\) and then bent to form a perfect circle. The equivalent resistance across any arbitrary diameter of that circle is",
+"options": [
+"\\( 10 \\Omega \\)",
+"\\( 5 \\Omega \\)",
+"\\( 40 \\Omega \\)",
+"\\( 20 \\Omega \\)"
+],
+"topic": "P-current-electricity/1",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.451
+},
+{
+"q": "The solids which have the negative temperature coefficient of resistance are :",
+"options": [
+"metals",
+"insulators only",
+"semiconductors only",
+"insulators and semiconductors"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.347
+},
+{
+"q": "A thick current carrying cable of radius ' \\( R \\) ' carries current 'I' uniformly distributed across its cross-section. The variation of magnetic field \\( B ( r ) \\) due to the cable with the distance ' \\( r \\) ' from the axis of the cable is represented by :",
+"options": [
+"image_588.png",
+"image_589.png",
+"image_590.png",
+"image_591.png"
+],
+"topic": "P-moving-charges-and-magnetism/0",
+"chapter": "P-moving-charges-and-magnetism",
+"source": "past",
+"likelihood": 0.791
+},
+{
+"q": "A long straight wire carries a current of 10 A. The magnetic field at a perpendicular distance of 10 cm from it is (\\(\\mu_0 = 4\\pi\\times10^{-7}\\) T m A\\(^{-1}\\))",
+"options": [
+"\\(1\\times 10^{-5}\\) T",
+"\\(2\\times 10^{-7}\\) T",
+"\\(6.28\\times 10^{-5}\\) T",
+"\\(2\\times 10^{-5}\\) T"
+],
+"topic": "P-moving-charges-and-magnetism/0",
+"chapter": "P-moving-charges-and-magnetism",
+"source": "new",
+"likelihood": 0.464
+},
+{
+"q": "At a point A on the earth's surface the angle of \\( \\operatorname { dip } , \\delta = + 25 ^ { \\circ } \\). At a point \\( B \\) on the earth's surface the angle of \\( \\operatorname { dip } , \\delta = - 25 ^ { \\circ } \\ldots \\) We can interpret that:",
+"options": [
+"A and B are both located in the northern hemisphere.",
+"A is located in the southern hemisphere and \\( B \\) is located in the northern hemisphere.",
+"A is located in the northern hemisphere and \\( B \\) is located in the southern hemisphere.",
+"A and B are both located in the southern hemisphere."
+],
+"topic": "P-magnetism-and-matter/0",
+"chapter": "P-magnetism-and-matter",
+"source": "past",
+"likelihood": 0.339
+},
+{
+"q": "A 800 turn coil of effective area \\( 0.05 \\mathrm{~m}^{2} \\) is kept perpendicular to a magnetic field \\( 5 \\times 10^{-5} \\mathrm{~T} \\). When the plane of the coil is rotated by \\( 90^{\\circ} \\) around any of its coplanar axis in 0.1 s , the emf induced in the coil will be :",
+"options": [
+"2 V",
+"0.2 V",
+"\\( 2 \\times 10^{-3} \\mathrm{~V} \\)",
+"0.02 V"
+],
+"topic": "P-electromagnetic-induction/0",
+"chapter": "P-electromagnetic-induction",
+"source": "past",
+"likelihood": 0.558
+},
+{
+"q": "An ac source is connected to a capacitor C. Due to decrease in its operating frequency:",
+"options": [
+"capacitive reactance remains constant",
+"capacitive reactance decreases",
+"displacement current increases",
+"displacement current decreases"
+],
+"topic": "P-alternating-current/0",
+"chapter": "P-alternating-current",
+"source": "past",
+"likelihood": 0.663
+},
+{
+"q": "In a plane electromagnetic wave travelling in free space, the electric field component oscillates sinusoidally at a frequency of \\( 2.0 \\times 10 ^ { 10 } \\mathrm {~Hz} \\) and amplitude \\( 48 \\mathrm { Vm } ^ { - 1 } \\). Then the amplitude of oscillating magnetic field is : \\( \\left( \\right. \\) Speed of light in free space \\( \\left. = 3 \\times 10 ^ { 8 } \\mathrm {~m} \\mathrm {~s} ^ { - 1 } \\right) \\)",
+"options": [
+"\\( 1.6 \\times 10 ^ { - 6 } \\mathrm {~T} \\)",
+"\\( 1.6 \\times 10 ^ { - 9 } \\mathrm {~T} \\)",
+"\\( 1.6 \\times 10 ^ { - 8 } \\mathrm {~T} \\)",
+"\\( 1.6 \\times 10 ^ { - 7 } \\mathrm {~T} \\)"
+],
+"topic": "P-electromagnetic-waves/0",
+"chapter": "P-electromagnetic-waves",
+"source": "past",
+"likelihood": 0.589
+},
+{
+"q": "Two thin lenses are of same focal lengths \\( ( f ) \\), but one is convex and the other one is concave. When they are placed in contact with each other, the equivalent focal length of the combination will be :",
+"options": [
+"Infinite",
+"Zero",
+"\\( f / 4 \\)",
+"\\( f / 2 \\)"
+],
+"topic": "P-ray-optics-and-optical-instruments/0",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "past",
+"likelihood": 0.633
+},
+{
+"q": "A light ray falls on a glass surface of refractive index √3, at an angle 60°. The angle between the refracted and reflected rays would be",
+"options": [
+"60°",
+"90°",
+"120°",
+"30°"
+],
+"topic": "P-ray-optics-and-optical-instruments/2",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "past",
+"likelihood": 0.621
+},
+{
+"q": "An astronomical telescope in normal adjustment has an objective of focal length 200 cm and an eyepiece of focal length 4 cm. The magnitude of its magnifying power is",
+"options": [
+"50",
+"204",
+"196",
+"60"
+],
+"topic": "P-ray-optics-and-optical-instruments/3",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "new",
+"likelihood": 0.399
+},
+{
+"q": "In Young's double slit experiment, light of wavelength 500 nm is used with slits 0.5 mm apart and the screen 1 m away. The fringe width is",
+"options": [
+"10 mm",
+"1 mm",
+"0.5 mm",
+"2 mm"
+],
+"topic": "P-wave-optics/0",
+"chapter": "P-wave-optics",
+"source": "new",
+"likelihood": 0.486
+},
+{
+"q": "Photons of energy 6.2 eV fall on a metal surface of work function 4.2 eV. The stopping potential is",
+"options": [
+"6.2 V",
+"10.4 V",
+"2 V",
+"4.2 V"
+],
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "new",
+"likelihood": 0.753
+},
+{
+"q": "The work functions of Caesium (Cs), Potassium (K) and Sodium (Na) are 2.14 eV , 2.30 eV and 2.75 eV respectively. If incident electromagnetic radiation has an incident energy of 2.20 eV , which of these photosensitive surfaces may emit photoelectrons?",
+"options": [
+"Na only",
+"Cs only",
+"Both Na and K",
+"K only"
+],
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "past",
+"likelihood": 0.408
+},
+{
+"q": "The de Broglie wavelength of an electron accelerated from rest through a potential difference of 25 V is about",
+"options": [
+"4.91 Å",
+"24.5 Å",
+"0.245 Å",
+"2.45 Å"
+],
+"topic": "P-dual-nature-of-radiation-and-matter/1",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "new",
+"likelihood": 0.329
+},
+{
+"q": "The energy needed to excite a hydrogen atom from n = 1 to n = 2 is (ground-state energy −13.6 eV)",
+"options": [
+"5.1 eV",
+"13.6 eV",
+"10.2 eV",
+"3.4 eV"
+],
+"topic": "P-atoms/0",
+"chapter": "P-atoms",
+"source": "new",
+"likelihood": 0.545
+},
+{
+"q": "The half-life of a radioactive sample is 5 minutes. The time in which its activity falls to 1/16 of the initial value is",
+"options": [
+"15 min",
+"20 min",
+"25 min",
+"80 min"
+],
+"topic": "P-nuclei/0",
+"chapter": "P-nuclei",
+"source": "new",
+"likelihood": 0.679
+},
+{
+"q": "Consider the following statements (A) and (B) and identify the correct answer. (A) A zener diode is connected in reverse bias, when used as a voltage regulator. (B) The potential barrier of \\( \\mathrm { p } - \\mathrm { n } \\) junction lies between 0.1 V to 0.3 V .",
+"options": [
+"(A) and (B) both are incorrect.",
+"(A) is correct and (B) is incorrect.",
+"(A) is incorrect but (B) is correct.",
+"(A) and (B) both are correct."
+],
+"topic": "P-semiconductor-electronics/0",
+"chapter": "P-semiconductor-electronics",
+"source": "past",
+"likelihood": 0.473
+},
+{
+"q": "The given electrical network is equivalent to :",
+"options": [
+"AND gate",
+"OR gate",
+"NOR gate",
+"NOT gate"
+],
+"topic": "P-semiconductor-electronics/1",
+"chapter": "P-semiconductor-electronics",
+"source": "past",
+"likelihood": 0.403
+},
+{
+"q": "The number of moles of hydrogen molecules required to produce 20 moles of ammonia through Haber's process is:",
+"options": [
+"10",
+"20",
+"30",
+"40"
+],
+"topic": "C-some-basic-concepts-of-chemistry/0",
+"chapter": "C-some-basic-concepts-of-chemistry",
+"source": "past",
+"likelihood": 0.687
+},
+{
+"q": "Select the correct statements from the following : A. Atoms of all elements are composed of two fundamental particles. B. The mass of the electron is \\( 9.10939 \\times 10 ^ { - 31 } \\mathrm {~kg} \\). C. All the isotopes of a given element show same chemical properties. D. Protons and electrons are collectively known as nucleons. E. Dalton's atomic theory, regarded the atom as an ultimate particle of matter.",
+"options": [
+"B, C and E only",
+"A, B and C only",
+"C, D and E only",
+"A and E only"
+],
+"topic": "C-some-basic-concepts-of-chemistry/1",
+"chapter": "C-some-basic-concepts-of-chemistry",
+"source": "past",
+"likelihood": 0.376
+},
+{
+"q": "The quantum numbers of four electrons are given below : I. \\( n = 4 ; \\mathrm { I } = 2 ; \\mathrm { m } _ { 1 } = - 2 ; \\mathrm { s } = - \\frac { 1 } { 2 } \\) II. \\( n = 3 ; I = 2 ; m _ { l } = 1 ; s = + \\frac { 1 } { 2 } \\) III. \\( n = 4 ; I = 1 ; m _ { l } = 0 ; s = + \\frac { 1 } { 2 } \\) IV. \\( n = 3 ; I = 1 ; m _ { l } = - 1 ; s = + \\frac { 1 } { 2 } \\) The correct decreasing order of energy of these electrons is",
+"options": [
+"IV \\( > \\) II \\( > \\) III \\( > \\) I",
+"I \\( > \\) III \\( > \\) II \\( > \\) IV",
+"III \\( > \\) I \\( > \\) II \\( > \\) IV",
+"I \\( > \\) II \\( > \\) III \\( > \\) IV"
+],
+"topic": "C-structure-of-atom/0",
+"chapter": "C-structure-of-atom",
+"source": "past",
+"likelihood": 0.639
+},
+{
+"q": "Which of the following series of transitions in the spectrum of hydrogen atom falls in visible region?",
+"options": [
+"Lyman series",
+"Balmer series",
+"Paschen series",
+"Brackett series"
+],
+"topic": "C-structure-of-atom/1",
+"chapter": "C-structure-of-atom",
+"source": "past",
+"likelihood": 0.391
+},
+{
+"q": "The element expected to form largest ion to achieve the nearest noble gas configuration is :",
+"options": [
+"Na",
+"O",
+"F",
+"N"
+],
+"topic": "C-classification-of-elements-and-periodicity/0",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.824
+},
+{
+"q": "Which of the following is an amphoteric hydroxide?",
+"options": [
+"\\( \\mathrm{Sr}(\\mathrm{OH})_{2} \\)",
+"\\( \\mathrm{Ca}(\\mathrm{OH})_{2} \\)",
+"\\( \\mathrm{Mg}(\\mathrm{OH})_{2} \\)",
+"\\( \\mathrm{Be}(\\mathrm{OH})_{2} \\)"
+],
+"topic": "C-classification-of-elements-and-periodicity/0",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.518
+},
+{
+"q": "Gadolinium has a low value of third ionisation enthalpy because of",
+"options": [
+"small size",
+"high exchange enthalpy",
+"high electronegativity",
+"high basic character"
+],
+"topic": "C-classification-of-elements-and-periodicity/1",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.474
+},
+{
+"q": "A compound is formed by two elements A and B. The element B forms cubic close packed structure and atoms of A occupy \\( 1 / 3 \\) of tetrahedral voids. If the formula of the compound is \\( \\mathrm { A } _ { \\mathrm { x } } \\mathrm { B } _ { \\mathrm { y } } \\), then the value of \\( x + y \\) is in option",
+"options": [
+"2",
+"5",
+"4",
+"3"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.906
+},
+{
+"q": "The number of \\( \\sigma \\) bonds, \\( \\pi \\) bonds and lone pair of electrons in pyridine, respectively are:",
+"options": [
+"\\( 12,2,1 \\)",
+"\\( 11,2,0 \\)",
+"\\( 12,3,0 \\)",
+"\\( 11,3,1 \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.684
+},
+{
+"q": "Which of the following pairs of species have the same bond order?",
+"options": [
+"O2, NO+",
+"CN-, CO",
+"N2 , O2-",
+"CO, NO"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/2",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.539
+},
+{
+"q": "Which of the following molecules has \"NON ZERO\" dipole moment value?",
+"options": [
+"\\( \\mathrm { CCl } _ { 4 } \\)",
+"HI",
+"\\( \\mathrm { CO } _ { 2 } \\)",
+"\\( \\mathrm { BF } _ { 3 } \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/3",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.445
+},
+{
+"q": "Which of the following molecules represents the order of hybridisation \\( \\mathrm { sp } ^ { 2 } , \\mathrm { sp } ^ { 2 } , \\mathrm { sp } , \\mathrm { sp } \\) from left to right atoms?",
+"options": [
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } - \\mathrm { CH } = \\mathrm { CH } _ { 2 } \\)",
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } - \\mathrm { C } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { HC } \\equiv \\mathrm { C } - \\mathrm { C } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { CH } _ { 3 } - \\mathrm { CH } = \\mathrm { CH } - \\mathrm { CH } _ { 3 } \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/1",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.441
+},
+{
+"q": "Identify the correct statement from the following :",
+"options": [
+"Wrought iron is impure iron with 4% carbon.",
+"Blister copper has blistered appearance due to evolution of \\( \\mathrm { CO } _ { 2 } \\).",
+"Vapour phase refining is carried out for Nickel by Van Arkel method.",
+"Pig iron can be moulded into a variety of shapes."
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "Which one of the following statements is correct?",
+"options": [
+"Catalyst does not initiate any reaction.",
+"The value of equilibrium constant is changed in the presence of a catalyst in the reaction at equilibrium.",
+"Enzymes catalyse mainly bio-chemical reactions.",
+"Coenzymes increase the catalytic activity of an enzyme."
+],
+"topic": "C-equilibrium/0",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.851
+},
+{
+"q": "The equilibrium concentrations of the species in the reaction \\( \\mathrm{A} + \\mathrm{B} \\rightleftharpoons \\mathrm{C} + \\mathrm{D} \\) are \\( 2,3,10 \\) and \\( 6 \\mathrm{~mol} \\mathrm{~L}{}^{-1} \\), respectively at \\( 300 \\mathrm{~K} \\). \\Delta \\mathrm{G}^{\\circ} \\\\$ for the reaction is ( \\( \\mathrm{R} = 2 \\mathrm{cal} / \\mathrm{mol} \\mathrm{K} \\) )",
+"options": [
+"- 13.73 cal",
+"1372.60 cal",
+"- 137.26 cal",
+"- 1381.80 cal"
+],
+"topic": "C-equilibrium/0",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.568
+},
+{
+"q": "Amongst the given options which of the following molecules / ion acts as a Lewis acid?",
+"options": [
+"\\( \\mathrm { OH } ^ { - } \\)",
+"\\( \\mathrm { NH } _ { 3 } \\)",
+"\\( \\mathrm { H } _ { 2 } \\mathrm { O } \\)",
+"\\( \\mathrm { BF } _ { 3 } \\)"
+],
+"topic": "C-equilibrium/5",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "pH of a saturated solution of \\( \\mathrm { Ca } ( \\mathrm { OH } ) _ { 2 } \\) is 9 . The solubility product \\( \\left( \\mathrm { K } _ { \\mathrm { sp } } \\right) \\) of \\( \\mathrm { Ca } ( \\mathrm { OH } ) _ { 2 } \\) is :",
+"options": [
+"\\( 0.5 \\times 10 ^ { - 15 } \\)",
+"\\( 0.25 \\times 10 ^ { - 10 } \\)",
+"\\( 0.125 \\times 10 ^ { - 15 } \\)",
+"\\( 0.5 \\times 10 ^ { - 10 } \\)"
+],
+"topic": "C-equilibrium/4",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.383
+},
+{
+"q": "What is the change in oxidation number of carbon in the following reaction? \\[ \\mathrm { CH } _ { 4 } ( \\mathrm {~g} ) + 4 \\mathrm { Cl } _ { 2 } ( \\mathrm {~g} ) \\rightarrow \\mathrm { CCl } _ { 4 } ( \\mathrm { l } ) + 4 \\mathrm { HCl } ( \\mathrm {~g} ) \\]",
+"options": [
+"+ 4 to + 4",
+"0 to + 4",
+"- 4 to + 4",
+"0 to - 4"
+],
+"topic": "C-redox-reactions/0",
+"chapter": "C-redox-reactions",
+"source": "past",
+"likelihood": 0.717
+},
+{
+"q": "On balancing the given redox reaction, \\( \\mathrm { aCr } _ { 2 } \\mathrm { O } _ { 7 } ^ { 2 - } + \\mathrm { bSO } _ { 3 } ^ { 2 - } ( \\mathrm { aq } ) + \\mathrm { cH } ^ { + } ( \\mathrm { aq } ) \\rightarrow \\) \\( 2 \\mathrm { aCr } ^ { 3 + } ( \\mathrm { aq } ) + \\mathrm { bSO } _ { 4 } ^ { 2 - } ( \\mathrm { aq } ) + \\frac { \\mathrm { c } } { 2 } \\mathrm { H } _ { 2 } \\mathrm { O } ( \\ell ) \\) the coefficients \\( a , b \\) and \\( c \\) are found to \\( b e \\), respectively -",
+"options": [
+"\\( 8,1,3 \\)",
+"\\( 1,3,8 \\)",
+"\\( 3,8,1 \\)",
+"\\( 1,8,3 \\)"
+],
+"topic": "C-redox-reactions/1",
+"chapter": "C-redox-reactions",
+"source": "past",
+"likelihood": 0.376
+},
+{
+"q": "Hydrocarbon (A) reacts with bromine by substitution to form an alkyl bromide which by Wurtz reaction is converted to gaseous hydrocarbon containing less than four carbon atoms. (A) is",
+"options": [
+"\\( \\mathrm { CH } _ { 3 } - \\mathrm { CH } _ { 3 } \\)",
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } _ { 2 } \\)",
+"\\( \\mathrm { CH } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { CH } _ { 4 } \\)"
+],
+"topic": "C-hydrocarbons/0",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.823
+},
+{
+"q": "Consider the following compounds/species: i. ii. iii. iv. v. vi. vii. The number of compounds/species which obey Huckel's rule is \\( \\qquad \\) .",
+"options": [
+"5",
+"4",
+"6",
+"2"
+],
+"topic": "C-hydrocarbons/3",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.538
+},
+{
+"q": "Statement I : Acid strength increases in the order given as \\( \\mathrm { HF } \\ll \\mathrm { HCl } \\ll \\mathrm { HBr } \\ll \\mathrm { HI } \\). Statement II : As the size of the elements \\( \\mathrm { F } , \\mathrm { Cl } , \\mathrm { Br } \\), I increases down the group, the bond strength of \\( \\mathrm { HF } , \\mathrm { HCl } \\), HBr and HI decreases and so the acid strength increases. In the light of the above statements, choose the correct answer from the options given below.",
+"options": [
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false.",
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true."
+],
+"topic": "C-hydrocarbons/1",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.534
+},
+{
+"q": "Dihedral angle of least stable conformer of ethane is :",
+"options": [
+"\\( 180 ^ { \\circ } \\)",
+"\\( 60 ^ { \\circ } \\)",
+"\\( 0 ^ { \\circ } \\)",
+"\\( 120 ^ { \\circ } \\)"
+],
+"topic": "C-hydrocarbons/0",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.516
+},
+{
+"q": "Liquids A and B form an ideal solution. The vapour pressures of pure A and B are 450 and 700 mm Hg. If the mole fraction of A in the liquid is 0.3, the total vapour pressure is",
+"options": [
+"135 mm Hg",
+"625 mm Hg",
+"1150 mm Hg",
+"525 mm Hg"
+],
+"topic": "C-solutions/0",
+"chapter": "C-solutions",
+"source": "new",
+"likelihood": 0.598
+},
+{
+"q": "Assuming complete dissociation, the depression in freezing point of a 0.1 molal aqueous solution of FeCl₃ is (\\(K_f\\) = 1.86 K kg mol\\(^{-1}\\))",
+"options": [
+"0.558 K",
+"0.744 K",
+"0.186 K",
+"1.49 K"
+],
+"topic": "C-solutions/1",
+"chapter": "C-solutions",
+"source": "new",
+"likelihood": 0.595
+},
+{
+"q": "Given below are half cell reactions: \\n\\n\\begin{array}{l}\\n\\mathrm{MnO}_{4}^{-}+8\\mathrm{H}^{+}+5\\mathrm{e}^{-}\\rightarrow\\mathrm{Mn}^{2+}+4\\mathrm{H}_{2}\\mathrm{O}\\\\\\\\n\\mathrm{E}_{\\mathrm{Mn}^{\\mathrm{o}}/\\mathrm{MnO}_{4}^{-}}^{2+}=-1.510\\mathrm{~V}\\\\\\\\n\\frac{1}{2}\\mathrm{O}_{2}+2\\mathrm{H}^{+}+2\\mathrm{e}^{-}\\rightarrow\\mathrm{H}_{2}\\mathrm{O}\\\\\\\\n\\mathrm{E}_{\\mathrm{O}_{2}/\\mathrm{H}_{2}\\mathrm{O}}=+1.223\\mathrm{~V}\\n\\end{array}\\n\\nWill the permanganate ion, \\(\\mathrm{MnO}_{4}^{-}\\) liberate \\(\\mathrm{O}_{2}\\) from water in the presence of an acid?",
+"options": [
+"No because \\(E_{\\text{cell}}^{o}=-2.733\\mathrm{~V}\\)",
+"Yes, because \\(\\mathrm{E}_{\\text{cell}}^{o}=+0.287\\mathrm{~V}\\)",
+"No, because \\(\\mathrm{E}_{\\text{cell}}^{\\mathrm{o}}=-0.287\\mathrm{~V}\\)",
+"Yes, because \\(E_{\\text{cell}}^{o}=+2.733\\mathrm{~V}\\)"
+],
+"topic": "C-electrochemistry/0",
+"chapter": "C-electrochemistry",
+"source": "past",
+"likelihood": 0.702
+},
+{
+"q": "On electrolysis of dil.sulphuric acid using Platinum ( Pt ) electrode, the product obtained at anode will be :",
+"options": [
+"Hydrogen gas",
+"Oxygen gas",
+"\\( \\mathrm { H } _ { 2 } \\mathrm {~S} \\) gas",
+"\\( \\mathrm { SO } _ { 2 } \\) gas"
+],
+"topic": "C-electrochemistry/2",
+"chapter": "C-electrochemistry",
+"source": "past",
+"likelihood": 0.566
+},
+{
+"q": "The molar conductance of \\( \\mathrm { NaCl } , \\mathrm { HCl } \\) and \\( \\mathrm { CH } _ { 3 } \\mathrm { COONa } \\) at infinite dilution are 126.45, 426.16 and \\( 91.0 \\mathrm {~S} \\mathrm {~cm} ^ { 2 } \\mathrm {~mol} ^ { - 1 } \\) respectively. The molar conductance of \\( \\mathrm { CH } _ { 3 } \\mathrm { COOH } \\) at infinite dilution is. Choose the right option for your answer.",
+"options": [
+"\\( \\quad 390.71 \\mathrm {~S} \\mathrm {~cm} ^ { 2 } \\mathrm {~mol} ^ { - 1 } \\)",
+"\\( \\quad 698.28 \\mathrm {~S} \\mathrm {~cm} ^ { 2 } \\mathrm {~mol} ^ { - 1 } \\)",
+"\\( 540.48 \\mathrm {~S} \\mathrm {~cm} ^ { 2 } \\mathrm {~mol} ^ { - 1 } \\)",
+"\\( \\quad 201.28 \\mathrm {~S} \\mathrm {~cm} ^ { 2 } \\mathrm {~mol} ^ { - 1 } \\)"
+],
+"topic": "C-electrochemistry/1",
+"chapter": "C-electrochemistry",
+"source": "past",
+"likelihood": 0.408
+},
+{
+"q": "For a certain reaction, the rate \\( = \\mathrm { k } [ \\mathrm { A } ] ^ { 2 } [ \\mathrm {~B} ] \\), when the initial concentration of \\( A \\) is tripled keeping concentration of B constant, the initial rate would",
+"options": [
+"increase by a factor of three.",
+"decrease by a factor of nine.",
+"increase by a factor of six.",
+"increase by a factor of nine."
+],
+"topic": "C-chemical-kinetics/0",
+"chapter": "C-chemical-kinetics",
+"source": "past",
+"likelihood": 0.776
+},
+{
+"q": "The rate law of a reaction is rate = k[A]\\(^1\\)[B]\\(^1\\). If [A] is made 3 times and [B] 3 times, the rate becomes",
+"options": [
+"18 times",
+"6 times",
+"9 times",
+"12 times"
+],
+"topic": "C-chemical-kinetics/0",
+"chapter": "C-chemical-kinetics",
+"source": "new",
+"likelihood": 0.442
+},
+{
+"q": "The calculated spin only magnetic moment of \\( \\mathrm { Cr } ^ { 2 + } \\) ion is:",
+"options": [
+"3.87 BM",
+"4.90 BM",
+"5.92 BM",
+"2.84 BM"
+],
+"topic": "C-coordination-compounds/0",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.824
+},
+{
+"q": "Given below are two statements : Statement I : [Co(NH3)6]3+ is a homoleptic complex whereas [Co(NH3)4Cl2]+ is a heteroleptic complex. Statement II : Complex [Co(NH3)6]3+ has only one kind of ligand but [Co(NH3)4Cl2]+ has more than one kind of ligand. In the light of the above statements, choose the correct answer from the options given below",
+"options": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"topic": "C-coordination-compounds/2",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.811
+},
+{
+"q": "The spin-only magnetic moment of [Fe(CN)₆]⁴⁻, containing Fe²⁺ (d⁶), is",
+"options": [
+"3.87 BM",
+"2.83 BM",
+"4.90 BM",
+"0 BM"
+],
+"topic": "C-coordination-compounds/0",
+"chapter": "C-coordination-compounds",
+"source": "new",
+"likelihood": 0.519
+},
+{
+"q": "The order of energy absorbed which is responsible for the color of complexes A. \\( \\left[ \\mathrm { Ni } \\left( \\mathrm { H } _ { 2 } \\mathrm { O } \\right) _ { 2 } ( \\mathrm { en } ) _ { 2 } \\right] ^ { 2 + } \\) B. \\( \\left[ \\mathrm { Ni } \\left( \\mathrm { H } _ { 2 } \\mathrm { O } \\right) _ { 4 } ( \\mathrm { en } ) \\right] ^ { 2 + } \\) and C. \\( \\left[ \\mathrm { Ni } ( \\mathrm { en } ) _ { 3 } \\right] ^ { 2 + } \\) is",
+"options": [
+"\\( \\mathrm { B } > \\mathrm { A } > \\mathrm { C } \\)",
+"\\( \\mathrm { A } > \\mathrm { B } > \\mathrm { C } \\)",
+"\\( \\mathrm { C } > \\mathrm { B } > \\mathrm { A } \\)",
+"\\( \\mathrm { C } > \\mathrm { A } > \\mathrm { B } \\)"
+],
+"topic": "C-coordination-compounds/2",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.497
+},
+{
+"q": "Identify the statement that is incorrect regarding chirality",
+"options": [
+"A racemic mixture shows zero optical rotation",
+"SN1 reaction yields a 1:1 mixture of both enantiomers",
+"The product obtained by SN2 reaction of haloalkane having chirality at the reactive site shows the inversion of configuration",
+"Enantiomers are superimposable mirror images on each other"
+],
+"topic": "C-haloalkanes-and-haloarenes/0",
+"chapter": "C-haloalkanes-and-haloarenes",
+"source": "past",
+"likelihood": 0.719
+},
+{
+"q": "The major product formed in dehydrohalogenation reaction of 2 -Bromo pentane is Pent-2-ene. This product formation is based on?",
+"options": [
+"Hund's Rule",
+"Hofmann Rule",
+"Huckel's Rule",
+"Saytzeff's Rule"
+],
+"topic": "C-haloalkanes-and-haloarenes/1",
+"chapter": "C-haloalkanes-and-haloarenes",
+"source": "past",
+"likelihood": 0.456
+},
+{
+"q": "Which amongst the following will be most readily dehydrated under acidic conditions?",
+"options": [
+"image_765.png",
+"image_766.png",
+"image_767.png",
+"image_768.png"
+],
+"topic": "C-alcohols-phenols-and-ethers/0",
+"chapter": "C-alcohols-phenols-and-ethers",
+"source": "past",
+"likelihood": 0.624
+},
+{
+"q": "Identify the correct statements from the following : (a) \\( \\mathrm { CO } _ { 2 } ( \\mathrm {~g} ) \\) is used as refrigerant for ice-cream and frozen food. (b) The structure of \\( \\mathrm { C } _ { 60 } \\) contains twelve six carbon rings and twenty five carbon rings. (c) ZSM-5, a type of zeolite, is used to convert alcohols into gasoline. (d) CO is colorless and odourless gas.",
+"options": [
+"(a), (b) and (c) only",
+"(a) and (c) only",
+"(b) and (c) only",
+"(c) and (d) only"
+],
+"topic": "C-alcohols-phenols-and-ethers/1",
+"chapter": "C-alcohols-phenols-and-ethers",
+"source": "past",
+"likelihood": 0.416
+},
+{
+"q": "Weight (g) of two moles of the organic compound, which is obtained by heating sodium ethanoate with sodium hydroxide in presence of calcium oxide is :",
+"options": [
+"18",
+"16",
+"32",
+"30"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.856
+},
+{
+"q": "Reaction between benzaldehyde and acetophenone in presence of dilute NaOH is known as :",
+"options": [
+"Aldol condensation",
+"Cannizzaro's reaction",
+"Cross Cannizzaro's reaction",
+"Cross Aldol condensation"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/1",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.715
+},
+{
+"q": "Identify the major product obtained in the following reaction :",
+"options": [
+"image_756.png",
+"image_757.png",
+"image_758.png",
+"image_759.png"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.577
+},
+{
+"q": "In Lassaigne's extract of an organic compound, both nitrogen and sulphur are present, which gives blood red colour with \\( \\mathrm { Fe } ^ { 3 + } \\) due to the formation of -",
+"options": [
+"\\( [ \\mathrm { Fe } ( \\mathrm { SCN } ) ] ^ { 2 + } \\)",
+"\\( \\mathrm { Fe } _ { 4 } \\left[ \\mathrm { Fe } ( \\mathrm { CN } ) _ { 6 } \\right] _ { 3 } \\cdot \\mathrm { xH } _ { 2 } \\mathrm { O } \\)",
+"NaSCN",
+"\\( \\left[ \\mathrm { Fe } ( \\mathrm { CN } ) _ { 5 } \\mathrm { NOS } \\right] ^ { 4 - } \\)"
+],
+"topic": "C-amines/0",
+"chapter": "C-amines",
+"source": "past",
+"likelihood": 0.768
+},
+{
+"q": "The compound that does not undergo Friedel-Crafts alkylation reaction but gives a positive carbylamine test is :",
+"options": [
+"Aniline",
+"Pyridine",
+"N-methylaniline",
+"Triethylamine"
+],
+"topic": "C-amines/0",
+"chapter": "C-amines",
+"source": "past",
+"likelihood": 0.429
+},
+{
+"q": "Given below are two statements : Statement I : Aspirin and Paracetamol belong to the class of narcotic analgesics. Statement II : Morphine and Heroin are non-narcotic analgesics. In the light of the above statements, choose the correct answer from the options given below.",
+"options": [
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false.",
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true."
+],
+"topic": "C-biomolecules-chemistry/0",
+"chapter": "C-biomolecules-chemistry",
+"source": "past",
+"likelihood": 0.551
+},
+{
+"q": "The incorrect statement regarding enzymes is",
+"options": [
+"Enzymes are biocatalysts.",
+"Like chemical catalysts enzymes reduce the activation energy of bio processes.",
+"Enzymes are polysaccharides.",
+"Enzymes are very specific for a particular reaction and substrate."
+],
+"topic": "C-biomolecules-chemistry/1",
+"chapter": "C-biomolecules-chemistry",
+"source": "past",
+"likelihood": 0.438
+},
+{
+"q": "Which one of the following belongs to the family Muscidae?",
+"options": [
+"Grasshopper",
+"Cockroach",
+"House fly",
+"Fire fly"
+],
+"topic": "B-the-living-world/0",
+"chapter": "B-the-living-world",
+"source": "past",
+"likelihood": 0.421
+},
+{
+"q": "Which of the following is a correct statement?",
+"options": [
+"Cyanobacteria are a group of autotrophic organisms classified under Kingdom Monera.",
+"Mycoplasma have DNA, Ribosome and cell wall.",
+"Slime moulds are saprophytic organisms classified under Kingdom Monera.",
+"Bacteria are exclusively heterotrophic organisms."
+],
+"topic": "B-biological-classification/0",
+"chapter": "B-biological-classification",
+"source": "past",
+"likelihood": 0.692
+},
+{
+"q": "Which of the following statements is incorrect?",
+"options": [
+"Yeasts have filamentous bodies with Iong thread-like hyphae.",
+"Morels and truffles are edible delicacies.",
+"Claviceps is a source of many alkaloid and LSD.",
+"Conidia are produced exogenously and ascospores endogenously."
+],
+"topic": "B-biological-classification/2",
+"chapter": "B-biological-classification",
+"source": "past",
+"likelihood": 0.53
+},
+{
+"q": "Which of the following algae contains mannitol as reserve food material?",
+"options": [
+"Gracilaria",
+"Volvox",
+"Ulothrix",
+"Ectocarpus"
+],
+"topic": "B-plant-kingdom/0",
+"chapter": "B-plant-kingdom",
+"source": "past",
+"likelihood": 0.717
+},
+{
+"q": "The gametophyte is not an independent, free-living generation in",
+"options": [
+"Pinus",
+"Polytrichum",
+"Adiantum",
+"Marchantia"
+],
+"topic": "B-plant-kingdom/4",
+"chapter": "B-plant-kingdom",
+"source": "past",
+"likelihood": 0.472
+},
+{
+"q": "Exoskeleton of arthropods is composed of",
+"options": [
+"Cellulose",
+"Chitin",
+"Glucosamine",
+"Cutin"
+],
+"topic": "B-animal-kingdom/0",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.796
+},
+{
+"q": "The unique mammalian characteristics are:",
+"options": [
+"pinna, monocondylic skull and mammary glands",
+"hairs, tympanic membrane and mammary glands",
+"hairs, pinna and mammary glands",
+"hairs, pinna and indirect development"
+],
+"topic": "B-animal-kingdom/1",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.725
+},
+{
+"q": "Radial symmetry is NOT found in adults of phylum \\( \\qquad \\)",
+"options": [
+"Echinodermata",
+"Ctenophora",
+"Hemichordata",
+"Coelenterata"
+],
+"topic": "B-animal-kingdom/0",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.472
+},
+{
+"q": "The flowers are Zygomorphic in: (A) Mustard (B) Gulmohar (C) Cassia (D) Datura (E) Chilly",
+"options": [
+"(B), (C) Only",
+"(D), (E) Only",
+"(C), (D), (E) Only",
+"(A), (B), (C) Only"
+],
+"topic": "B-morphology-of-flowering-plants/1",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.855
+},
+{
+"q": "Family Fabaceae differs from Solanaceae and Liliaceae. With respect to the stamens, pick out the characteristics specific to family Fabaceae but not found in Solanaceae or Liliaceae.",
+"options": [
+"Epiphyllous and Dithecous anthers",
+"Diadelphous and Dithecous anthers",
+"Polyadelphous and epipetalous stamens",
+"Monoadelphous and Monothecous anthers"
+],
+"topic": "B-morphology-of-flowering-plants/1",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.574
+},
+{
+"q": "Identify the correct set of statements : (a) The leaflets are modified into pointed hard thorns in Citrus and Bougainvillea (b) Axillary buds form slender and spirally coiled tendrils in cucumber and pumpkin (c) Stem is flattened and fleshy in Opuntia and modified to perform the function of leaves (d) Rhizophora shows vertically upward growing roots that help to get oxygen for respiration (e) Subaerially growing stems in grasses and strawberry help in vegetative propagation Choose the correct answer from the options given below :",
+"options": [
+"(b) and (c) Only",
+"(a) and (d) Only",
+"(b), (c), (d) and (e) Only",
+"(a), (b), (d) and (e) Only"
+],
+"topic": "B-morphology-of-flowering-plants/0",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.486
+},
+{
+"q": "In old trees the greater part of secondary xylem is dark brown and resistant to insect attack due to : (a) secretion of secondary metabolities and their deposition in the lumen of vessels. (b) deposition of organic compounds like tannins and resins in the central layers of stem. (c) deposition of suberin and aromatic substances in the outer layer of stem. (d) deposition of tannins, gum, resin and aromatic substances in the peripheral layers of stem. (e) presence of parenchyma cells, functionally active xylem elements and essential oils. Choose the correct answer from the options given below:",
+"options": [
+"(a) and (b) Only",
+"(c) and (d) Only",
+"(d) and (e) Only",
+"(b) and (d) Only"
+],
+"topic": "B-anatomy-of-flowering-plants/0",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.827
+},
+{
+"q": "Identify the correct statements : A. Lenticels are the lens-shaped openings permitting the exchange of gases. B. Bark formed early in the season is called hard bark. C. Bark is a technical term that refers to all tissues exterior to vascular cambium. D. Bark refers to periderm and secondary phloem. E. Phellogen is single-layered in thickness.",
+"options": [
+"B and C only",
+"B, C and E only",
+"A and D only",
+"A, B and D only"
+],
+"topic": "B-anatomy-of-flowering-plants/2",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.6
+},
+{
+"q": "Which of the following helps in maintenance of the pressure gradient in sieve tubes?",
+"options": [
+"Albuminous cells",
+"Sieve cells",
+"Phloem parenchyma",
+"Companion cells"
+],
+"topic": "B-anatomy-of-flowering-plants/0",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.523
+},
+{
+"q": "The transverse section of a plant shows following anatomical features : (a) Large number of scattered vascular bundles surrounded by bundle sheath. (b) Large conspicuous parenchymatous ground tissue. (c) Vascular bundles conjoint and closed. (d) Phloem parenchyma absent. Identify the category of plant and its part :",
+"options": [
+"Monocotyledonous stem",
+"Monocotyledonous root",
+"Dicotyledonous stem",
+"Dicotyledonous root"
+],
+"topic": "B-anatomy-of-flowering-plants/1",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.464
+},
+{
+"q": "Match List I with List II: List I List II A. Unicellular glandular epithelium I. Salivary glands B. Compound epithelium II. Pancreas C. Multicellular glandular epithelium III. Goblet cells of alimentary canal D. Endocrine glandular epithelium IV. Moist surface of buccal cavity Choose the correct answer from the options given below:",
+"options": [
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-IV, C-I, D-II",
+"A-II, B-I, C-IV, D-III"
+],
+"topic": "B-structural-organisation-in-animals/0",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.826
+},
+{
+"q": "Which of the following is characteristic feature of cockroach regarding sexual dimorphism ?",
+"options": [
+"Presence of anal cerci",
+"Dark brown body colour and anal cerci",
+"Presence of anal styles",
+"Presence of sclerites"
+],
+"topic": "B-structural-organisation-in-animals/1",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.661
+},
+{
+"q": "Match List-I with List-II List-I List-II (a) Bronchioles (i) Dense Regular Connective Tissue (b) Goblet Cell (ii) Loose Connective Tissue (c) Tendons (iii) Glandular Tissue (d) Adipose Tissue (iv) Ciliated Epithelium Choose the correct answer from the options given below:",
+"options": [
+")a ( - ) iv(, )b ( - ) iii(, )c ( - ) i(, )d ( - ) ii(",
+")a ( - ) i(, )b ( - ) ii(, )c ( - ) iii(, )d ( - ) iv(",
+")a ( - ) ii(, )b ( - ) i(, )c ( - ) iv(, )d ( - ) iii(",
+")a ( - ) iii(, )b ( - ) iv(, )c ( - ) ii(, )d ( - ) i("
+],
+"topic": "B-structural-organisation-in-animals/0",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.522
+},
+{
+"q": "The organelles that are included in the endomembrane system are:",
+"options": [
+"Endoplasmic reticulum, Golgi complex, Lysosomes and Vacuoles",
+"Golgi complex, Mitochondria, Ribosomes and Lysosomes",
+"Golgi complex, Endoplasmic reticulum, Mitochondria and Lysosomes",
+"Endoplasmic reticulum, Mitochondria, Ribosomes and Lysosomes"
+],
+"topic": "B-cell-the-unit-of-life/0",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.66
+},
+{
+"q": "Which of the following components provides sticky character to the bacterial cell ?",
+"options": [
+"Cell wall",
+"Nuclear membrane",
+"Plasma membrane",
+"Glycocalyx"
+],
+"topic": "B-cell-the-unit-of-life/3",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.558
+},
+{
+"q": "Which of the following statements regarding mitochondria is incorrect?",
+"options": [
+"Outer membrane is permeable to monomers of carbohydrates, fats and proteins.",
+"Enzymes of electron transport are embedded in outer membrane.",
+"Inner membrane is convoluted with infoldings.",
+"Mitochondrial matrix contains single circular DNA molecule and ribosomes."
+],
+"topic": "B-cell-the-unit-of-life/1",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.52
+},
+{
+"q": "Match List-I with List-II. List-I List-II (a) Metacentric chromosome (i) Centromere situated close to the end forming one extremely short and one very long arms (b) Acrocentric chromosome (ii) Centromere at the terminal end (c) Submetacentric (iii) Centromere in the middle forming two equal arms of chromosomes (d) Telocentric chromosome (iv) Centromere slightly away from the middle forming one shorter arm and one longer arm Choose the correct answer from the options given below :",
+"options": [
+"(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+"(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+"(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+],
+"topic": "B-cell-the-unit-of-life/2",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.473
+},
+{
+"q": "Which of the following are not fatty acids? A. Glutamic acid B. Arachidonic acid C. Palmitic acid D. Lecithin E. Aspartic acid Choose the correct answer from the options given below :",
+"options": [
+"C, D and E only",
+"A and B only",
+"A, D and E only",
+"B and C only"
+],
+"topic": "B-biomolecules/1",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.778
+},
+{
+"q": "Which one of the following is the most abundant protein in the animals?",
+"options": [
+"Lectin",
+"Insulin",
+"Haemoglobin",
+"Collagen"
+],
+"topic": "B-biomolecules/0",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.712
+},
+{
+"q": "Melonate inhibits the growth of pathogenic bacteria by inhibiting the activity of",
+"options": [
+"Dinitrogenase",
+"Succinic dehydrogenase",
+"Amylase",
+"Lipase"
+],
+"topic": "B-biomolecules/2",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.613
+},
+{
+"q": "Identify the substances having glycosidic bond and peptide bond, respectively in their structure :",
+"options": [
+"Chitin, cholesterol",
+"Glycerol, trypsin",
+"Cellulose, lecithin",
+"Inulin, insulin"
+],
+"topic": "B-biomolecules/1",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.444
+},
+{
+"q": "The process of appearance of recombination nodules occurs at which sub stage of prophase I in meiosis?",
+"options": [
+"Diakinesis",
+"Zygotene",
+"Pachytene",
+"Diplotene"
+],
+"topic": "B-cell-cycle-and-cell-division/0",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.71
+},
+{
+"q": "Select the incorrect statement with reference to mitosis",
+"options": [
+"Spindle fibers attach to centromere of chromosomes.",
+"Chromosomes decondense at telophase.",
+"Splitting of centromere occurs at anaphase.",
+"All the chromosomes lie at the equator at metaphase."
+],
+"topic": "B-cell-cycle-and-cell-division/1",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.63
+},
+{
+"q": "Match List I with List II : List I A. M Phase B. \\( \\mathrm { G } _ { 2 } \\) Phase C. Quiescent stage D. \\( G _ { 1 } \\) Phase List II I. Proteins are synthesized II. Inactive phase III. Interval between mitosis and initiation of DNA replication IV. Equational division Choose the correct answer from the options given below :",
+"options": [
+"A-II, B-IV, C-I, D-III",
+"A-III, B-II, C-IV, D-I",
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-I, C-II, D-III"
+],
+"topic": "B-cell-cycle-and-cell-division/2",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.601
+},
+{
+"q": "Which of the following statements is incorrect?",
+"options": [
+"Stroma lamellae have PS I only and lack NADP reductase.",
+"Grana lamellae have both PS I and PS II.",
+"Cyclic photophosphorylation involves both PS I and PS II.",
+"Both ATP and NADPH \\( + \\mathrm { H } ^ { + } \\) are synthesized during non-cyclic photophosphorylation."
+],
+"topic": "B-photosynthesis-in-higher-plants/0",
+"chapter": "B-photosynthesis-in-higher-plants",
+"source": "past",
+"likelihood": 0.676
+},
+{
+"q": "How many molecules of ATP and NADPH are required for every molecule of CO2 fixed in the Calvin cycle?",
+"options": [
+"2 molecules of ATP and 3 molecules of NADPH",
+"2 molecules of ATP and 2 molecules of NADPH",
+"3 molecules of ATP and 3 molecules of NADPH",
+"3 molecules of ATP and 2 molecules of NADPH"
+],
+"topic": "B-photosynthesis-in-higher-plants/1",
+"chapter": "B-photosynthesis-in-higher-plants",
+"source": "past",
+"likelihood": 0.642
+},
+{
+"q": "What is the role of NAD+ in cellular respiration?",
+"options": [
+"It functions as an enzyme.",
+"It functions as an electron carrier.",
+"It is a nucleotide source for ATP synthesis.",
+"It is the final electron acceptor for anaerobic respiration."
+],
+"topic": "B-respiration-in-plants/2",
+"chapter": "B-respiration-in-plants",
+"source": "past",
+"likelihood": 0.437
+},
+{
+"q": "Which of the following are correct about cellular respiration? A. Cellular respiration is the breaking of \\( \\mathrm { C } - \\mathrm { C } \\) bonds of complex organic molecules by oxidation. B. The entire cellular respiration takes place in Mitochondria. C. Fermentation takes place under anaerobic condition in germinating seeds. D. The fate of pyruvate formed during glycolysis depends on the type of organism also. E. Water is formed during respiration as a result of \\( \\mathrm { O } _ { 2 } \\) accepting electrons and getting reduced.",
+"options": [
+"A, C, D, E only",
+"A, B, E only",
+"A, B, C, E only",
+"B, C, D, E only"
+],
+"topic": "B-respiration-in-plants/0",
+"chapter": "B-respiration-in-plants",
+"source": "past",
+"likelihood": 0.42
+},
+{
+"q": "Spraying sugarcane crop with which of the following plant growth regulators, increases the length of stem, thus, increasing the yield?",
+"options": [
+"Auxin",
+"Gibberellin",
+"Cytokinin",
+"Abscisic acid"
+],
+"topic": "B-plant-growth-and-development/0",
+"chapter": "B-plant-growth-and-development",
+"source": "past",
+"likelihood": 0.769
+},
+{
+"q": "Spraying of which of the following phytohormone on juvenile conifers helps in hastening the maturity period, that leads to early seed production?",
+"options": [
+"Abscisic Acid",
+"Indole-3-butyric Acid",
+"Gibberellic Acid",
+"Zeatin"
+],
+"topic": "B-plant-growth-and-development/0",
+"chapter": "B-plant-growth-and-development",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "Which of the following represents the total lung capacity?",
+"options": [
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} \\)",
+"IRV + ERV",
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} + \\mathrm{RV} \\)",
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} - \\mathrm{RV} \\)"
+],
+"topic": "B-breathing-and-exchange-of-gases/0",
+"chapter": "B-breathing-and-exchange-of-gases",
+"source": "past",
+"likelihood": 0.674
+},
+{
+"q": "The partial pressures (in mm Hg) of oxygen (O2) and carbon dioxide (CO2) at alveoli (the site of diffusion) are :",
+"options": [
+"pO2 = 95 and pCO2 = 40",
+"pO2 = 159 and pCO2 = 0.3",
+"pO2 = 104 and pCO2 = 40",
+"pO2 = 40 and pCO2 = 45"
+],
+"topic": "B-breathing-and-exchange-of-gases/1",
+"chapter": "B-breathing-and-exchange-of-gases",
+"source": "past",
+"likelihood": 0.457
+},
+{
+"q": "Which one of the following statements is correct?",
+"options": [
+"The tricuspid and the bicuspid valves open due to the pressure exerted by the simultaneous contraction of the atria",
+"Blood moves freely from atrium to the ventricle during joint diastole",
+"Increased ventricular pressure causes closing of the semilunar valves",
+"The atrio-ventricular node (AVN) generates an action potential to stimulate atrial contraction"
+],
+"topic": "B-body-fluids-and-circulation/1",
+"chapter": "B-body-fluids-and-circulation",
+"source": "past",
+"likelihood": 0.659
+},
+{
+"q": "Persons with 'AB' blood group are called as \"Universal recipients\". This is due to :",
+"options": [
+"Absence of antigens A and B in plasma",
+"Presence of antibodies, anti-A and anti-B, on RBCs",
+"Absence of antibodies, anti-A and anti-B, in plasma",
+"Absence of antigens A and B on the surface of RBCs"
+],
+"topic": "B-body-fluids-and-circulation/0",
+"chapter": "B-body-fluids-and-circulation",
+"source": "past",
+"likelihood": 0.622
+},
+{
+"q": "Match the items given in Column I with those in Column II and select the correct option given below: Column I Column II (Function) (Part of Excretory system) a. Ultrafiltration i. Henle's loop b. Concentration ii. Ureter of urine c. Transport of iii. Urinary bladder urine d. Storage of iv. Malpighian urine corpuscle v. Proximal convoluted tubule a b c d",
+"options": [
+"v iv i ii",
+"iv i ii iii",
+"iv v ii iii",
+"v iv i iii"
+],
+"topic": "B-excretory-products-and-their-elimination/0",
+"chapter": "B-excretory-products-and-their-elimination",
+"source": "past",
+"likelihood": 0.763
+},
+{
+"q": "Choose the correct statement given below regarding juxta medullary nephron",
+"options": [
+"Juxta medullary nephrons are located in the columns of Bertini.",
+"Renal corpuscle of juxta medullary nephron lies in the outer portion of the renal medulla.",
+"Loop of Henle of juxta medullary nephron runs deep into medulla.",
+"Juxta medullary nephrons outnumber the cortical nephrons."
+],
+"topic": "B-excretory-products-and-their-elimination/0",
+"chapter": "B-excretory-products-and-their-elimination",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "Match List-I with List-II List -I List -II (a) (b) (c) (d) ( )i (ii) (iii) (iv) Scapula Cranium Sternum Vertebral column Flat bone Cartilaginous joints Fibrous joints Triangular flat bone Choose the correct answer from the options given below (a) (b) (c) (d)",
+"options": [
+"(i) (iii) (ii) (iv)",
+"(ii) (iii) (iv) (i)",
+"(iv) (ii) (iii) (i)",
+"(iv) (iii) (ii) (i)"
+],
+"topic": "B-locomotion-and-movement/1",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.532
+},
+{
+"q": "Which of the following statements are correct regarding skeletal muscle? A. Muscle bundles are held together by collagenous connective tissue layer called fascicle. B. Sarcoplasmic reticulum of muscle fibre is a store house of calcium ions. C. Striated appearance of skeletal muscle fibre is due to distribution pattern of actin and myosin proteins. D. \\( M \\) line is considered as functional unit of contraction called sarcomere.",
+"options": [
+"C and D only",
+"A, B and C only",
+"B and C only",
+"A, C and D only"
+],
+"topic": "B-locomotion-and-movement/0",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.437
+},
+{
+"q": "Chronic auto immune disorder affecting neuro muscular junction leading to fatigue, weakening and paralysis of skeletal muscle is called as",
+"options": [
+"Gout Muscular dystrophy",
+"Arthritis",
+"Muscular dystrophy",
+"Myasthenia gravis"
+],
+"topic": "B-locomotion-and-movement/2",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.429
+},
+{
+"q": "Which one of the following statement is not correct ?",
+"options": [
+"Retinal is the light absorbing portion of visual photopigments.",
+"In retina the rods have the photo pigment rhodopsin while cones have three different photopigments",
+"Retinal is derivative of Vitamin C",
+"Rhodopsin is the purplish red protein present in rods only"
+],
+"topic": "B-neural-control-and-coordination/2",
+"chapter": "B-neural-control-and-coordination",
+"source": "past",
+"likelihood": 0.494
+},
+{
+"q": "Which part of the brain is responsible for thermoregulation?",
+"options": [
+"Cerebrum",
+"Hypothalamus",
+"Corpus callosum",
+"Medulla oblongata"
+],
+"topic": "B-neural-control-and-coordination/1",
+"chapter": "B-neural-control-and-coordination",
+"source": "past",
+"likelihood": 0.445
+},
+{
+"q": "Select the correct statement.",
+"options": [
+"Glucocorticoids stimulate gluconeogenesis.",
+"Glucagon is associated with hypoglycemia.",
+"Insulin acts on pancreatic cells and adipocytes.",
+"Insulin is associated with hyperglycemia."
+],
+"topic": "B-chemical-coordination-and-integration/0",
+"chapter": "B-chemical-coordination-and-integration",
+"source": "past",
+"likelihood": 0.836
+},
+{
+"q": "Changes in GnRH pulse frequency in females is controlled by circulating levels of",
+"options": [
+"Estrogen and progesterone",
+"Estrogen and inhibin",
+"Progesterone only",
+"Progesterone and inhibin"
+],
+"topic": "B-chemical-coordination-and-integration/0",
+"chapter": "B-chemical-coordination-and-integration",
+"source": "past",
+"likelihood": 0.54
+},
+{
+"q": "The term used for transter of pollen grains from anthers of one plant to stigma of a different plant which, during pollination, brings genetically different types of pollen grains to stigma, is :",
+"options": [
+"Geitonogamy",
+"Chasmogamy",
+"Cleistogamy",
+"Xenogamy"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/2",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.716
+},
+{
+"q": "In angiosperm, the haploid, diploid and triploid structures of a fertilized embryo sac sequentially are :",
+"options": [
+"Synergids, antipodals and Polar nuclei",
+"Synergids, Primary endosperm nucleus and zygote",
+"Antipodals, synergids, and primary endosperm nucleus",
+"Synergids, Zygote and Primary endosperm nucleus"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/1",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.617
+},
+{
+"q": "Pinus seed cannot germinate and establish without fungal association. This is because :",
+"options": [
+"its embryo is immature.",
+"it has obligate association with mycorrhizae.",
+"it has very hard seed coat.",
+"its seeds contain inhibitors that prevent germination."
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/3",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.53
+},
+{
+"q": "What is the function of tassels in the corn cob?",
+"options": [
+"To protect seeds",
+"To attract insects",
+"To trap pollen grains",
+"To disperse pollen grains"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/0",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.512
+},
+{
+"q": "Which of the following statements are true for spermatogenesis but do not hold true for Oogenesis? (a) It results in the formation of haploid gametes (b) Differentiation of gamete occurs after the completion of meiosis (c) Meiosis occurs continuously in a mitotically dividing stem cell population (d) It is controlled by the Luteinising hormone (LH) and Follicle Stimulating Hormone (FSH) secreted by the anterior pituitary (e) It is initiated at puberty Choose the most appropriate answer from the options given below:",
+"options": [
+"(c) and (e) only",
+"(b) and (c) only",
+"(b), (d) and (e) only",
+"(b), (c) and (e) only"
+],
+"topic": "B-human-reproduction/0",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.665
+},
+{
+"q": "Select the correct sequence for transport of sperm cells in male reproductive system.",
+"options": [
+"Testis \\( \\rightarrow \\) Epididymis \\( \\rightarrow \\) Vasa efferentia \\( \\rightarrow \\) Rete testis \\( \\rightarrow \\) Inguinal canal \\( \\rightarrow \\) Urethra",
+"Seminiferous tubules \\( \\rightarrow \\) Rete testis \\( \\rightarrow \\) Vasa efferentia \\( \\rightarrow \\) Epididymis \\( \\rightarrow \\) Vas deferens \\( \\rightarrow \\) Ejaculatory duct \\( \\rightarrow \\) Urethra \\( \\rightarrow \\) Urethral meatus",
+"Seminiferous tubules \\( \\rightarrow \\) Vasa efferentia \\( \\rightarrow \\) Epididymis \\( \\rightarrow \\) Inguinal canal \\( \\rightarrow \\) Urethra",
+"Testis \\( \\rightarrow \\) Epididymis \\( \\rightarrow \\) Vasa efferentia \\( \\rightarrow \\) Vas deferens \\( \\rightarrow \\) Ejaculatory duct \\( \\rightarrow \\) Inguinal canal \\( \\rightarrow \\) Urethra \\( \\rightarrow \\) Urethral meatus"
+],
+"topic": "B-human-reproduction/3",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.57
+},
+{
+"q": "Which of the following secretes the hormone, relaxin, during the later phase of pregnancy?",
+"options": [
+"Corpus luteum",
+"Foetus",
+"Uterus",
+"Graafian follicle"
+],
+"topic": "B-human-reproduction/2",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.523
+},
+{
+"q": "Section - B (Biology : Zoology) Which of these is not an important component of initiation of parturition in humans?",
+"options": [
+"Synthesis of prostaglandins",
+"Release of Oxytocin",
+"Release of Prolactin",
+"Increase in estrogen and progesterone ratio"
+],
+"topic": "B-human-reproduction/1",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.512
+},
+{
+"q": "Select the horomone-releasing Intra-Uterine Devices",
+"options": [
+"Progestasert, LNG-20",
+"Lippes Loop, Multiload 375",
+"Vaults, LNG-20",
+"Multiload 375, Progestasert"
+],
+"topic": "B-reproductive-health/0",
+"chapter": "B-reproductive-health",
+"source": "past",
+"likelihood": 0.747
+},
+{
+"q": "Lippe’s loop is a type of contraceptive used as:",
+"options": [
+"Cervical barrier",
+"Vault barrier",
+"Non-Medicated IUD",
+"Copper releasing IUD"
+],
+"topic": "B-reproductive-health/0",
+"chapter": "B-reproductive-health",
+"source": "past",
+"likelihood": 0.399
+},
+{
+"q": "The phenomenon of pleiotropism refers to",
+"options": [
+"more than two genes affecting a single character.",
+"presence of several alleles of a single gene controlling a single crossover.",
+"presence of two alleles, each of the two genes controlling a single trait.",
+"a single gene affecting multiple phenotypic expression."
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.95
+},
+{
+"q": "In Antirrhinum (Snapdragon), a red flower was crossed with a white flower and in \\( \\mathrm{F}_{1} \\) generation, pink flowers were obtained. When pink flowers were selfed, the \\( \\mathrm{F}_{2} \\) generation showed white, red and pink flowers.",
+"options": [
+"This experiment does not follow the Principle of Dominance.",
+"Pink colour in \\( F_{1} \\) is due to incomplete dominance.",
+"Ratio of \\( \\mathrm{F}_{2} \\) is \\( \\frac{1}{4} \\) (Red): \\( \\frac{2}{4} \\) (Pink): \\( \\frac{1}{4} \\) (White)",
+"Law of Segregation does not apply in this experiment."
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.799
+},
+{
+"q": "Which of the following occurs due to the presence of autosome linked dominant trait?",
+"options": [
+"Haemophilia",
+"Thalessemia",
+"Sickle cell anaemia",
+"Myotonic dystrophy"
+],
+"topic": "B-principles-of-inheritance-and-variation/2",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.71
+},
+{
+"q": "Among the following characters, which one was not considered by Mendel in his experiments on pea?",
+"options": [
+"Stem - Tall or Dwarf",
+"Trichomes-Glandular or non-glandular",
+"Seed - Green or Yellow",
+"Pod-İnflated or Constricted"
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.575
+},
+{
+"q": "Frequency of recombination between gene pairs on same chromosome as a measure of the distance between genes to map their position on chromosome, was used for the first time by",
+"options": [
+"Henking",
+"Thomas Hunt Morgan",
+"Sutton and Boveri",
+"Alfred Sturtevant"
+],
+"topic": "B-principles-of-inheritance-and-variation/1",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.548
+},
+{
+"q": "Expressed Sequence Tags (ESTs) refers to",
+"options": [
+"Certain important expressed genes.",
+"All genes that are expressed as RNA.",
+"All genes that are expressed as proteins.",
+"All genes whether expressed or unexpressed."
+],
+"topic": "B-molecular-basis-of-inheritance/2",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.852
+},
+{
+"q": "Which one of the following statements about Histones is wrong?",
+"options": [
+"The pH of histones is slightly acidic.",
+"Histones are rich in amino acids - Lysine and Arginine.",
+"Histones carry positive charge in the side chain.",
+"Histones are organized to form a unit of 8 molecules."
+],
+"topic": "B-molecular-basis-of-inheritance/0",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.632
+},
+{
+"q": "Given below are two statements: Statement I: RNA mutates at a faster rate. Statement II: Viruses having RNA genome and shorter life span mutate and evolve faster. In the light of the above statements, choose the correct answer from the options given below:",
+"options": [
+"Statement I false but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false.",
+"Statement I is true but Statement II is false."
+],
+"topic": "B-molecular-basis-of-inheritance/1",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.598
+},
+{
+"q": "What is the role of RNA polymerase III in the process of transcription in Eukaryotes?",
+"options": [
+"Transcription of only snRNAs",
+"Transcription of rRNAs (28S, 18S and 5.8S)",
+"Transcription of tRNA, 5 srRNA and snRNA",
+"Transcription of precursor of mRNA"
+],
+"topic": "B-molecular-basis-of-inheritance/2",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.569
+},
+{
+"q": "Expressed Sequence Tags (ESTs) refers to:",
+"options": [
+"Genes expressed as RNA",
+"Polypeptide expression",
+"DNA polymorphism",
+"Novel DNA sequences"
+],
+"topic": "B-molecular-basis-of-inheritance/5",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "Among the following sets of examples for divergent evolution, select the incorrect option :",
+"options": [
+"Brain of bat, man and cheetah",
+"Heart of bat, man and cheetah",
+"Forelimbs of man, bat and cheetah",
+"Eye of octopus, bat and man"
+],
+"topic": "B-evolution/0",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.723
+},
+{
+"q": "The factor that leads to Founder effect in a population is :",
+"options": [
+"Genetic recombination",
+"Mutation",
+"Genetic drift",
+"Natural selection"
+],
+"topic": "B-evolution/1",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.597
+},
+{
+"q": "From his experiments, S.L. Miller produced amino acids by mixing the following in a closed flask:",
+"options": [
+"CH4, H2, NH3 and water vapor at 600°C",
+"CH3, H2, NH3 and water vapor at 600°C",
+"CH4, H2, NH3 and water vapor at 800°C",
+"CH3, H2, NH4 and water vapor at 800°C"
+],
+"topic": "B-evolution/2",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "Identify the correct pair representing the causative agent of typhoid fever and the confirmatory test for typhoid.",
+"options": [
+"Plasmodium vivax / UTI test",
+"Streptococcus pneumoniae / Widal test",
+"Salmonella typhi/Anthrone test",
+"Salmonella typhi/Widal test"
+],
+"topic": "B-human-health-and-disease/0",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.781
+},
+{
+"q": "Select the incorrect statement with respect to acquired immunity",
+"options": [
+"Anamnestic response is elicited on subsequent encounters with the same pathogen",
+"Anamnestic response is due to memory of first encounter",
+"Acquired immunity is non-specific type of defense present at the time of birth",
+"Primary response is produced when our body encounters a pathogen for the first time"
+],
+"topic": "B-human-health-and-disease/1",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.686
+},
+{
+"q": "The infectious stage of Plasmodium that enters the human body is :",
+"options": [
+"Trophozoites",
+"Sporozoites",
+"Female gametocytes",
+"Male gametocytes"
+],
+"topic": "B-human-health-and-disease/0",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.448
+},
+{
+"q": "Given below are two statements: Statement I: Antibiotics are chemicals produced by microbes that kill other microbes. Statement II: Antibodies are chemicals formed in body that eliminate microbes. In the light of the above statements, choose the most appropriate answer from the options given below.",
+"options": [
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct",
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect"
+],
+"topic": "B-microbes-in-human-welfare/0",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.753
+},
+{
+"q": "Which of the following is put into Anaerobic sludge digester for further sewage treatment?",
+"options": [
+"Primary sludge",
+"Floating debris",
+"Effluents of primary treatment",
+"Activated sludge"
+],
+"topic": "B-microbes-in-human-welfare/1",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.522
+},
+{
+"q": "Identify the microorganism which is responsible for the production of an immunosuppressive molecule cyclosporin A :",
+"options": [
+"Trichoderma polysporum",
+"Clostridium butylicum",
+"Aspergillus niger",
+"Streptococcus cerevisiae"
+],
+"topic": "B-microbes-in-human-welfare/0",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.408
+},
+{
+"q": "Recombinant DNA molecule can be created normally by cutting the vector DNA and source DNA respectively with:",
+"options": [
+"Hind II, Hind II",
+"Hind II, Alu I",
+"Hind II, EcoR I",
+"Hind II, BamHI"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.921
+},
+{
+"q": "Upon exposure to UV radiation, DNA stained with ethidium bromide will show",
+"options": [
+"Bright orange colour",
+"Bright red colour",
+"Bright blue colour",
+"Bright yellow colour"
+],
+"topic": "B-biotechnology-principles-and-processes/1",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.726
+},
+{
+"q": "What is the fate of a piece of DNA carrying only gene of interest which is transferred into an alien organism? A. The piece of DNA would be able to multiply itself independently in the progeny cells of the organism. B. It may get integrated into the genome of the recipient. C. It may multiply and be inherited along with the host DNA. D. The alien piece of DNA is not an integral part of chromosome. E. It shows ability to replicate",
+"options": [
+"A and B only",
+"D and E only",
+"B and C only",
+"A and E only"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.72
+},
+{
+"q": "In a chromosome, there is a specific DNA sequence, responsible for initiating replication. It is called as:",
+"options": [
+"Recognition sequence",
+"Cloning site",
+"Restriction site",
+"ori site"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.465
+},
+{
+"q": "In gene gun method used to introduce alien DNA into host cells, microparticles of \\( \\qquad \\) metal are used.",
+"options": [
+"Silver",
+"Copper",
+"Zinc",
+"Tungsten or gold"
+],
+"topic": "B-biotechnology-and-its-applications/0",
+"chapter": "B-biotechnology-and-its-applications",
+"source": "past",
+"likelihood": 0.705
+},
+{
+"q": "Which one of the following techniques does not serve the purpose of early diagnosis of a disease for its early treatment?",
+"options": [
+"Enzyme Linked Immuno-Sorbent Assay (ELISA) technique",
+"Recombinant DNA Technology",
+"Serum and Urine analysis",
+"Polymerase Chain Reaction (PCR) technique"
+],
+"topic": "B-biotechnology-and-its-applications/1",
+"chapter": "B-biotechnology-and-its-applications",
+"source": "past",
+"likelihood": 0.562
+},
+{
+"q": "While explaining interspecific interaction of population, (+) sign is assigned for beneficial interaction, (-) sign is assigned for detrimental interaction and (0) for neutral interaction. Which of the following interactions can be assigned (+) for one species and (-) for another species involved in the interaction?",
+"options": [
+"Amensalism",
+"Commensalism",
+"Competition",
+"Predation"
+],
+"topic": "B-organisms-and-populations/1",
+"chapter": "B-organisms-and-populations",
+"source": "past",
+"likelihood": 0.697
+},
+{
+"q": "In the exponential growth equation \\( \\mathrm{N}_{\\mathrm{t}} = \\mathrm{N}_{\\mathrm{o}} \\mathrm{e}^{\\mathrm{rt}} \\), e represents:",
+"options": [
+"The base of exponential logarithms",
+"The base of natural logarithms",
+"The base of geometric logarithms",
+"The base of number logarithms"
+],
+"topic": "B-organisms-and-populations/0",
+"chapter": "B-organisms-and-populations",
+"source": "past",
+"likelihood": 0.633
+},
+{
+"q": "Which one of the following statements is NOT correct?",
+"options": [
+"The amount of some toxic substances of industrial waste water increases in the organisms at successive trophic levels.",
+"The micro-organisms involved in biodegradation of organic matter in a sewage polluted water body consume a lot of oxygen causing the death of aquatic organisms.",
+"Algal blooms caused by excess of organic matter in water improve water quality and promote fisheries.",
+"Water hyacinth grows abundantly in eutrophic water bodies and leads to an imbalance in the ecosystem dynamics of the water body."
+],
+"topic": "B-ecosystem/1",
+"chapter": "B-ecosystem",
+"source": "past",
+"likelihood": 0.63
+},
+{
+"q": "Identify the correct statements : A. Detrivores perform fragmentation. B. The humus is further degraded by some microbes during mineralization. C. Water soluble inorganic nutrients go down into the soil and get precipitated by a process called leaching. D. The detritus food chain begins with living organisms. E. Earthworms break down detritus into smaller particles by a process called catabolism.",
+"options": [
+"D, E, A only",
+"A, B, C only",
+"B, C, D only",
+"C, D, E only"
+],
+"topic": "B-ecosystem/0",
+"chapter": "B-ecosystem",
+"source": "past",
+"likelihood": 0.585
+},
+{
+"q": "Tropical regions show greatest level of species richness because A. Tropical latitudes have remained relatively undisturbed for millions of years, hence more time was available for species diversification. B. Tropical environments are more seasonal. C. More solar energy is available in tropics. D. Constant environments promote niche specialization. E. Tropical environments are constant and predictable. Choose the correct answer from the options given below",
+"options": [
+"A, C, D and E only",
+"A and B only",
+"A, B and E only",
+"A, B and D only"
+],
+"topic": "B-biodiversity-and-conservation/0",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.733
+},
+{
+"q": "An example of ex situ conservation is",
+"options": [
+"National Park",
+"Seed Bank",
+"Wildlife Sanctuary",
+"Sacred Grove"
+],
+"topic": "B-biodiversity-and-conservation/2",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.675
+},
+{
+"q": "Habitat loss and fragmentation, over exploitation, alien species invasion and co-extinction are causes for:",
+"options": [
+"Natality",
+"Population explosion",
+"Competition",
+"Biodiversity loss"
+],
+"topic": "B-biodiversity-and-conservation/1",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.45
+}
+]
+},
+"2026": {
+"topics": {
+"P-units-and-measurements/0": 1,
+"P-units-and-measurements/1": 1,
+"P-units-and-measurements/2": 1,
+"P-motion-in-a-straight-line/0": 1,
+"P-motion-in-a-plane/0": 1,
+"P-laws-of-motion/0": 1,
+"P-laws-of-motion/1": 1,
+"P-work-energy-and-power/0": 1,
+"P-system-of-particles-and-rotational-motion/0": 1,
+"P-gravitation/0": 1,
+"P-gravitation/3": 1,
+"P-mechanical-properties-of-solids/0": 1,
+"P-mechanical-properties-of-fluids/0": 1,
+"P-thermal-properties-of-matter/1": 1,
+"P-thermodynamics/0": 1,
+"P-kinetic-theory/0": 1,
+"P-oscillations/0": 2,
+"P-waves/0": 1,
+"P-electric-charges-and-fields/0": 1,
+"P-electric-charges-and-fields/1": 1,
+"P-electric-charges-and-fields/3": 1,
+"P-current-electricity/0": 4,
+"P-current-electricity/1": 1,
+"P-current-electricity/2": 1,
+"P-moving-charges-and-magnetism/0": 2,
+"P-magnetism-and-matter/0": 1,
+"P-electromagnetic-induction/0": 1,
+"P-alternating-current/0": 1,
+"P-electromagnetic-waves/0": 1,
+"P-ray-optics-and-optical-instruments/0": 1,
+"P-ray-optics-and-optical-instruments/2": 1,
+"P-ray-optics-and-optical-instruments/3": 1,
+"P-wave-optics/0": 1,
+"P-dual-nature-of-radiation-and-matter/0": 2,
+"P-dual-nature-of-radiation-and-matter/1": 1,
+"P-atoms/0": 1,
+"P-nuclei/0": 1,
+"P-semiconductor-electronics/0": 1,
+"P-semiconductor-electronics/1": 1,
+"C-some-basic-concepts-of-chemistry/0": 1,
+"C-some-basic-concepts-of-chemistry/1": 1,
+"C-structure-of-atom/0": 1,
+"C-structure-of-atom/1": 1,
+"C-classification-of-elements-and-periodicity/0": 2,
+"C-classification-of-elements-and-periodicity/1": 1,
+"C-chemical-bonding-and-molecular-structure/0": 3,
+"C-chemical-bonding-and-molecular-structure/1": 1,
+"C-chemical-bonding-and-molecular-structure/2": 1,
+"C-chemical-bonding-and-molecular-structure/3": 1,
+"C-equilibrium/0": 2,
+"C-equilibrium/4": 1,
+"C-equilibrium/5": 1,
+"C-redox-reactions/0": 1,
+"C-redox-reactions/1": 1,
+"C-hydrocarbons/0": 2,
+"C-hydrocarbons/1": 1,
+"C-hydrocarbons/3": 1,
+"C-solutions/0": 1,
+"C-solutions/1": 1,
+"C-electrochemistry/0": 1,
+"C-electrochemistry/1": 1,
+"C-electrochemistry/2": 1,
+"C-chemical-kinetics/0": 2,
+"C-coordination-compounds/0": 2,
+"C-coordination-compounds/2": 2,
+"C-haloalkanes-and-haloarenes/0": 1,
+"C-haloalkanes-and-haloarenes/1": 1,
+"C-alcohols-phenols-and-ethers/0": 1,
+"C-alcohols-phenols-and-ethers/1": 1,
+"C-aldehydes-ketones-and-carboxylic-acids/0": 2,
+"C-aldehydes-ketones-and-carboxylic-acids/1": 1,
+"C-amines/0": 2,
+"C-biomolecules-chemistry/0": 1,
+"C-biomolecules-chemistry/1": 1,
+"B-the-living-world/0": 1,
+"B-biological-classification/0": 1,
+"B-biological-classification/2": 1,
+"B-plant-kingdom/0": 1,
+"B-plant-kingdom/4": 1,
+"B-animal-kingdom/0": 2,
+"B-animal-kingdom/1": 1,
+"B-morphology-of-flowering-plants/0": 1,
+"B-morphology-of-flowering-plants/1": 2,
+"B-anatomy-of-flowering-plants/0": 2,
+"B-anatomy-of-flowering-plants/1": 1,
+"B-anatomy-of-flowering-plants/2": 1,
+"B-structural-organisation-in-animals/0": 2,
+"B-structural-organisation-in-animals/1": 1,
+"B-cell-the-unit-of-life/0": 1,
+"B-cell-the-unit-of-life/1": 1,
+"B-cell-the-unit-of-life/2": 1,
+"B-cell-the-unit-of-life/3": 1,
+"B-biomolecules/0": 1,
+"B-biomolecules/1": 2,
+"B-biomolecules/2": 1,
+"B-cell-cycle-and-cell-division/0": 1,
+"B-cell-cycle-and-cell-division/1": 1,
+"B-cell-cycle-and-cell-division/2": 1,
+"B-photosynthesis-in-higher-plants/0": 1,
+"B-photosynthesis-in-higher-plants/1": 1,
+"B-respiration-in-plants/0": 1,
+"B-respiration-in-plants/2": 1,
+"B-plant-growth-and-development/0": 2,
+"B-breathing-and-exchange-of-gases/0": 1,
+"B-breathing-and-exchange-of-gases/1": 1,
+"B-body-fluids-and-circulation/0": 1,
+"B-body-fluids-and-circulation/1": 1,
+"B-excretory-products-and-their-elimination/0": 2,
+"B-locomotion-and-movement/0": 1,
+"B-locomotion-and-movement/1": 1,
+"B-locomotion-and-movement/2": 1,
+"B-neural-control-and-coordination/1": 1,
+"B-neural-control-and-coordination/2": 1,
+"B-chemical-coordination-and-integration/0": 2,
+"B-sexual-reproduction-in-flowering-plants/0": 1,
+"B-sexual-reproduction-in-flowering-plants/1": 1,
+"B-sexual-reproduction-in-flowering-plants/2": 1,
+"B-sexual-reproduction-in-flowering-plants/3": 1,
+"B-human-reproduction/0": 1,
+"B-human-reproduction/1": 1,
+"B-human-reproduction/2": 1,
+"B-human-reproduction/3": 1,
+"B-reproductive-health/0": 2,
+"B-principles-of-inheritance-and-variation/0": 3,
+"B-principles-of-inheritance-and-variation/1": 1,
+"B-principles-of-inheritance-and-variation/2": 1,
+"B-molecular-basis-of-inheritance/0": 1,
+"B-molecular-basis-of-inheritance/1": 1,
+"B-molecular-basis-of-inheritance/2": 2,
+"B-molecular-basis-of-inheritance/5": 1,
+"B-evolution/0": 1,
+"B-evolution/1": 1,
+"B-evolution/2": 1,
+"B-human-health-and-disease/0": 2,
+"B-human-health-and-disease/1": 1,
+"B-microbes-in-human-welfare/0": 2,
+"B-microbes-in-human-welfare/1": 1,
+"B-biotechnology-principles-and-processes/0": 3,
+"B-biotechnology-principles-and-processes/1": 1,
+"B-biotechnology-and-its-applications/0": 1,
+"B-biotechnology-and-its-applications/1": 1,
+"B-organisms-and-populations/0": 1,
+"B-organisms-and-populations/1": 1,
+"B-ecosystem/0": 1,
+"B-ecosystem/1": 1,
+"B-biodiversity-and-conservation/0": 1,
+"B-biodiversity-and-conservation/1": 1,
+"B-biodiversity-and-conservation/2": 1
+},
+"questions": [
+{
+"q": "If E and G respectively denote energy and gravitational constant, then E/G has the dimensions of :",
+"options": [
+"[M] [L0] [T0]",
+"[M2] [L-2] [T-1]",
+"[M2] [L-1] [T0]",
+"[M] [L-1] [T-1]"
+],
+"topic": "P-units-and-measurements/0",
+"chapter": "P-units-and-measurements",
+"source": "past",
+"likelihood": 0.513
+},
+{
+"q": "A student measured the diameter of a small steel ball using a screw gauge of least count 0.001 cm . The main scale reading is 5 mm and zero of circular scale division coincides with 25 divisions above the reference level. If screw gauge has a zero error of - 0.004 cm , the correct diameter of the ball is",
+"options": [
+"0.053 cm",
+"0.525 cm",
+"0.521 cm",
+"0.529 cm"
+],
+"topic": "P-units-and-measurements/2",
+"chapter": "P-units-and-measurements",
+"source": "past",
+"likelihood": 0.327
+},
+{
+"q": "A physical quantity is given by \\(X = \\dfrac{a^{2} b^{1}}{c^{3}}\\). The percentage errors in the measurement of a, b and c are 1%, 2% and 3% respectively. The maximum percentage error in X is",
+"options": [
+"5 %",
+"6 %",
+"13 %",
+"15 %"
+],
+"topic": "P-units-and-measurements/1",
+"chapter": "P-units-and-measurements",
+"source": "new",
+"likelihood": 0.324
+},
+{
+"q": "A bullet from a gun is fired on a rectangular wooden block with velocity \\( u \\). When bullet travels 24 cm through the block along its length horizontally, velocity of bullet becomes \\( \\frac { u } { 3 } \\). Then it further penetrates into the block in the same direction before coming to rest exactly at the other end of the block. The total length of the block is :",
+"options": [
+"30 cm",
+"27 cm",
+"24 cm",
+"28 cm"
+],
+"topic": "P-motion-in-a-straight-line/0",
+"chapter": "P-motion-in-a-straight-line",
+"source": "past",
+"likelihood": 0.391
+},
+{
+"q": "A ball is projected with a speed of 40 m s\\(^{-1}\\) at an angle of 60° with the horizontal. The maximum height reached is (g = 10 m s\\(^{-2}\\))",
+"options": [
+"80 m",
+"69.3 m",
+"120 m",
+"60 m"
+],
+"topic": "P-motion-in-a-plane/0",
+"chapter": "P-motion-in-a-plane",
+"source": "new",
+"likelihood": 0.561
+},
+{
+"q": "A block of mass 4 kg on a rough horizontal surface (\\(\\mu = 0.5\\)) is pulled by a horizontal force of 28 N. Its acceleration is (g = 10 m s\\(^{-2}\\))",
+"options": [
+"2 m s\\(^{-2}\\)",
+"5.5 m s\\(^{-2}\\)",
+"7 m s\\(^{-2}\\)",
+"12 m s\\(^{-2}\\)"
+],
+"topic": "P-laws-of-motion/0",
+"chapter": "P-laws-of-motion",
+"source": "new",
+"likelihood": 0.667
+},
+{
+"q": "A bob is whirled in a horizontal circle by means of a string at an initial speed of 10 rpm . If the tension in the string is quadrupled while keeping the radius constant, the new speed is:",
+"options": [
+"20 rpm",
+"40 rpm",
+"5 rpm",
+"10 rpm"
+],
+"topic": "P-laws-of-motion/1",
+"chapter": "P-laws-of-motion",
+"source": "past",
+"likelihood": 0.424
+},
+{
+"q": "A force \\(F = 6 + 2x\\) newton acts on a particle along the x-direction, where x is in metres. The work done in displacing it from x = 0 to x = 2 m is",
+"options": [
+"10 J",
+"20 J",
+"16 J",
+"4 J"
+],
+"topic": "P-work-energy-and-power/0",
+"chapter": "P-work-energy-and-power",
+"source": "new",
+"likelihood": 0.654
+},
+{
+"q": "The radius of gyration of a solid sphere about a tangent, in terms of its radius R, is",
+"options": [
+"\\(\\sqrt{\\frac{5}{4}}\\,R\\)",
+"\\(\\sqrt{\\frac{7}{5}}\\,R\\)",
+"\\(\\sqrt{\\frac{3}{2}}\\,R\\)",
+"\\(\\sqrt{\\frac{1}{2}}\\,R\\)"
+],
+"topic": "P-system-of-particles-and-rotational-motion/0",
+"chapter": "P-system-of-particles-and-rotational-motion",
+"source": "new",
+"likelihood": 0.64
+},
+{
+"q": "At what height from the surface of earth the gravitational potential and the value of g are -5.4 x 10-7J kg-2 and 6.0 ms-2 respectively ? Take the radius of earth as 6400 km.",
+"options": [
+"2000 km",
+"2600 km",
+"1600 km",
+"1400 km"
+],
+"topic": "P-gravitation/0",
+"chapter": "P-gravitation",
+"source": "past",
+"likelihood": 0.604
+},
+{
+"q": "Two bodies of mass \\( m \\) and \\( 9 m \\) are placed at a distance \\( R \\). The gravitational potential on the line joining the bodies where the gravitational field equals zero, will be ( \\( G = \\) gravitational constant) :",
+"options": [
+"\\( - \\frac { 20 G m } { R } \\)",
+"\\( - \\frac { 8 G m } { R } \\)",
+"\\( - \\frac { 12 G m } { R } \\)",
+"\\( - \\frac { 16 G m } { R } \\)"
+],
+"topic": "P-gravitation/3",
+"chapter": "P-gravitation",
+"source": "past",
+"likelihood": 0.449
+},
+{
+"q": "Two wires of the same material have lengths in the ratio 1 : 2 and radii in the ratio 1 : 3. When stretched by the same force, their elongations are in the ratio",
+"options": [
+"3 : 2",
+"9 : 2",
+"1 : 18",
+"2 : 9"
+],
+"topic": "P-mechanical-properties-of-solids/0",
+"chapter": "P-mechanical-properties-of-solids",
+"source": "new",
+"likelihood": 0.559
+},
+{
+"q": "If a soap bubble expands, the pressure inside the bubble",
+"options": [
+"Increases",
+"Remains the same",
+"Is equal to the atmospheric pressure",
+"Decreases"
+],
+"topic": "P-mechanical-properties-of-fluids/0",
+"chapter": "P-mechanical-properties-of-fluids",
+"source": "past",
+"likelihood": 0.574
+},
+{
+"q": "The two ends of a metal rod are maintained at temperatures 100°C and 110°C. the rate of heat flow in the rod is found to be 4.0 J/s. If the ends are maintained at temperatures 200°C and 210°C, the rate of heat flow will be:",
+"options": [
+"4.0 J/s",
+"44.0 J/s",
+"16.8 J/s",
+"8.0 J/s"
+],
+"topic": "P-thermal-properties-of-matter/1",
+"chapter": "P-thermal-properties-of-matter",
+"source": "past",
+"likelihood": 0.326
+},
+{
+"q": "A gas is allowed to expand in a well insulated container against a constant external pressure of 2.5 atm from an initial volume of 2.50 L to a final volume of 4.50 L. The change in internal energy ΔU of the gas in joules will be",
+"options": [
+"500 J",
+"505 J",
+"+505 J",
+"1136.25 J"
+],
+"topic": "P-thermodynamics/0",
+"chapter": "P-thermodynamics",
+"source": "past",
+"likelihood": 0.662
+},
+{
+"q": "The temperature of a gas is \\( - 50 ^ { \\circ } \\mathrm { C } \\). To what temperature the gas should be heated so that the rms speed is increased by 3 times?",
+"options": [
+"223 K",
+"\\( 669 ^ { \\circ } \\mathrm { C } \\)",
+"\\( 3295 ^ { \\circ } \\mathrm { C } \\)",
+"3097 K"
+],
+"topic": "P-kinetic-theory/0",
+"chapter": "P-kinetic-theory",
+"source": "past",
+"likelihood": 0.627
+},
+{
+"q": "A body is executing simple harmonic motion with frequency ' \\( n \\) ', the frequency of its potential energy is :",
+"options": [
+"2 n",
+"\\( 3 n \\)",
+"4 n",
+"n"
+],
+"topic": "P-oscillations/0",
+"chapter": "P-oscillations",
+"source": "past",
+"likelihood": 0.696
+},
+{
+"q": "A particle executes SHM given by \\(x = 10\\sin(2t + \\pi/4)\\), x in cm and t in s. The magnitude of its maximum acceleration is",
+"options": [
+"200 cm s\\(^{-2}\\)",
+"40 cm s\\(^{-2}\\)",
+"20 cm s\\(^{-2}\\)",
+"4 cm s\\(^{-2}\\)"
+],
+"topic": "P-oscillations/0",
+"chapter": "P-oscillations",
+"source": "new",
+"likelihood": 0.334
+},
+{
+"q": "The ratio of frequencies of fundamental harmonic produced by an open pipe to that of closed pipe having the same length is :",
+"options": [
+"\\( 3 : 1 \\)",
+"\\( 1 : 2 \\)",
+"\\( 2 : 1 \\)",
+"\\( 1 : 3 \\)"
+],
+"topic": "P-waves/0",
+"chapter": "P-waves",
+"source": "past",
+"likelihood": 0.398
+},
+{
+"q": "If \\( \\oint _ { S } \\vec { E } \\cdot \\overrightarrow { d S } = 0 \\) over a surface, then :",
+"options": [
+"the electric field inside the surface is necessarily uniform.",
+"the number of flux lines entering the surface must be equal to the number of flux lines leaving it.",
+"the magnitude of electric field on the surface is constant.",
+"all the charges must necessarily be inside the surface."
+],
+"topic": "P-electric-charges-and-fields/0",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.668
+},
+{
+"q": "A hollow metal sphere of radius \\( R \\) is uniformly charged. The electric field due to the sphere at a distance \\( r \\) from the centre:",
+"options": [
+"increases as \\( r \\) increases for \\( r < R \\) and for \\( r > R \\)",
+"zero as \\( r \\) increases for \\( r < R \\), decreases as \\( r \\) increases for \\( r > R \\)",
+"zero as \\( r \\) increases for \\( r < R \\), increases as increases for \\( r > R \\)",
+"decreases as \\( r \\) increases for \\( r < R \\) and for \\( r > R \\)"
+],
+"topic": "P-electric-charges-and-fields/1",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.438
+},
+{
+"q": "Polar molecules are the molecules :",
+"options": [
+"acquire a dipole moment only in the presence of electric field due to displacement of charges.",
+"acquire a dipole moment only when magnetic field is absent.",
+"having a permanent electric dipole moment.",
+"having zero dipole moment."
+],
+"topic": "P-electric-charges-and-fields/3",
+"chapter": "P-electric-charges-and-fields",
+"source": "past",
+"likelihood": 0.382
+},
+{
+"q": "A uniform wire of diameter \\( d \\) carries a current of 100 mA when the mean drift velocity of electrons in the wire is \\( v \\). For a wire of diameter \\( \\frac { d } { 2 } \\) of the same material to carry a current of 200 mA , the mean drift velocity of electrons in the wire is",
+"options": [
+"\\( 4 v \\)",
+"\\( 8 v \\)",
+"\\( v \\)",
+"\\( 2 v \\)"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.949
+},
+{
+"q": "A wire of resistance 4 Ω is stretched uniformly to 3 times its original length. Its new resistance is",
+"options": [
+"12 Ω",
+"108 Ω",
+"1.33 Ω",
+"36 Ω"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "new",
+"likelihood": 0.797
+},
+{
+"q": "The solids which have the negative temperature coefficient of resistance are :",
+"options": [
+"metals",
+"insulators only",
+"semiconductors only",
+"insulators and semiconductors"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.571
+},
+{
+"q": "\\( 41 \\quad 10 \\) resistors, each of resistance \\( R \\) are connected in series to a battery of emf \\( E \\) and negligible internal resistance. Then those are connected in parallel to the same battery, the current is increased \\( n \\) times. The value of \\( n \\) is :",
+"options": [
+"1000",
+"10",
+"100",
+"1"
+],
+"topic": "P-current-electricity/2",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.531
+},
+{
+"q": "A uniform metal wire of length / has \\( 10 \\Omega \\) resistance. Now this wire is stretched to a length \\( 2 / \\) and then bent to form a perfect circle. The equivalent resistance across any arbitrary diameter of that circle is",
+"options": [
+"\\( 10 \\Omega \\)",
+"\\( 5 \\Omega \\)",
+"\\( 40 \\Omega \\)",
+"\\( 20 \\Omega \\)"
+],
+"topic": "P-current-electricity/1",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.451
+},
+{
+"q": "Resistance of a carbon resistor determined from colour codes is \\( ( 22000 \\pm 5 \\\\% ) \\Omega \\). The colour of third band must be :",
+"options": [
+"Yellow",
+"Red",
+"Green",
+"Orange"
+],
+"topic": "P-current-electricity/0",
+"chapter": "P-current-electricity",
+"source": "past",
+"likelihood": 0.347
+},
+{
+"q": "A long straight wire carries a current of 20 A. The magnetic field at a perpendicular distance of 20 cm from it is (\\(\\mu_0 = 4\\pi\\times10^{-7}\\) T m A\\(^{-1}\\))",
+"options": [
+"\\(2\\times 10^{-5}\\) T",
+"\\(6.28\\times 10^{-5}\\) T",
+"\\(2\\times 10^{-7}\\) T",
+"\\(1\\times 10^{-5}\\) T"
+],
+"topic": "P-moving-charges-and-magnetism/0",
+"chapter": "P-moving-charges-and-magnetism",
+"source": "new",
+"likelihood": 0.791
+},
+{
+"q": "A metallic rod of mass per unit length \\( 0.5 \\mathrm {~kg} \\mathrm {~m} ^ { - 1 } \\) is lying horizontally on a smooth inclined plane which makes an angle of \\( 30 ^ { \\circ } \\) with the horizontal. The rod is not allowed to slide down by flowing a current through it when a magnetic field of induction 0.25 T is acting on it in the vertical direction. The current flowing in the rod to keep it stationary is",
+"options": [
+"14.76 A",
+"5.98 A",
+"\\( 7 \\cdot 14 \\mathrm {~A} \\)",
+"\\( \\quad 11 \\cdot 32 \\mathrm {~A} \\)"
+],
+"topic": "P-moving-charges-and-magnetism/0",
+"chapter": "P-moving-charges-and-magnetism",
+"source": "past",
+"likelihood": 0.464
+},
+{
+"q": "At a point A on the earth's surface the angle of \\( \\operatorname { dip } , \\delta = + 25 ^ { \\circ } \\). At a point \\( B \\) on the earth's surface the angle of \\( \\operatorname { dip } , \\delta = - 25 ^ { \\circ } \\ldots \\) We can interpret that:",
+"options": [
+"A and B are both located in the northern hemisphere.",
+"A is located in the southern hemisphere and \\( B \\) is located in the northern hemisphere.",
+"A is located in the northern hemisphere and \\( B \\) is located in the southern hemisphere.",
+"A and B are both located in the southern hemisphere."
+],
+"topic": "P-magnetism-and-matter/0",
+"chapter": "P-magnetism-and-matter",
+"source": "past",
+"likelihood": 0.339
+},
+{
+"q": "A sheet is placed on a horizontal surface in front of a strong magnetic pole. A force is needed to: A. hold the sheet there if it is magnetic. B. hold the sheet there if it is non-magnetic. C. move the sheet away from the pole with uniform velocity if it is conducting. D. move the sheet away from the pole with uniform velocity if it is both, non-conducting and non-polar. Choose the correct statement(s) from the options given below",
+"options": [
+"A and C only",
+"A, C, and D only",
+"C only",
+"B and D only"
+],
+"topic": "P-electromagnetic-induction/0",
+"chapter": "P-electromagnetic-induction",
+"source": "past",
+"likelihood": 0.558
+},
+{
+"q": "An ac source is connected to a capacitor C. Due to decrease in its operating frequency:",
+"options": [
+"capacitive reactance remains constant",
+"capacitive reactance decreases",
+"displacement current increases",
+"displacement current decreases"
+],
+"topic": "P-alternating-current/0",
+"chapter": "P-alternating-current",
+"source": "past",
+"likelihood": 0.663
+},
+{
+"q": "If the ratio of relative permeability and relative permittivity of a uniform medium is \\( 1 : 4 \\). The ratio of the magnitudes of electric field intensity \\( ( E ) \\) to the magnetic field intensity \\( ( H ) \\) of an EM wave propagating in that medium is \\( \\left( \\right. \\) Given that \\( \\left. \\sqrt { \\frac { \\mu _ { 0 } } { \\varepsilon _ { 0 } } } = 120 \\pi \\right) \\)",
+"options": [
+"\\( 30 \\pi : 1 \\)",
+"\\( 1 : 120 \\pi \\)",
+"\\( 60 \\pi : 1 \\)",
+"\\( 120 \\pi : 1 \\)"
+],
+"topic": "P-electromagnetic-waves/0",
+"chapter": "P-electromagnetic-waves",
+"source": "past",
+"likelihood": 0.589
+},
+{
+"q": "A convex lens of focal length 30 cm is placed in contact with a concave lens of focal length 60 cm. The power of the combination is",
+"options": [
+"1.67 D",
+"5 D",
+"-1.67 D",
+"3.33 D"
+],
+"topic": "P-ray-optics-and-optical-instruments/0",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "new",
+"likelihood": 0.633
+},
+{
+"q": "Given below are two statements: Statement I: Image formation needs regular reflection and/or refraction. Statement II: The variety in colour of objects we see around us is due to the constituent colours of the light incident on them. In the light of the above statements, choose the most appropriate answer from the options given below :",
+"options": [
+"Statement I is correct but statement II is incorrect",
+"Statement I is incorrect but statement II is correct",
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect"
+],
+"topic": "P-ray-optics-and-optical-instruments/2",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "past",
+"likelihood": 0.621
+},
+{
+"q": "An astronomical telescope in normal adjustment has an objective of focal length 200 cm and an eyepiece of focal length 4 cm. The magnitude of its magnifying power is",
+"options": [
+"60",
+"204",
+"196",
+"50"
+],
+"topic": "P-ray-optics-and-optical-instruments/3",
+"chapter": "P-ray-optics-and-optical-instruments",
+"source": "new",
+"likelihood": 0.399
+},
+{
+"q": "In Young's double slit experiment, light of wavelength 400 nm is used with slits 1 mm apart and the screen 1 m away. The fringe width is",
+"options": [
+"0.4 mm",
+"0.8 mm",
+"0.2 mm",
+"4 mm"
+],
+"topic": "P-wave-optics/0",
+"chapter": "P-wave-optics",
+"source": "new",
+"likelihood": 0.486
+},
+{
+"q": "The work functions of Caesium (Cs), Potassium (K) and Sodium (Na) are 2.14 eV , 2.30 eV and 2.75 eV respectively. If incident electromagnetic radiation has an incident energy of 2.20 eV , which of these photosensitive surfaces may emit photoelectrons?",
+"options": [
+"Na only",
+"Cs only",
+"Both Na and K",
+"K only"
+],
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "past",
+"likelihood": 0.753
+},
+{
+"q": "Photons of energy 5 eV fall on a metal surface of work function 2 eV. The stopping potential is",
+"options": [
+"3 V",
+"5 V",
+"2 V",
+"7 V"
+],
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "new",
+"likelihood": 0.408
+},
+{
+"q": "Given below are two statements: Statement I: The de Broglie wavelength associated with a material particle depends on its charge and nature. Statement II: The wave nature of particles in the sub-atomic domain is significant and measurable",
+"options": [
+"Both Statement I and Statement II are correct.",
+"Both Statement I and Statement II are incorrect.",
+"Statement I is correct but Statement II is incorrect.",
+"Statement I is incorrect but Statement II is correct."
+],
+"topic": "P-dual-nature-of-radiation-and-matter/1",
+"chapter": "P-dual-nature-of-radiation-and-matter",
+"source": "past",
+"likelihood": 0.329
+},
+{
+"q": "The radius of inner most orbit of hydrogen atom is \\( 5.3 \\times 10 ^ { - 11 } \\mathrm {~m} \\). What is the radius of third allowed orbit of hydrogen atom?",
+"options": [
+"\\( 4.77 \\AA \\)",
+"\\( 0.53 \\AA \\)",
+"\\( 1.06 \\AA \\)",
+"\\( 1.59 \\AA \\)"
+],
+"topic": "P-atoms/0",
+"chapter": "P-atoms",
+"source": "past",
+"likelihood": 0.545
+},
+{
+"q": "The half-life of a radioactive sample is 10 minutes. The time in which its activity falls to 1/8 of the initial value is",
+"options": [
+"20 min",
+"80 min",
+"30 min",
+"40 min"
+],
+"topic": "P-nuclei/0",
+"chapter": "P-nuclei",
+"source": "new",
+"likelihood": 0.679
+},
+{
+"q": "A full wave rectifier circuit consists of two p-n junction diodes, a centre-tapped transformer, capacitor and a load resistance. Which of these components remove the ac ripple from the rectified output?",
+"options": [
+"Load resistance",
+"A centre-tapped transformer",
+"p-n junction diodes",
+"Capacitor"
+],
+"topic": "P-semiconductor-electronics/0",
+"chapter": "P-semiconductor-electronics",
+"source": "past",
+"likelihood": 0.473
+},
+{
+"q": "When the output of an OR gate is applied as input to a NOT gate, then the combination acts as a",
+"options": [
+"NAND gate",
+"NOR gate",
+"AND gate",
+"OR gate"
+],
+"topic": "P-semiconductor-electronics/1",
+"chapter": "P-semiconductor-electronics",
+"source": "past",
+"likelihood": 0.403
+},
+{
+"q": "The highest number of helium atoms is in",
+"options": [
+"4 mol of helium",
+"4 u of helium",
+"4 g of helium",
+"2.271098L of helium at STP"
+],
+"topic": "C-some-basic-concepts-of-chemistry/0",
+"chapter": "C-some-basic-concepts-of-chemistry",
+"source": "past",
+"likelihood": 0.687
+},
+{
+"q": "Select the correct statements from the following : A. Atoms of all elements are composed of two fundamental particles. B. The mass of the electron is \\( 9.10939 \\times 10 ^ { - 31 } \\mathrm {~kg} \\). C. All the isotopes of a given element show same chemical properties. D. Protons and electrons are collectively known as nucleons. E. Dalton's atomic theory, regarded the atom as an ultimate particle of matter.",
+"options": [
+"B, C and E only",
+"A, B and C only",
+"C, D and E only",
+"A and E only"
+],
+"topic": "C-some-basic-concepts-of-chemistry/1",
+"chapter": "C-some-basic-concepts-of-chemistry",
+"source": "past",
+"likelihood": 0.376
+},
+{
+"q": "The quantum numbers of four electrons are given below : I. \\( n = 4 ; \\mathrm { I } = 2 ; \\mathrm { m } _ { 1 } = - 2 ; \\mathrm { s } = - \\frac { 1 } { 2 } \\) II. \\( n = 3 ; I = 2 ; m _ { l } = 1 ; s = + \\frac { 1 } { 2 } \\) III. \\( n = 4 ; I = 1 ; m _ { l } = 0 ; s = + \\frac { 1 } { 2 } \\) IV. \\( n = 3 ; I = 1 ; m _ { l } = - 1 ; s = + \\frac { 1 } { 2 } \\) The correct decreasing order of energy of these electrons is",
+"options": [
+"IV \\( > \\) II \\( > \\) III \\( > \\) I",
+"I \\( > \\) III \\( > \\) II \\( > \\) IV",
+"III \\( > \\) I \\( > \\) II \\( > \\) IV",
+"I \\( > \\) II \\( > \\) III \\( > \\) IV"
+],
+"topic": "C-structure-of-atom/0",
+"chapter": "C-structure-of-atom",
+"source": "past",
+"likelihood": 0.639
+},
+{
+"q": "Which of the following series of transitions in the spectrum of hydrogen atom falls in visible region?",
+"options": [
+"Lyman series",
+"Balmer series",
+"Paschen series",
+"Brackett series"
+],
+"topic": "C-structure-of-atom/1",
+"chapter": "C-structure-of-atom",
+"source": "past",
+"likelihood": 0.391
+},
+{
+"q": "Which of the following statements are INCORRECT? A. All the transition metals except scandium form MO oxides which are ionic. B. The highest oxidation number corresponding to the group number in transition metal oxides is attained in \\( \\mathrm { Sc } _ { 2 } \\mathrm { O } _ { 3 } \\) to \\( \\mathrm { Mn } _ { 2 } \\mathrm { O } _ { 7 } \\). C. Basic character increases from \\( \\mathrm { V } _ { 2 } \\mathrm { O } _ { 3 } \\) to \\( \\mathrm { V } _ { 2 } \\mathrm { O } _ { 4 } \\) to \\( \\mathrm { V } _ { 2 } \\mathrm { O } _ { 5 } \\). D. \\( \\mathrm { V } _ { 2 } \\mathrm { O } _ { 4 } \\) dissolves in acids to give \\( \\mathrm { VO } _ { 4 } ^ { 3 - } \\) salts. E. CrO is basic but \\( \\mathrm { Cr } _ { 2 } \\mathrm { O } _ { 3 } \\) is amphoteric. Choose the correct answer from the options given below : (1) B and C only (2) A and E only (3) B and D only (4) C and D only",
+"options": [
+"B and C only",
+"A and E only",
+"B and D only",
+"C and D only"
+],
+"topic": "C-classification-of-elements-and-periodicity/0",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.824
+},
+{
+"q": "Which of the following oxides is most acidic in nature?",
+"options": [
+"BaO",
+"BeO",
+"MgO",
+"CaO"
+],
+"topic": "C-classification-of-elements-and-periodicity/0",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.518
+},
+{
+"q": "Gadolinium has a low value of third ionisation enthalpy because of",
+"options": [
+"a. high basic character",
+"b. small size",
+"c. high exchange enthalpy",
+"d. hight electronegativity"
+],
+"topic": "C-classification-of-elements-and-periodicity/1",
+"chapter": "C-classification-of-elements-and-periodicity",
+"source": "past",
+"likelihood": 0.474
+},
+{
+"q": "A compound is formed by two elements A and B. The element B forms cubic close packed structure and atoms of A occupy \\( 1 / 3 \\) of tetrahedral voids. If the formula of the compound is \\( \\mathrm { A } _ { \\mathrm { x } } \\mathrm { B } _ { \\mathrm { y } } \\), then the value of \\( x + y \\) is in option",
+"options": [
+"2",
+"5",
+"4",
+"3"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.906
+},
+{
+"q": "Identify the correct statement from the following :",
+"options": [
+"Wrought iron is impure iron with 4% carbon.",
+"Blister copper has blistered appearance due to evolution of \\( \\mathrm { CO } _ { 2 } \\).",
+"Vapour phase refining is carried out for Nickel by Van Arkel method.",
+"Pig iron can be moulded into a variety of shapes."
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.684
+},
+{
+"q": "Which of the following pairs of species have the same bond order?",
+"options": [
+"O2, NO+",
+"CN-, CO",
+"N2 , O2-",
+"CO, NO"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/2",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.539
+},
+{
+"q": "Which of the following molecules has \"NON ZERO\" dipole moment value?",
+"options": [
+"\\( \\mathrm { CCl } _ { 4 } \\)",
+"HI",
+"\\( \\mathrm { CO } _ { 2 } \\)",
+"\\( \\mathrm { BF } _ { 3 } \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/3",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.445
+},
+{
+"q": "Which of the following molecules represents the order of hybridisation \\( \\mathrm { sp } ^ { 2 } , \\mathrm { sp } ^ { 2 } , \\mathrm { sp } , \\mathrm { sp } \\) from left to right atoms?",
+"options": [
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } - \\mathrm { CH } = \\mathrm { CH } _ { 2 } \\)",
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } - \\mathrm { C } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { HC } \\equiv \\mathrm { C } - \\mathrm { C } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { CH } _ { 3 } - \\mathrm { CH } = \\mathrm { CH } - \\mathrm { CH } _ { 3 } \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/1",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.441
+},
+{
+"q": "The number of \\( \\sigma \\) bonds, \\( \\pi \\) bonds and lone pair of electrons in pyridine, respectively are:",
+"options": [
+"\\( 12,2,1 \\)",
+"\\( 11,2,0 \\)",
+"\\( 12,3,0 \\)",
+"\\( 11,3,1 \\)"
+],
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"chapter": "C-chemical-bonding-and-molecular-structure",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "The equilibrium concentrations of the species in the reaction \\( \\mathrm{A} + \\mathrm{B} \\rightleftharpoons \\mathrm{C} + \\mathrm{D} \\) are \\( 2,3,10 \\) and \\( 6 \\mathrm{~mol} \\mathrm{~L}{}^{-1} \\), respectively at \\( 300 \\mathrm{~K} \\). \\Delta \\mathrm{G}^{\\circ} \\\\$ for the reaction is ( \\( \\mathrm{R} = 2 \\mathrm{cal} / \\mathrm{mol} \\mathrm{K} \\) )",
+"options": [
+"- 13.73 cal",
+"1372.60 cal",
+"- 137.26 cal",
+"- 1381.80 cal"
+],
+"topic": "C-equilibrium/0",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.851
+},
+{
+"q": "Choose the correct option for the total pressure (in atm.) in a mixture of \\( 4 \\mathrm{g} \\mathrm{O}_{2} \\) and \\( 2 \\mathrm{g} \\mathrm{H}_{2} \\) confined in a total volume of one litre at \\( 0^{\\circ}\\mathrm{C} \\) is :",
+"options": [
+"2.602",
+"25.18",
+"26.02",
+"2.518"
+],
+"topic": "C-equilibrium/0",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.568
+},
+{
+"q": "Amongst the given options, which of the following molecules/ions acts as a Lewis acid?",
+"options": [
+"OH⁻",
+"NH₃",
+"H₂O",
+"BF₃"
+],
+"topic": "C-equilibrium/5",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "pH of a saturated solution of \\( \\mathrm { Ca } ( \\mathrm { OH } ) _ { 2 } \\) is 9 . The solubility product \\( \\left( \\mathrm { K } _ { \\mathrm { sp } } \\right) \\) of \\( \\mathrm { Ca } ( \\mathrm { OH } ) _ { 2 } \\) is :",
+"options": [
+"\\( 0.5 \\times 10 ^ { - 15 } \\)",
+"\\( 0.25 \\times 10 ^ { - 10 } \\)",
+"\\( 0.125 \\times 10 ^ { - 15 } \\)",
+"\\( 0.5 \\times 10 ^ { - 10 } \\)"
+],
+"topic": "C-equilibrium/4",
+"chapter": "C-equilibrium",
+"source": "past",
+"likelihood": 0.383
+},
+{
+"q": "What is the change in oxidation number of carbon in the following reaction? \\[ \\mathrm { CH } _ { 4 } ( \\mathrm {~g} ) + 4 \\mathrm { Cl } _ { 2 } ( \\mathrm {~g} ) \\rightarrow \\mathrm { CCl } _ { 4 } ( \\mathrm { l } ) + 4 \\mathrm { HCl } ( \\mathrm {~g} ) \\]",
+"options": [
+"+ 4 to + 4",
+"0 to + 4",
+"- 4 to + 4",
+"0 to - 4"
+],
+"topic": "C-redox-reactions/0",
+"chapter": "C-redox-reactions",
+"source": "past",
+"likelihood": 0.717
+},
+{
+"q": "On balancing the given redox reaction, \\( \\mathrm { aCr } _ { 2 } \\mathrm { O } _ { 7 } ^ { 2 - } + \\mathrm { bSO } _ { 3 } ^ { 2 - } ( \\mathrm { aq } ) + \\mathrm { cH } ^ { + } ( \\mathrm { aq } ) \\rightarrow \\) \\( 2 \\mathrm { aCr } ^ { 3 + } ( \\mathrm { aq } ) + \\mathrm { bSO } _ { 4 } ^ { 2 - } ( \\mathrm { aq } ) + \\frac { \\mathrm { c } } { 2 } \\mathrm { H } _ { 2 } \\mathrm { O } ( \\ell ) \\) the coefficients \\( a , b \\) and \\( c \\) are found to \\( b e \\), respectively -",
+"options": [
+"\\( 8,1,3 \\)",
+"\\( 1,3,8 \\)",
+"\\( 3,8,1 \\)",
+"\\( 1,8,3 \\)"
+],
+"topic": "C-redox-reactions/1",
+"chapter": "C-redox-reactions",
+"source": "past",
+"likelihood": 0.376
+},
+{
+"q": "Dihedral angle of least stable conformer of ethane is :",
+"options": [
+"\\( 180 ^ { \\circ } \\)",
+"\\( 60 ^ { \\circ } \\)",
+"\\( 0 ^ { \\circ } \\)",
+"\\( 120 ^ { \\circ } \\)"
+],
+"topic": "C-hydrocarbons/0",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.823
+},
+{
+"q": "Consider the following compounds/species: i. ii. iii. iv. v. vi. vii. The number of compounds/species which obey Huckel's rule is \\( \\qquad \\) .",
+"options": [
+"5",
+"4",
+"6",
+"2"
+],
+"topic": "C-hydrocarbons/3",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.538
+},
+{
+"q": "Statement I : Acid strength increases in the order given as \\( \\mathrm { HF } \\ll \\mathrm { HCl } \\ll \\mathrm { HBr } \\ll \\mathrm { HI } \\). Statement II : As the size of the elements \\( \\mathrm { F } , \\mathrm { Cl } , \\mathrm { Br } \\), I increases down the group, the bond strength of \\( \\mathrm { HF } , \\mathrm { HCl } \\), HBr and HI decreases and so the acid strength increases. In the light of the above statements, choose the correct answer from the options given below.",
+"options": [
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false.",
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true."
+],
+"topic": "C-hydrocarbons/1",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.534
+},
+{
+"q": "Hydrocarbon (A) reacts with bromine by substitution to form an alkyl bromide which by Wurtz reaction is converted to gaseous hydrocarbon containing less than four carbon atoms. (A) is",
+"options": [
+"\\( \\mathrm { CH } _ { 3 } - \\mathrm { CH } _ { 3 } \\)",
+"\\( \\mathrm { CH } _ { 2 } = \\mathrm { CH } _ { 2 } \\)",
+"\\( \\mathrm { CH } \\equiv \\mathrm { CH } \\)",
+"\\( \\mathrm { CH } _ { 4 } \\)"
+],
+"topic": "C-hydrocarbons/0",
+"chapter": "C-hydrocarbons",
+"source": "past",
+"likelihood": 0.516
+},
+{
+"q": "The mixture that forms maximum boiling azeotrope is:",
+"options": [
+"Water + Nitric acid",
+"Ethanol + Water",
+"Acetone + Carbon disulphide",
+"Heptane + Octane"
+],
+"topic": "C-solutions/0",
+"chapter": "C-solutions",
+"source": "past",
+"likelihood": 0.598
+},
+{
+"q": "The freezing point depression constant \\( \\left( \\mathrm { K } _ { \\mathrm { f } } \\right) \\) of benzene is \\( 5.12 \\mathrm {~K} \\mathrm {~kg} \\mathrm {~mol} ^ { - 1 } \\). The freezing point depression for the solution of molality 0.078 m containing a non-electrolyte solute in benzene is (rounded off upto two decimal places) :",
+"options": [
+"0.20 K",
+"0.80 K",
+"0.40 K",
+"0.60 K"
+],
+"topic": "C-solutions/1",
+"chapter": "C-solutions",
+"source": "past",
+"likelihood": 0.595
+},
+{
+"q": "For a cell involving one electron \\( \\mathrm { E } _ { \\text {cell } } = 0.59 \\mathrm {~V} \\) at 298 K , the equilibrium constant for the cell reaction is : \\[ \\left[ \\text { Given that } \\frac { 2.303 \\mathrm { RT } } { \\mathrm {~F} } = 0.059 \\mathrm {~V} \\text { at } \\mathrm { T } = 298 \\mathrm {~K} \\right] \\]",
+"options": [
+"\\( 1.0 \\times 10 ^ { 2 } \\)",
+"\\( 1.0 \\times 10 ^ { 5 } \\)",
+"\\( 1.0 \\times 10 ^ { 10 } \\)",
+"\\( 1.0 \\times 10 ^ { 30 } \\)"
+],
+"topic": "C-electrochemistry/0",
+"chapter": "C-electrochemistry",
+"source": "past",
+"likelihood": 0.702
+},
+{
+"q": "From the following select the one which is not an example of corrosion.",
+"options": [
+"Rusting of iron object",
+"Production of hydrogen by electrolysis of water",
+"Tarnishing of silver",
+"Development of green coating on copper and bronze ornaments"
+],
+"topic": "C-electrochemistry/2",
+"chapter": "C-electrochemistry",
+"source": "past",
+"likelihood": 0.566
+},
+{
+"q": "The limiting molar conductivities of HCl, CH₃COONa and NaCl are 400, 90 and 130 S cm\\(^2\\) mol\\(^{-1}\\). That of CH₃COOH is",
+"options": [
+"440 S cm\\(^2\\) mol\\(^{-1}\\)",
+"360 S cm\\(^2\\) mol\\(^{-1}\\)",
+"180 S cm\\(^2\\) mol\\(^{-1}\\)",
+"620 S cm\\(^2\\) mol\\(^{-1}\\)"
+],
+"topic": "C-electrochemistry/1",
+"chapter": "C-electrochemistry",
+"source": "new",
+"likelihood": 0.408
+},
+{
+"q": "For a certain reaction, the rate \\( = \\mathrm { k } [ \\mathrm { A } ] ^ { 2 } [ \\mathrm {~B} ] \\), when the initial concentration of \\( A \\) is tripled keeping concentration of B constant, the initial rate would",
+"options": [
+"increase by a factor of three.",
+"decrease by a factor of nine.",
+"increase by a factor of six.",
+"increase by a factor of nine."
+],
+"topic": "C-chemical-kinetics/0",
+"chapter": "C-chemical-kinetics",
+"source": "past",
+"likelihood": 0.776
+},
+{
+"q": "The rate law of a reaction is rate = k[A]\\(^2\\)[B]\\(^1\\). If [A] is made 2 times and [B] 2 times, the rate becomes",
+"options": [
+"8 times",
+"4 times",
+"11 times",
+"16 times"
+],
+"topic": "C-chemical-kinetics/0",
+"chapter": "C-chemical-kinetics",
+"source": "new",
+"likelihood": 0.442
+},
+{
+"q": "The calculated spin only magnetic moment of \\( \\mathrm { Cr } ^ { 2 + } \\) ion is:",
+"options": [
+"3.87 BM",
+"4.90 BM",
+"5.92 BM",
+"2.84 BM"
+],
+"topic": "C-coordination-compounds/0",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.824
+},
+{
+"q": "Given below are two statements : Statement I : [Co(NH3)6]3+ is a homoleptic complex whereas [Co(NH3)4Cl2]+ is a heteroleptic complex. Statement II : Complex [Co(NH3)6]3+ has only one kind of ligand but [Co(NH3)4Cl2]+ has more than one kind of ligand. In the light of the above statements, choose the correct answer from the options given below",
+"options": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"topic": "C-coordination-compounds/2",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.811
+},
+{
+"q": "The spin-only magnetic moment of [CoF₆]³⁻, containing Co³⁺ (d⁶), is",
+"options": [
+"4.90 BM",
+"2.83 BM",
+"3.87 BM",
+"0 BM"
+],
+"topic": "C-coordination-compounds/0",
+"chapter": "C-coordination-compounds",
+"source": "new",
+"likelihood": 0.519
+},
+{
+"q": "Homoleptic complex from the following complexes is",
+"options": [
+"Potassium trioxalatoaluminate (III)",
+"Diamminechloridonitrito-N-platinum (II)",
+"Pentaamminecarbonatocobalt (III) chloride",
+"Triamminetriaquachromium (III) chloride"
+],
+"topic": "C-coordination-compounds/2",
+"chapter": "C-coordination-compounds",
+"source": "past",
+"likelihood": 0.497
+},
+{
+"q": "Identify the statement that is incorrect regarding chirality",
+"options": [
+"A racemic mixture shows zero optical rotation",
+"SN1 reaction yields a 1:1 mixture of both enantiomers",
+"The product obtained by SN2 reaction of haloalkane having chirality at the reactive site shows the inversion of configuration",
+"Enantiomers are superimposable mirror images on each other"
+],
+"topic": "C-haloalkanes-and-haloarenes/0",
+"chapter": "C-haloalkanes-and-haloarenes",
+"source": "past",
+"likelihood": 0.719
+},
+{
+"q": "The given compound is an example of \\( \\qquad \\) .",
+"options": [
+"vinylic halide",
+"benzylic halide",
+"aryl halide",
+"allylic halide"
+],
+"topic": "C-haloalkanes-and-haloarenes/1",
+"chapter": "C-haloalkanes-and-haloarenes",
+"source": "past",
+"likelihood": 0.456
+},
+{
+"q": "Consider the following reaction : Identify products A and B .",
+"options": [
+"image_761.png",
+"image_762.png",
+"image_763.png",
+"image_764.png"
+],
+"topic": "C-alcohols-phenols-and-ethers/0",
+"chapter": "C-alcohols-phenols-and-ethers",
+"source": "past",
+"likelihood": 0.624
+},
+{
+"q": "Identify the correct statements from the following : (a) \\( \\mathrm { CO } _ { 2 } ( \\mathrm {~g} ) \\) is used as refrigerant for ice-cream and frozen food. (b) The structure of \\( \\mathrm { C } _ { 60 } \\) contains twelve six carbon rings and twenty five carbon rings. (c) ZSM-5, a type of zeolite, is used to convert alcohols into gasoline. (d) CO is colorless and odourless gas.",
+"options": [
+"(a), (b) and (c) only",
+"(a) and (c) only",
+"(b) and (c) only",
+"(c) and (d) only"
+],
+"topic": "C-alcohols-phenols-and-ethers/1",
+"chapter": "C-alcohols-phenols-and-ethers",
+"source": "past",
+"likelihood": 0.416
+},
+{
+"q": "Weight (g) of two moles of the organic compound, which is obtained by heating sodium ethanoate with sodium hydroxide in presence of calcium oxide is :",
+"options": [
+"18",
+"16",
+"32",
+"30"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.856
+},
+{
+"q": "Reaction between benzaldehyde and acetophenone in presence of dilute NaOH is known as :",
+"options": [
+"Aldol condensation",
+"Cannizzaro's reaction",
+"Cross Cannizzaro's reaction",
+"Cross Aldol condensation"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/1",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.715
+},
+{
+"q": "Identify the major product obtained in the following reaction :",
+"options": [
+"image_756.png",
+"image_757.png",
+"image_758.png",
+"image_759.png"
+],
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"chapter": "C-aldehydes-ketones-and-carboxylic-acids",
+"source": "past",
+"likelihood": 0.577
+},
+{
+"q": "The compound that does not undergo Friedel-Crafts alkylation reaction but gives a positive carbylamine test is :",
+"options": [
+"Aniline",
+"Pyridine",
+"N-methylaniline",
+"Triethylamine"
+],
+"topic": "C-amines/0",
+"chapter": "C-amines",
+"source": "past",
+"likelihood": 0.768
+},
+{
+"q": "In Lassaigne's extract of an organic compound, both nitrogen and sulphur are present, which gives blood red colour with \\( \\mathrm { Fe } ^ { 3 + } \\) due to the formation of -",
+"options": [
+"\\( [ \\mathrm { Fe } ( \\mathrm { SCN } ) ] ^ { 2 + } \\)",
+"\\( \\mathrm { Fe } _ { 4 } \\left[ \\mathrm { Fe } ( \\mathrm { CN } ) _ { 6 } \\right] _ { 3 } \\cdot \\mathrm { xH } _ { 2 } \\mathrm { O } \\)",
+"NaSCN",
+"\\( \\left[ \\mathrm { Fe } ( \\mathrm { CN } ) _ { 5 } \\mathrm { NOS } \\right] ^ { 4 - } \\)"
+],
+"topic": "C-amines/0",
+"chapter": "C-amines",
+"source": "past",
+"likelihood": 0.429
+},
+{
+"q": "Given below are two statements : Statement I : The nutrient deficient water bodies lead to eutrophication. Statement II : Eutrophication leads to decrease in the level of oxygen in the water bodies. In the light of the above statements, choose the correct answer from the options given below :",
+"options": [
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false."
+],
+"topic": "C-biomolecules-chemistry/0",
+"chapter": "C-biomolecules-chemistry",
+"source": "past",
+"likelihood": 0.551
+},
+{
+"q": "In a protein molecule various amino acids are linked together by",
+"options": [
+"dative bond",
+"α-glycosidic bond",
+"β-glycosidic bond",
+"peptide bond"
+],
+"topic": "C-biomolecules-chemistry/1",
+"chapter": "C-biomolecules-chemistry",
+"source": "past",
+"likelihood": 0.438
+},
+{
+"q": "Which one of the following belongs to the family Muscidae?",
+"options": [
+"Grasshopper",
+"Cockroach",
+"House fly",
+"Fire fly"
+],
+"topic": "B-the-living-world/0",
+"chapter": "B-the-living-world",
+"source": "past",
+"likelihood": 0.421
+},
+{
+"q": "Which of the following is a correct statement?",
+"options": [
+"Cyanobacteria are a group of autotrophic organisms classified under Kingdom Monera.",
+"Mycoplasma have DNA, Ribosome and cell wall.",
+"Slime moulds are saprophytic organisms classified under Kingdom Monera.",
+"Bacteria are exclusively heterotrophic organisms."
+],
+"topic": "B-biological-classification/0",
+"chapter": "B-biological-classification",
+"source": "past",
+"likelihood": 0.692
+},
+{
+"q": "Which one of the following is not a criterion for classification of fungi?",
+"options": [
+"Morphology of mycelium",
+"Mode of nutrition",
+"Mode of spore formation",
+"Fruiting body"
+],
+"topic": "B-biological-classification/2",
+"chapter": "B-biological-classification",
+"source": "past",
+"likelihood": 0.53
+},
+{
+"q": "Hydrocolloid carrageen is obtained from",
+"options": [
+"Phaeophyceae and Rhodophyceae",
+"Rhodophyceae only",
+"Phaeophyceae only",
+"Chlorophyceae and Phaeophyceae"
+],
+"topic": "B-plant-kingdom/0",
+"chapter": "B-plant-kingdom",
+"source": "past",
+"likelihood": 0.717
+},
+{
+"q": "From evolutionary point of view, retention of the female gametophyte with developing young embryo on the parent sporophyte for some time, is first observed in:",
+"options": [
+"Liverworts",
+"Mosses",
+"Pteridophytes",
+"Gymnosperms"
+],
+"topic": "B-plant-kingdom/4",
+"chapter": "B-plant-kingdom",
+"source": "past",
+"likelihood": 0.472
+},
+{
+"q": "Exoskeleton of arthropods is composed of",
+"options": [
+"Cellulose",
+"Chitin",
+"Glucosamine",
+"Cutin"
+],
+"topic": "B-animal-kingdom/0",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.796
+},
+{
+"q": "The unique mammalian characteristics are:",
+"options": [
+"pinna, monocondylic skull and mammary glands",
+"hairs, tympanic membrane and mammary glands",
+"hairs, pinna and mammary glands",
+"hairs, pinna and indirect development"
+],
+"topic": "B-animal-kingdom/1",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.725
+},
+{
+"q": "Consider the following statements : A. Annelids are true coelomates B. Poriferans are pseudocoelomates C. Aschelminthes are acoelomates D. Platyhelminthes are pseudocoelomates",
+"options": [
+"B only",
+"A only",
+"C only",
+"D only"
+],
+"topic": "B-animal-kingdom/0",
+"chapter": "B-animal-kingdom",
+"source": "past",
+"likelihood": 0.472
+},
+{
+"q": "Axile placentation is observed in",
+"options": [
+"China rose, Petunia and Lemon",
+"Mustard, Cucumber and Primrose",
+"China rose, Beans and Lupin",
+"Tomato, Dianthus and Pea"
+],
+"topic": "B-morphology-of-flowering-plants/1",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.855
+},
+{
+"q": "Which of the following is an example of actinomorphic flower?",
+"options": [
+"Datura",
+"Cassia",
+"Pisum",
+"Sesbania"
+],
+"topic": "B-morphology-of-flowering-plants/1",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.574
+},
+{
+"q": "In Bougainvillea thorns are the modifications of:",
+"options": [
+"Stipules",
+"Adventitious root",
+"Stem",
+"Leaf"
+],
+"topic": "B-morphology-of-flowering-plants/0",
+"chapter": "B-morphology-of-flowering-plants",
+"source": "past",
+"likelihood": 0.486
+},
+{
+"q": "Which of the following helps in maintenance of the pressure gradient in sieve tubes?",
+"options": [
+"Albuminous cells",
+"Sieve cells",
+"Phloem parenchyma",
+"Companion cells"
+],
+"topic": "B-anatomy-of-flowering-plants/0",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.827
+},
+{
+"q": "Identify the correct statements : A. Lenticels are the lens-shaped openings permitting the exchange of gases. B. Bark formed early in the season is called hard bark. C. Bark is a technical term that refers to all tissues exterior to vascular cambium. D. Bark refers to periderm and secondary phloem. E. Phellogen is single-layered in thickness.",
+"options": [
+"B and C only",
+"B, C and E only",
+"A and D only",
+"A, B and D only"
+],
+"topic": "B-anatomy-of-flowering-plants/2",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.6
+},
+{
+"q": "Given below are two statements: Statement I: Parenchyma is living but collenchyma is dead tissue. Statement II: Gymnosperms lack xylem vessels but presence of xylem vessels is the characteristic of angiosperms",
+"options": [
+"Both Statement I and Statement II are False",
+"Statement I is True but Statement II is False",
+"Statement I is False but Statement II is True",
+"Both Statement I and Statement II are True"
+],
+"topic": "B-anatomy-of-flowering-plants/0",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.523
+},
+{
+"q": "Given below are two statements : Statement I : Endarch and exarch are the terms often used for describing the position of secondary xylem in the plant body. Statement II : Exarch condition is the most common feature of the root system. In the light of the above statements, choose the correct answer from the options given below :",
+"options": [
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false."
+],
+"topic": "B-anatomy-of-flowering-plants/1",
+"chapter": "B-anatomy-of-flowering-plants",
+"source": "past",
+"likelihood": 0.464
+},
+{
+"q": "In which of the following connective tissues, the cells secrete fibres of collagen or elastin? A. Cartilage B. Bone C. Adipose tissue D. Blood E. Areolar tissue",
+"options": [
+"B, C, D and E only",
+"A, B, C and E only",
+"B, C and D only",
+"A, C and D only"
+],
+"topic": "B-structural-organisation-in-animals/0",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.826
+},
+{
+"q": "Which of the following is/are present in female cockroach? A. Collateral gland B. Mushroom gland C. Spermatheca D. Anal style E. Phallic gland Choose the most appropriate answer from the options given below:",
+"options": [
+"B and D only",
+"B and E only",
+"A only",
+"A and C only"
+],
+"topic": "B-structural-organisation-in-animals/1",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.661
+},
+{
+"q": "Match List I with List II: List I List II A. Unicellular glandular epithelium I. Salivary glands B. Compound epithelium II. Pancreas C. Multicellular glandular epithelium III. Goblet cells of alimentary canal D. Endocrine glandular epithelium IV. Moist surface of buccal cavity Choose the correct answer from the options given below:",
+"options": [
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-IV, C-I, D-II",
+"A-II, B-I, C-IV, D-III"
+],
+"topic": "B-structural-organisation-in-animals/0",
+"chapter": "B-structural-organisation-in-animals",
+"source": "past",
+"likelihood": 0.522
+},
+{
+"q": "Which of the following statements with respect to the endoplasmic reticulum is incorrect?",
+"options": [
+"SER is devoid of ribosomes",
+"In prokaryotes only RER are present",
+"SER are the sites for lipid synthesis",
+"RER has ribosomes attached to ER"
+],
+"topic": "B-cell-the-unit-of-life/0",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.66
+},
+{
+"q": "Cell wall formation in bacteria is facilitated by",
+"options": [
+"Ribosomes",
+"Mesosomes",
+"Golgi Apparatus",
+"Centrosomes"
+],
+"topic": "B-cell-the-unit-of-life/3",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.558
+},
+{
+"q": "Given below are two statements: Statement I: Mitochondria and chloroplasts both double membranes bound organelles. Statement II: Inner membrane of mitochondria is relatively less permeable, as compared chloroplast. In the light of the above statements, choose the mis appropriate answer from the options given below:",
+"options": [
+"Both Statement I and Statement II are correct.",
+"Both Statement I and Statement II are incorrect.",
+"Statement I is correct but Statement Il is incorrect.",
+"Statement I is incorrect but Statement Il is correct."
+],
+"topic": "B-cell-the-unit-of-life/1",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.52
+},
+{
+"q": "Match List I with List II List I List II A. Two or more alternative forms of a gene I. Back cross B. Cross of F1 progeny with homozygous II. Ploidy recessive parent C. Cross of F1 progeny with any of the parents III. Allele D. Number of chromosome sets in plant IV. Test cross Choose the correct answer from the options given below:",
+"options": [
+"A-I, B-II, C-III, D-IV",
+"A-II, B-I, C-III, D-IV",
+"A-III, B-IV, C-I, D-II",
+"A-IV, B-III, C-II, D-I"
+],
+"topic": "B-cell-the-unit-of-life/2",
+"chapter": "B-cell-the-unit-of-life",
+"source": "past",
+"likelihood": 0.473
+},
+{
+"q": "Cellulose does not form blue colour with Iodine because",
+"options": [
+"It breakes down when iodine reacts with it.",
+"It is a disaccharide.",
+"It is a helical molecule.",
+"It does not contain complex helices and hence cannot hold iodine molecules."
+],
+"topic": "B-biomolecules/1",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.778
+},
+{
+"q": "Match List I with List II : List I A. Iron B. Zinc C. Boron D. Molybdenum List II I. Synthesis of auxin II. Component of nitrate reductase III. Activator of catalase IV. Cell elongation and differentiation",
+"options": [
+"A-II, B-IV, C-I, D-III",
+"A-III, B-II, C-I, D-IV",
+"A-II, B-III, C-IV, D-I",
+"A-III, B-I, C-IV, D-II"
+],
+"topic": "B-biomolecules/0",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.712
+},
+{
+"q": "Inhibition of Succinic dehydrogenase enzyme by malonate is a classical example of",
+"options": [
+"Cofactor inhibition",
+"Feedback inhibition",
+"Competitive inhibition",
+"Enzyme activation"
+],
+"topic": "B-biomolecules/2",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.613
+},
+{
+"q": "Lecithin, a small molecular weight organic compound found in living tissues, is an example of",
+"options": [
+"Amino acids",
+"Phospholipids",
+"Glycerides",
+"Carbohydrates"
+],
+"topic": "B-biomolecules/1",
+"chapter": "B-biomolecules",
+"source": "past",
+"likelihood": 0.444
+},
+{
+"q": "Match List I with List II : List I (Sub Phases of Prophase I) List II (Specific Characters) A. Diakinesis I. Synaptonemal complex formation B. Pachytene II. Completion of terminalisation of chiasmata C. Zygotene III. Chromosomes look like thin threads D. Leptotene IV. Appearance of recombination nodules Choose the correct answer from the options given below",
+"options": [
+"A-IV, B-II, C-III, D-I",
+"A-I, B-II, C-IV, D-III",
+"A-II, B-IV, C-I, D-III",
+"A-IV, B-III, C-II, D-I"
+],
+"topic": "B-cell-cycle-and-cell-division/0",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.71
+},
+{
+"q": "Which of the following stages of meiosis involves division of centromere?",
+"options": [
+"Metaphase II",
+"Anaphase II",
+"Telophase II",
+"Metaphase I"
+],
+"topic": "B-cell-cycle-and-cell-division/1",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.63
+},
+{
+"q": "Match List I with List II : List I A. M Phase B. \\( \\mathrm { G } _ { 2 } \\) Phase C. Quiescent stage D. \\( G _ { 1 } \\) Phase List II I. Proteins are synthesized II. Inactive phase III. Interval between mitosis and initiation of DNA replication IV. Equational division Choose the correct answer from the options given below :",
+"options": [
+"A-II, B-IV, C-I, D-III",
+"A-III, B-II, C-IV, D-I",
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-I, C-II, D-III"
+],
+"topic": "B-cell-cycle-and-cell-division/2",
+"chapter": "B-cell-cycle-and-cell-division",
+"source": "past",
+"likelihood": 0.601
+},
+{
+"q": "Which of the following statements is incorrect?",
+"options": [
+"Stroma lamellae have PS I only and lack NADP reductase.",
+"Grana lamellae have both PS I and PS II.",
+"Cyclic photophosphorylation involves both PS I and PS II.",
+"Both ATP and NADPH \\( + \\mathrm { H } ^ { + } \\) are synthesized during non-cyclic photophosphorylation."
+],
+"topic": "B-photosynthesis-in-higher-plants/0",
+"chapter": "B-photosynthesis-in-higher-plants",
+"source": "past",
+"likelihood": 0.676
+},
+{
+"q": "Given below are two statements: Statement I: In C3 plants, some O2 binds to RuBisCO, hence CO2 fixation is decreased. Statement II: In C4 plants, mesophyll cells show very little photorespiration while bundle sheath cells do not show photorespiration. In the light of the above statements, choose the correct",
+"options": [
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false.",
+"Statement I is true but Statement II is false.",
+"Statement I is false but Statement II is true."
+],
+"topic": "B-photosynthesis-in-higher-plants/1",
+"chapter": "B-photosynthesis-in-higher-plants",
+"source": "past",
+"likelihood": 0.642
+},
+{
+"q": "Match List I with List II List I List II A. Citric acid cycle I. Cytoplasm B. Glycolysis II. Mitochondrial matrix C. Electron transport system III. Intermembrane space of mitochondria D. Proton gradient IV. Inner mitochondrial membrane Choose the correct answer from the options given below:",
+"options": [
+"A-I, B-II, C-III, D-IV",
+"A-II, B-I, C-IV, D-III",
+"A-III, B-IV, C-I, D-II",
+"A-IV, B-III, C-II, D-I"
+],
+"topic": "B-respiration-in-plants/2",
+"chapter": "B-respiration-in-plants",
+"source": "past",
+"likelihood": 0.437
+},
+{
+"q": "Which of the following are correct about cellular respiration? A. Cellular respiration is the breaking of \\( \\mathrm { C } - \\mathrm { C } \\) bonds of complex organic molecules by oxidation. B. The entire cellular respiration takes place in Mitochondria. C. Fermentation takes place under anaerobic condition in germinating seeds. D. The fate of pyruvate formed during glycolysis depends on the type of organism also. E. Water is formed during respiration as a result of \\( \\mathrm { O } _ { 2 } \\) accepting electrons and getting reduced.",
+"options": [
+"A, C, D, E only",
+"A, B, E only",
+"A, B, C, E only",
+"B, C, D, E only"
+],
+"topic": "B-respiration-in-plants/0",
+"chapter": "B-respiration-in-plants",
+"source": "past",
+"likelihood": 0.42
+},
+{
+"q": "Given below are some statements about plant growth regulators. A. All GAs are acidic in nature. B. Auxins are antagonists to GAs. C. Zeatin was isolated from coconut milk. D. Ethylene induces flowering in Mango. E. Abscisic acid induces parthenocarpy. Choose the correct set of statements from the options given below:",
+"options": [
+"\\( A , C , D \\)",
+"\\( B , E \\)",
+"\\( A , B , C \\)",
+"B, D, E"
+],
+"topic": "B-plant-growth-and-development/0",
+"chapter": "B-plant-growth-and-development",
+"source": "past",
+"likelihood": 0.769
+},
+{
+"q": "F. Skoog observed that callus proliferated from the internodal segments of tobacco stem when auxin wi supplied with one of the following except : (1) Extract of Vascular tissues (2) Coconut milk (3) Abscisic acid (4) Yeast Extract",
+"options": [
+"Extract of Vascular tissues",
+"Coconut milk",
+"Abscisic acid",
+"Yeast Extract"
+],
+"topic": "B-plant-growth-and-development/0",
+"chapter": "B-plant-growth-and-development",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "Which of the following represents the total lung capacity?",
+"options": [
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} \\)",
+"IRV + ERV",
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} + \\mathrm{RV} \\)",
+"\\( \\mathrm{IRV} + \\mathrm{ERV} + \\mathrm{TV} - \\mathrm{RV} \\)"
+],
+"topic": "B-breathing-and-exchange-of-gases/0",
+"chapter": "B-breathing-and-exchange-of-gases",
+"source": "past",
+"likelihood": 0.674
+},
+{
+"q": "Which of the following factors are favourable for the formation of oxyhaemoglobin in alveoli?",
+"options": [
+"High pO2 and High pCO2",
+"High pO2 and Lesser H+ concentration",
+"Low pCO2 and Lesser H+ concentration",
+"Low pCO2 and High temperature"
+],
+"topic": "B-breathing-and-exchange-of-gases/1",
+"chapter": "B-breathing-and-exchange-of-gases",
+"source": "past",
+"likelihood": 0.457
+},
+{
+"q": "Following are the stages of pathway for conduction of an action potential through the heart A. AV bundle B. Purkinje fibres C. AV node D. Bundle branches E. SA node Choose the correct sequence of pathway from the options given below",
+"options": [
+"E-C-A-D-B",
+"A-E-C-B-D",
+"B-D-E-C-A",
+"E-A-D-B-C"
+],
+"topic": "B-body-fluids-and-circulation/1",
+"chapter": "B-body-fluids-and-circulation",
+"source": "past",
+"likelihood": 0.659
+},
+{
+"q": "Which of the following statements are correct? A. Basophils are most abundant cells of the total WBCs B. Basophils secrete histamine, serotonin and heparin C. Basophils are involved in inflammatory response D. Basophils have kidney shaped nucleus E. Basophils are agranulocytes",
+"options": [
+"A and B only",
+"D and E only",
+"C and E only",
+"B and C only"
+],
+"topic": "B-body-fluids-and-circulation/0",
+"chapter": "B-body-fluids-and-circulation",
+"source": "past",
+"likelihood": 0.622
+},
+{
+"q": "Choose the correct statement given below regarding juxta medullary nephron",
+"options": [
+"Juxta medullary nephrons are located in the columns of Bertini.",
+"Renal corpuscle of juxta medullary nephron lies in the outer portion of the renal medulla.",
+"Loop of Henle of juxta medullary nephron runs deep into medulla.",
+"Juxta medullary nephrons outnumber the cortical nephrons."
+],
+"topic": "B-excretory-products-and-their-elimination/0",
+"chapter": "B-excretory-products-and-their-elimination",
+"source": "past",
+"likelihood": 0.763
+},
+{
+"q": "Given below are two statements : Statement I : In the nephron, the descending limb of loop of Henle is impermeable to water and permeable to electrolytes. Statement II : The proximal convoluted tubule is lined by simple columnar brush border epithelium and increases the surface area for reabsorption. In the light of the above statements, choose the correct answer from the option given below",
+"options": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"topic": "B-excretory-products-and-their-elimination/0",
+"chapter": "B-excretory-products-and-their-elimination",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "The pivot joint between atlas and axis is a type of :",
+"options": [
+"fibrous joint",
+"cartilaginous joint",
+"synovial joint",
+"saddle joint"
+],
+"topic": "B-locomotion-and-movement/1",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.532
+},
+{
+"q": "Calcium is important in skeletal muscle contraction because it",
+"options": [
+"detaches the myosin head from the actin filament.",
+"activates the myosin ATPase by binding to it.",
+"binds to troponin to remove the masking of active sites on actin for myosin.",
+"prevents the formation of bonds between the myosin cross bridges and the actin filament."
+],
+"topic": "B-locomotion-and-movement/0",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.437
+},
+{
+"q": "Chronic auto immune disorder affecting neur muscular junction leading to fatigue, weakenin and paralysis of skeletal muscle is called as :",
+"options": [
+"Muscular dystrophy",
+"Myasthenia gravis",
+"Gout",
+"Arthritis"
+],
+"topic": "B-locomotion-and-movement/2",
+"chapter": "B-locomotion-and-movement",
+"source": "past",
+"likelihood": 0.429
+},
+{
+"q": "Match the following columns and select the correct option. \\begin{tabular}{|c|c|c|c|} \\hline & \\multicolumn{2}{|l|}{Column - I} & Column - II \\\\\\\\ \\hline (a) & Organ of Corti & (i) & Connects middle ear and pharynx \\\\\\\\ \\hline (b) & Cochlea & (ii) & Coiled part of the labyrinth \\\\\\\\ \\hline (c) & Eustachian tube & (iii) & Attached to the oval window \\\\\\\\ \\hline (d) & Stapes & (iv) & Located on the basilar membrane \\\\\\\\ \\hline & (a) (b) (c) & (d) & \\\\\\\\ \\hline (1) & (ii) (iii) (i) & (iv) & \\\\\\\\ \\hline (2) & (iii) (i) (iv) & (ii) & \\\\\\\\ \\hline (3) & (iv) (ii) (i) & (iii) & \\\\\\\\ \\hline (4) & (i) (ii) (iv) & (iii) & \\\\\\\\ \\hline \\end{tabular}",
+"options": [
+"(ii) (iii) (i) (iv)",
+"(iii) (i) (iv) (ii)",
+"(iv) (ii) (i) (iii)",
+"(i) (ii) (iv) (iii)"
+],
+"topic": "B-neural-control-and-coordination/2",
+"chapter": "B-neural-control-and-coordination",
+"source": "past",
+"likelihood": 0.494
+},
+{
+"q": "Which part of the brain is responsible for thermoregulation?",
+"options": [
+"Cerebrum",
+"Hypothalamus",
+"Corpus callosum",
+"Medulla oblongata"
+],
+"topic": "B-neural-control-and-coordination/1",
+"chapter": "B-neural-control-and-coordination",
+"source": "past",
+"likelihood": 0.445
+},
+{
+"q": "GnRH, a hypothalamic hormone, needed in reproduction, acts on;",
+"options": [
+"anterior pituitary gland and stimulates secretion of LH and oxytocin.",
+"anterior pituitary gland and stimulates secretion of LH and FSH.",
+"posterior pituitary gland and stimulates secretion of oxytocin and FSH.",
+"posterior pituitary gland and stimulates secretion of LH and relaxin."
+],
+"topic": "B-chemical-coordination-and-integration/0",
+"chapter": "B-chemical-coordination-and-integration",
+"source": "past",
+"likelihood": 0.836
+},
+{
+"q": "Identify the wrong statements : A. Erythropoietin is produced by juxtaglomerular cells of the kidney B. Leydig cells produce Androgens C. Atrial Natriuretic factor, a peptide hormone is secreted by the seminiferous tubules of the testes D. Cholecystokinin is produced by gastrointestinal tract E. Gastrin acts on intestinal wall and helps in the production of pepsinogen Choose the most appropriate answer from the options given below : (1) D and E only (2) A and B only (3) C and E only (4) A and C only Answer (3)",
+"options": [
+"D and E only",
+"A and B only",
+"C and E only",
+"A and C only"
+],
+"topic": "B-chemical-coordination-and-integration/0",
+"chapter": "B-chemical-coordination-and-integration",
+"source": "past",
+"likelihood": 0.54
+},
+{
+"q": "Identify the set of correct statements: A. The flowers of Vallisneria are colourful and produce nectar. B. The flowers of water lily are not pollinated by water. C. In most of water-pollinated species, the pollen grains are protected from wetting. D. Pollen grains of some hydrophytes are long and ribbon like. E. In some hydrophytes, the pollen grains are carried passively inside water. Choose the correct answer from the options given below",
+"options": [
+"C, D and E only",
+"A, B, C and D only",
+"A, C, D and E only",
+"B, C, D and E only"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/2",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.716
+},
+{
+"q": "In angiosperm, the haploid, diploid and triploid structures of a fertilized embryo sac sequentially are :",
+"options": [
+"Synergids, antipodals and Polar nuclei",
+"Synergids, Primary endosperm nucleus and zygote",
+"Antipodals, synergids, and primary endosperm nucleus",
+"Synergids, Zygote and Primary endosperm nucleus"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/1",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.617
+},
+{
+"q": "In some plants, the female gamete develops into embryo without fertilization. This phenomenon is known as",
+"options": [
+"Syngamy",
+"Parthenocarpy",
+"Parthenogenesis",
+"Autogamy"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/3",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.53
+},
+{
+"q": "Pollen grains remain preserved as fossils due to the presence of :",
+"options": [
+"Epidermal layer",
+"Tapetum",
+"Exine layer",
+"Intine layer"
+],
+"topic": "B-sexual-reproduction-in-flowering-plants/0",
+"chapter": "B-sexual-reproduction-in-flowering-plants",
+"source": "past",
+"likelihood": 0.512
+},
+{
+"q": "Meiotic division of the secondary oocyte is completed:",
+"options": [
+"Prior to ovulation",
+"At the time of copulation",
+"After zygote formation",
+"At the time of fusion of a sperm with an ovum"
+],
+"topic": "B-human-reproduction/0",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.665
+},
+{
+"q": "Which of the following is not a component of Fallopian tube?",
+"options": [
+"Uterine fundus",
+"Isthmus",
+"Infundibulum",
+"Ampulla"
+],
+"topic": "B-human-reproduction/3",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.57
+},
+{
+"q": "Which of the following secretes the hormone, relaxin, during the later phase of pregnancy?",
+"options": [
+"Corpus luteum",
+"Foetus",
+"Uterus",
+"Graafian follicle"
+],
+"topic": "B-human-reproduction/2",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.523
+},
+{
+"q": "Section - B (Biology : Zoology) Which of these is not an important component of initiation of parturition in humans?",
+"options": [
+"Synthesis of prostaglandins",
+"Release of Oxytocin",
+"Release of Prolactin",
+"Increase in estrogen and progesterone ratio"
+],
+"topic": "B-human-reproduction/1",
+"chapter": "B-human-reproduction",
+"source": "past",
+"likelihood": 0.512
+},
+{
+"q": "Which of the following is not a natural/traditional contraceptive method?",
+"options": [
+"Coitus interrupts",
+"Periodic abstinence",
+"Lactational amenorrhea",
+"Vaults"
+],
+"topic": "B-reproductive-health/0",
+"chapter": "B-reproductive-health",
+"source": "past",
+"likelihood": 0.747
+},
+{
+"q": "Which one of the following is an example of Hormone releasing IUD?",
+"options": [
+"CuT",
+"LNG 20",
+"Cu 7",
+"Multiload 375"
+],
+"topic": "B-reproductive-health/0",
+"chapter": "B-reproductive-health",
+"source": "past",
+"likelihood": 0.399
+},
+{
+"q": "The phenomenon of pleiotropism refers to",
+"options": [
+"more than two genes affecting a single character.",
+"presence of several alleles of a single gene controlling a single crossover.",
+"presence of two alleles, each of the two genes controlling a single trait.",
+"a single gene affecting multiple phenotypic expression."
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.95
+},
+{
+"q": "How many true breeding pea plant varieties did Mendel select as pairs, which were similar except in one character with contrasting traits?",
+"options": [
+"4",
+"2",
+"14",
+"8"
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.799
+},
+{
+"q": "Broad palm with single palm crease is visible in a person suffering from-",
+"options": [
+"Thalassemia",
+"Down's syndrome",
+"Turner's syndrome",
+"Klinefelter's syndrome"
+],
+"topic": "B-principles-of-inheritance-and-variation/2",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.71
+},
+{
+"q": "A pink flowered Snapdragon plant was crossed with a red flowered Snapdragon plant. What type of phenotype/s is/are expected in the progeny?",
+"options": [
+"Only red flowered plants",
+"Red flowered as well as pink flowered plants",
+"Only pink flowered plants",
+"Red, Pink as well as white flowered plants"
+],
+"topic": "B-principles-of-inheritance-and-variation/0",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.575
+},
+{
+"q": "XO type of sex determination can be found in",
+"options": [
+"Birds",
+"Grasshoppers",
+"Monkeys",
+"Drosophila"
+],
+"topic": "B-principles-of-inheritance-and-variation/1",
+"chapter": "B-principles-of-inheritance-and-variation",
+"source": "past",
+"likelihood": 0.548
+},
+{
+"q": "Which one is the correct product of DNA dependent RNA polymerase to the given template? 3'TACATGGCAAATATCCATTCA5'",
+"options": [
+"5'AUGUACCGUUUAUAGGUAAGU3'",
+"5'AUGUAAAGUUUAUAGGUAAGU3'",
+"5'AUGUACCGUUUAUAGGGAAGU3'",
+"5'ATGTACCGTTTATAGGTAAGT3'"
+],
+"topic": "B-molecular-basis-of-inheritance/2",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.852
+},
+{
+"q": "Which of the following statements is correct?",
+"options": [
+"Adenine pairs with thymine through two H-bonds.",
+"Adenine pairs with thymine through one H-bond.",
+"Adenine pairs with thymine through three H-bonds.",
+"Adenine does not pair with thymine."
+],
+"topic": "B-molecular-basis-of-inheritance/0",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.632
+},
+{
+"q": "Ten E.coli cells with 15N - dsDNA are incubated in medium containing 14N nucleotide. After 60 minutes, how many E.coli cells will have DNA totally free from 15N?",
+"options": [
+"20 cells",
+"40 cells",
+"60 cells",
+"80 cells"
+],
+"topic": "B-molecular-basis-of-inheritance/1",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.598
+},
+{
+"q": "Expressed Sequence Tags (ESTs) refers to",
+"options": [
+"Certain important expressed genes.",
+"All genes that are expressed as RNA.",
+"All genes that are expressed as proteins.",
+"All genes whether expressed or unexpressed."
+],
+"topic": "B-molecular-basis-of-inheritance/2",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.569
+},
+{
+"q": "DNA polymorphism forms the basis of:",
+"options": [
+"Translation",
+"Genetic mapping",
+"DNA finger printing",
+"Both genetic mapping and DNA finger printing"
+],
+"topic": "B-molecular-basis-of-inheritance/5",
+"chapter": "B-molecular-basis-of-inheritance",
+"source": "past",
+"likelihood": 0.431
+},
+{
+"q": "The flippers of the Penguins and Dolphins are the example of the",
+"options": [
+"Adaptive radiation",
+"Natural selection",
+"Convergent evolution",
+"Divergent evolution"
+],
+"topic": "B-evolution/0",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.723
+},
+{
+"q": "Which one of the following factors will not affect the Hardy-Weinberg equilibrium?",
+"options": [
+"Genetic recombination",
+"Genetic drift",
+"Gene migration",
+"Constant gene pool"
+],
+"topic": "B-evolution/1",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.597
+},
+{
+"q": "Given below are some stages of human evolution. Arrange them in correct sequence. (Past to Recent) A. Homo habilis B. Homo sapiens C. Homo neanderthalensis D. Homo erectus Choose the correct sequence of human evolution from the options given below",
+"options": [
+"D-A-C-B",
+"B-A-D-C",
+"C-B-D-A",
+"A-D-C-B"
+],
+"topic": "B-evolution/2",
+"chapter": "B-evolution",
+"source": "past",
+"likelihood": 0.422
+},
+{
+"q": "Match List I with List II : List I List II A. Typhoid I. Fungus B. Leishmaniasis II. Nematode C. Ringworm III. Protozoa D. Filariasis IV. Bacteria Choose the correct answer from the options given below:",
+"options": [
+"A-I, B-III, C-II, D-IV",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-I, C-IV, D-II",
+"A-II, B-IV, C-III, D-I"
+],
+"topic": "B-human-health-and-disease/0",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.781
+},
+{
+"q": "Which of the following are Autoimmune disorders? A. Myasthenia gravis B. Rheumatoid arthritis C. Gout D. Muscular dystrophy E. Systemic Lupus Erythematosus (SLE)",
+"options": [
+"A, B & D only",
+"A, B & E only",
+"B, C & E only",
+"C, D & E only"
+],
+"topic": "B-human-health-and-disease/1",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.686
+},
+{
+"q": "The Adenosine deaminase deficiency results into :",
+"options": [
+"Parkinson's disease",
+"Digestive disorder",
+"Addison's disease",
+"Dysfunction of Immune system"
+],
+"topic": "B-human-health-and-disease/0",
+"chapter": "B-human-health-and-disease",
+"source": "past",
+"likelihood": 0.448
+},
+{
+"q": "Given below are two statements: Statement I: Antibiotics are chemicals produced by microbes that kill other microbes. Statement II: Antibodies are chemicals formed in body that eliminate microbes. In the light of the above statements, choose the most appropriate answer from the options given below.",
+"options": [
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct",
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect"
+],
+"topic": "B-microbes-in-human-welfare/0",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.753
+},
+{
+"q": "Which one of the following produces nitrogen fixing nodules on the roots of Alnus?",
+"options": [
+"Rhizobium",
+"Frankia",
+"Rhodospirillum",
+"Beijerinckia"
+],
+"topic": "B-microbes-in-human-welfare/1",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.522
+},
+{
+"q": "Identify the microorganism which is responsible for the production of an immunosuppressive molecule cyclosporin A:",
+"options": [
+"Clostridium butylicum",
+"Aspergillus niger",
+"Saccharomyces cerevisiae",
+"Trichoderma polysporum"
+],
+"topic": "B-microbes-in-human-welfare/0",
+"chapter": "B-microbes-in-human-welfare",
+"source": "past",
+"likelihood": 0.408
+},
+{
+"q": "Which of the following are correct about EcoRI? A. Cut the DNA with blunt end B. Cut the DNA with sticky end C. Recognise a specific palindromic sequence D. Cut the DNA between the base \\( G \\) and A when encounters the DNA sequence 'GAATTC' E. Exonuclease Choose the correct answer from the options given below:",
+"options": [
+"B, C, E only",
+"A, D, E only",
+"A, C, D only",
+"B, C, D only"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.921
+},
+{
+"q": "In gel electrophoresis, separated DNA fragments can be visualized with the help of :",
+"options": [
+"Acetocarmine in bright blue light",
+"Ethidium bromide in UV radiation",
+"Acetocarmine in UV radiation",
+"Ethidium bromide in infrared radiation"
+],
+"topic": "B-biotechnology-principles-and-processes/1",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.726
+},
+{
+"q": "In a chromosome, there is a specific DNA sequence, responsible for initiating replication. It is called as:",
+"options": [
+"Recognition sequence",
+"Cloning site",
+"Restriction site",
+"ori site"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.72
+},
+{
+"q": "The specific palindromic sequence which is recognized by EcoRI is :",
+"options": [
+"5' - GAATTC - \\( 3 ^ { \\prime } \\) \\( 3 ^ { \\prime } \\) - CTTAAG - \\( \\mathbf { 5 } ^ { \\prime } \\)",
+"\\( 5 ^ { \\prime } \\) - GGAACC - \\( 3 ^ { \\prime } \\) 3' - CCTTGG - 5",
+"\\( 5 ^ { \\prime } \\) - CTTAAG - \\( 3 ^ { \\prime } \\) \\( 3 ^ { \\prime } \\) - GAATTC - \\( 5 ^ { \\prime } \\)",
+"\\( 5 ^ { \\prime } \\) - GGATCC - 3' 3' - CCTAGG - \\( \\mathbf { 5 } ^ { \\prime } \\)"
+],
+"topic": "B-biotechnology-principles-and-processes/0",
+"chapter": "B-biotechnology-principles-and-processes",
+"source": "past",
+"likelihood": 0.465
+},
+{
+"q": "Given below are two statements: Statement I : Bt toxins are insect group specific and coded by a gene cry IAc. Statement II : Bt toxin exists as inactive protoxin in B. thuringiensis. However, after ingestion by the insect the inactive protoxin gets converted into active form due to acidic pH of the insect gut",
+"options": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"topic": "B-biotechnology-and-its-applications/0",
+"chapter": "B-biotechnology-and-its-applications",
+"source": "past",
+"likelihood": 0.705
+},
+{
+"q": "Statements related to human Insulin are given below. Which statements is/are correct about genetically engineered Insulin? (a) Pro-hormone insulin contain extra stretch of C-peptide (b) A-peptide and B-peptide chains of insulin were produced separately in E.coli, extracted and combined by creating disulphide bond between them. (c) Insulin used for treating Diabetes was extracted from Cattles and Pigs. (d) Pro-hormone Insulin needs to be processed for converting into a mature and functional hormone. (e) Some patients develop allergic reactions to the foreign insulin",
+"options": [
+"(a), (b) and (d) only",
+"(b) only",
+"(c) and (d) only",
+"(c), (d) and (e) only"
+],
+"topic": "B-biotechnology-and-its-applications/1",
+"chapter": "B-biotechnology-and-its-applications",
+"source": "past",
+"likelihood": 0.562
+},
+{
+"q": "Given below are two statements : Statement I : Gause's 'Competitive Exclusion Principle' states that two closely related species competing for the same resources cannot co-exist indefinitely and competitively inferior one will be eliminated eventually. Statement II : In general, carnivores are more adversely affected by competition than herbivores. In the light of the above statements, choose the correct answer from the options given below :",
+"options": [
+"Statement I is incorrect but Statement II is true.",
+"Both Statement I and Statement II are true.",
+"Both Statement I and Statement II are false.",
+"Statement I is correct but Statement II is false."
+],
+"topic": "B-organisms-and-populations/1",
+"chapter": "B-organisms-and-populations",
+"source": "past",
+"likelihood": 0.697
+},
+{
+"q": "In the exponential growth equation \\( \\mathrm{N}_{\\mathrm{t}} = \\mathrm{N}_{\\mathrm{o}} \\mathrm{e}^{\\mathrm{rt}} \\), e represents:",
+"options": [
+"The base of exponential logarithms",
+"The base of natural logarithms",
+"The base of geometric logarithms",
+"The base of number logarithms"
+],
+"topic": "B-organisms-and-populations/0",
+"chapter": "B-organisms-and-populations",
+"source": "past",
+"likelihood": 0.633
+},
+{
+"q": "Which of the following statements is not correct?",
+"options": [
+"Pyramid of biomass in sea is generally upright.",
+"Pyramid of energy is always upright.",
+"Pyramid of numbers in a grassland ecosystem is upright.",
+"Pyramid of biomass in sea is generally inverted."
+],
+"topic": "B-ecosystem/1",
+"chapter": "B-ecosystem",
+"source": "past",
+"likelihood": 0.63
+},
+{
+"q": "Detritivores breakdown detritus into smaller particles. This process is called.",
+"options": [
+"Decomposition",
+"Catabolism",
+"Fragmentation",
+"Humification"
+],
+"topic": "B-ecosystem/0",
+"chapter": "B-ecosystem",
+"source": "past",
+"likelihood": 0.585
+},
+{
+"q": "Tropical regions show greatest level of species richness because A. Tropical latitudes have remained relatively undisturbed for millions of years, hence more time was available for species diversification. B. Tropical environments are more seasonal. C. More solar energy is available in tropics. D. Constant environments promote niche specialization. E. Tropical environments are constant and predictable. Choose the correct answer from the options given below",
+"options": [
+"A, C, D and E only",
+"A and B only",
+"A, B and E only",
+"A, B and D only"
+],
+"topic": "B-biodiversity-and-conservation/0",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.733
+},
+{
+"q": "An example of ex situ conservation is",
+"options": [
+"National Park",
+"Seed Bank",
+"Wildlife Sanctuary",
+"Sacred Grove"
+],
+"topic": "B-biodiversity-and-conservation/2",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.675
+},
+{
+"q": "Habitat loss and fragmentation, over exploitation, alien species invasion and co-extinction are causes for:",
+"options": [
+"Natality",
+"Population explosion",
+"Competition",
+"Biodiversity loss"
+],
+"topic": "B-biodiversity-and-conservation/1",
+"chapter": "B-biodiversity-and-conservation",
+"source": "past",
+"likelihood": 0.45
+}
+]
+}
+}
+}

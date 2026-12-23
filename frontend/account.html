@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="berry" data-mode="light" data-scale="md">
+<head>
+<!-- head -->
+<title>Your account · NEET Forecast</title>
+<meta name="description" content="Your NEET Forecast account.">
+<meta name="robots" content="noindex">
+</head>
+<body class="site">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top site-top" id="top">
+  <a class="brand" href="/" aria-label="NEET Forecast home"><!-- mark --><span class="brand-text"><span class="brand-name"><strong>NEET</strong> Forecast</span></span></a>
+  
+  <div class="site-actions"><!-- mode --><a class="btn quiet" href="/app">Back to my papers</a></div>
+</header>
+
+<main id="main" class="account" tabindex="-1" hidden>
+  <h1>Your account</h1>
+  <section><div class="who"><span class="avatar" id="av" aria-hidden="true"></span><div><strong id="who-name"></strong><span id="who-email"></span></div></div><a class="btn" id="to-admin" href="/admin" hidden>Site overview</a><button type="button" class="btn" id="signout">Sign out</button></section>
+  <section><h2>Change password</h2><p>This signs you out on every other device.</p>
+    <form id="change" novalidate><p class="msg form-msg" id="form-err" role="alert"></p><div class="f"><label for="password">Current password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200" aria-describedby="password-err"><button type="button" data-show="password" aria-pressed="false">Show</button></div><p class="msg" id="password-err"></p></div><div class="f"><label for="new">New password</label><div class="pw"><input id="new" name="new" type="password" autocomplete="new-password" required maxlength="200" aria-describedby="new-err new-rules"><button type="button" data-show="new" aria-pressed="false">Show</button></div><p class="msg" id="new-err"></p><ul class="rules" id="new-rules" aria-label="Password rules"></ul></div><button class="btn" type="submit">Change password</button></form></section>
+  <section class="danger"><h2>Delete account</h2><p>This removes your name, email, answers and revision list at once. It cannot be undone.</p>
+    <form id="delete" novalidate><div class="f"><label for="dpassword">Current password</label><div class="pw"><input id="dpassword" name="dpassword" type="password" autocomplete="current-password" required maxlength="200" aria-describedby="dpassword-err"><button type="button" data-show="dpassword" aria-pressed="false">Show</button></div><p class="msg" id="dpassword-err"></p></div><button class="btn" type="submit">Delete my account</button></form></section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- footer -->
+<script type="module" src="/src/auth.ts"></script>
+</body>
+</html>

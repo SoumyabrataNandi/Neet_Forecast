@@ -1,0 +1,139 @@
+NEET Forecast Personal Use Licence
+Version 1.0
+
+Copyright (c) 2026 the owner of NEET Forecast (GitHub: SoumyabrataNandi).
+All rights reserved, except for the permissions given below.
+
+This is NOT an open source licence. The source can be read by anyone, but it
+may only be used as described here.
+
+
+1. Terms
+
+"Owner" means the copyright owner named above.
+"Software" means the code, short notes, labels, forecasts and documentation in
+this repository, except Third-Party Material.
+"Third-Party Material" means everything listed in THIRD_PARTY_NOTICES.md,
+including examination questions, NCERT textbook content, fonts and libraries.
+"You" means the individual person using the Software.
+"Organisation" means any company, business, partnership, coaching centre,
+school, college, university, non-profit, government body or other body, of any
+size, whether or not it charges money.
+"Contribution" means any change or material that you offer to the Owner for
+inclusion in the Software, for example in a pull request.
+
+
+2. What you may do
+
+If you follow this Licence, the Owner gives you a free, worldwide,
+non-exclusive, non-transferable permission to:
+
+a) download the Software and run it, unchanged, on devices you control, for
+   your own personal, non-commercial study;
+b) print or save the practice papers and notes it produces, for your own
+   study;
+c) read the source code to learn how it works;
+d) fork the repository on GitHub, and change your fork or a local copy, only
+   to prepare, test and submit a Contribution to this repository.
+
+Changing the settings that the documentation describes, downloading data with
+the tools provided, and the files the Software creates while it runs do not
+count as changing the Software.
+
+
+3. What you may not do
+
+Unless the Owner has agreed in writing first, you may not:
+
+a) use the Software for, on behalf of, or inside an Organisation, including
+   for internal use, evaluation, teaching, client work or research;
+b) sell, rent or charge for the Software or anything it produces, or use
+   either to earn money, including through advertising or subscriptions;
+c) host, deploy or offer the Software, or a changed version of it, to anyone
+   else, for example as a website, app, API or online service;
+d) copy, publish or share the Software or a changed version of it outside
+   this repository, except in a fork allowed by section 2(d);
+e) change the Software, or build another product or service from it, for any
+   purpose other than section 2(d);
+f) collect or extract the notes, labels, forecasts or other data in bulk for
+   use in another product, dataset or machine learning model;
+g) remove or hide this Licence, the copyright notice, or the statements about
+   what the forecasts are and are not.
+
+
+4. No misleading use
+
+You may not present anything the Software produces as a real, official, leaked
+or guaranteed NEET paper, use it to deceive students or parents, use it to
+help anyone cheat, or suggest that NTA, NCERT or the Owner supports you or
+your work.
+
+
+5. Contributions
+
+You are welcome to offer Contributions. When you submit one, you:
+
+a) keep the copyright in your Contribution;
+b) give the Owner a perpetual, worldwide, non-exclusive, irrevocable,
+   royalty-free permission to use, copy, change, publish, distribute, host,
+   sublicense and sell it as part of the Software or any other work, under
+   this Licence or any other terms, including commercially;
+c) give the Owner the same permission under any patent you hold that your
+   Contribution would otherwise infringe;
+d) confirm that you wrote it or have the right to submit it, and that no
+   employer or other person has rights that prevent this.
+
+The Owner does not have to accept a Contribution or pay for it. Submitting
+one does not give you any extra right to use the Software.
+
+
+6. Third-Party Material
+
+This Licence gives you no rights in Third-Party Material. It belongs to its
+own owners and is governed by their terms and by the law. You are responsible
+for how you obtain and use it.
+
+
+7. Other permission
+
+For any use not allowed here, including use by an Organisation, ask the Owner
+through the repository's issue page. Only the Owner's written agreement counts
+as permission; no reply means no permission.
+
+
+8. Your legal rights
+
+Nothing in this Licence limits rights that the law gives you and that cannot
+be limited by agreement, such as fair dealing or fair use, or the rights that
+the GitHub Terms of Service give to GitHub users for public repositories.
+
+
+9. Ending of this Licence
+
+Your permissions end automatically if you break this Licence. They return if
+it was your first breach and you fix it completely within 14 days of learning
+about it. When they end, you must stop using the Software and delete your
+copies. Sections 3 to 6 and 8 to 11 continue to apply.
+
+
+10. No warranty
+
+The Software is provided "as is", without any warranty, express or implied,
+including fitness for a purpose, accuracy and non-infringement. Forecasts,
+answers and notes can be wrong. The Software does not promise any examination
+question, mark, rank or admission.
+
+
+11. Limit of liability
+
+As far as the law allows, the Owner is not liable for any loss or damage
+arising from the Software or this Licence, whatever the legal basis.
+
+
+12. General
+
+If part of this Licence cannot be enforced, the rest still applies. If the
+Owner does not enforce a term at once, the Owner does not give it up. The
+Owner may publish later versions under different terms; a copy you already
+have stays under the version it came with. The laws of India govern this
+Licence, except where the law requires otherwise.

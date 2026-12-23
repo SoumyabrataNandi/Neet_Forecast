@@ -1,0 +1,93 @@
+C-some-basic-concepts-of-chemistry
+0: Moles = mass/M = particles/\(N_A\) = gas volume/22.7 L at STP (1 bar) | Older papers use 22.4 L at 1 atm | Compare numbers of atoms by moles × atoms per molecule | 1 u = \(1.66\times10^{-24}\) g
+1: Balance, convert to moles, divide by the coefficient: the smallest value is the limiting reagent | % yield = actual ÷ theoretical × 100 | % purity: use only the pure mass in the calculation
+2: Molarity = mol per L of solution; molality = mol per kg of solvent | \(M_1V_1=M_2V_2\) | !Molarity changes with temperature; molality and mole fraction do not
+3: % ÷ atomic mass, divide by the smallest, round to whole numbers | Molecular formula = n × empirical formula, n = M ÷ empirical mass
+C-structure-of-atom
+0: l runs 0 to n − 1, \(m_l\) from −l to +l | Orbitals in a shell n², electrons 2n² | Radial nodes n − l − 1, angular nodes l | !Same n + l: the lower n fills first
+1: \(E_n=-2.18\times10^{-18}\frac{Z^2}{n^2}\) J, \(r_n=52.9\frac{n^2}{Z}\) pm | Only for one-electron species: H, He⁺, Li²⁺ | Lowest-energy Balmer line is 3 → 2, wavenumber 5R/36
+2: \(\lambda=h/mv\) | \(\Delta x\,\Delta p\ge h/4\pi\) | They matter only for tiny masses
+3: Cr is [Ar]3d⁵4s¹ and Cu is [Ar]3d¹⁰4s¹ | Hund: fill singly first; Pauli: no two electrons share all four numbers | !Ions lose 4s electrons before 3d
+C-classification-of-elements-and-periodicity
+0: Size falls across a period and rises down a group | Isoelectronic ions: more protons, smaller size | Zr and Hf are nearly equal because of lanthanoid contraction
+1: Ionisation enthalpy rises across, falls down | Exceptions: Be > B and N > O | Order: Li < B < Be < C < O < N < F < Ne | Cl has a more negative electron gain enthalpy than F
+2: Electronegativity: F > O > N ≈ Cl | Oxides go from basic (left) to acidic (right); Al₂O₃, BeO and ZnO are amphoteric | Elements above 100: systematic name from the digits (0 nil, 1 un, 2 bi, 3 tri)
+C-chemical-bonding-and-molecular-structure
+0: Count bond pairs and lone pairs around the centre | SF₄ see-saw, ClF₃ T-shaped, XeF₂ linear, XeF₄ square planar, BrF₅ square pyramidal | Repulsion: lp–lp > lp–bp > bp–bp | NH₃ 107°, H₂O 104.5°
+1: Steric number 2 sp, 3 sp², 4 sp³, 5 sp³d, 6 sp³d² | In PCl₅ the axial bonds are longer and weaker | Carbon: double bond sp², triple bond sp
+2: Bond order = ½(bonding − antibonding) | N₂ 3, O₂ 2, O₂⁺ 2.5, O₂⁻ 1.5, O₂²⁻ 1 | O₂ is paramagnetic; B₂ too | C₂ has only π bonds; He₂ does not exist
+3: Symmetric molecules have zero dipole: CO₂, BF₃, CCl₄, XeF₄ | NH₃ > NF₃ | Fajans: small cation, large anion, more covalent | o-Nitrophenol: H-bond within the molecule; p-: between molecules
+4: Single bond 1σ; double 1σ + 1π; triple 1σ + 2π | Formal charge = V − L − ½B | Resonance forms differ only in electrons, not in atom positions | Equal bond order in all C–O bonds of CO₃²⁻
+C-chemical-thermodynamics
+0: ΔH(reaction) = Σ ΔfH(products) − Σ ΔfH(reactants) | From bond energies: broken − formed | ΔfH of an element in its standard state is zero | Hess: ΔH does not depend on the path
+1: \(\Delta G=\Delta H-T\Delta S\); spontaneous when ΔG < 0 | Changeover temperature T = ΔH/ΔS | Gas formed: ΔS > 0; gas used up: ΔS < 0 | Phase change: ΔS = ΔH/T | !Match units: kJ with J
+2: \(\Delta U=q+w\), \(w=-P\Delta V\) | Reversible isothermal: \(w=-2.303\,nRT\log\frac{V_2}{V_1}\) | Free expansion: w = 0; ideal gas also ΔT = 0 | \(\Delta H=\Delta U+\Delta n_gRT\)
+C-equilibrium
+0: \(K_p=K_c(RT)^{\Delta n}\) | Reverse: 1/K; halve the equation: √K; add equations: multiply K | Leave out pure solids and liquids | \(\Delta G^\circ=-RT\ln K\)
+1: More pressure favours fewer moles of gas | Heating favours the endothermic side and is the only change that alters K | A catalyst or an inert gas at constant volume does not shift it
+2: pH = −log[H⁺]; pH + pOH = 14 at 25 °C | Mixing: find leftover moles of H⁺ or OH⁻, then divide by the total volume | Weak acid: \([H^+]=\sqrt{K_aC}\)
+3: \(pH=pK_a+\log\frac{[salt]}{[acid]}\) | Buffer: weak acid + its salt, or weak acid half neutralised by a strong base | NH₄OH + NH₄Cl is a basic buffer
+4: AB: \(K_{sp}=s^2\); AB₂: \(4s^3\); AB₃: \(27s^4\) | Common ion lowers solubility | Precipitates when the ionic product exceeds \(K_{sp}\)
+5: Brönsted: proton donor and acceptor; Lewis: BF₃, AlCl₃ accept a pair | Conjugate pair differs by one H⁺ | Strong acid, weak conjugate base | HF < HCl < HBr < HI
+C-redox-reactions
+0: O is −2 (peroxide −1, superoxide −½, OF₂ +2) | H is +1, but −1 in metal hydrides | Sum = charge on the species
+1: Balance gain and loss of electrons, then O with H₂O, H with H⁺ | 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O | Disproportionation: one element goes both up and down, so it needs a middle state | Fluorine cannot disproportionate: it has no positive state
+C-p-block-elements
+0: Boric acid takes OH⁻: a Lewis acid, not a proton donor | +1 state steadier down group 13: Al < Ga < In < Tl | SiF₆²⁻ exists, SiCl₆²⁻ does not | Diborane has two 3-centre 2-electron bonds
+1: Bond angle and basicity fall: NH₃ > PH₃ > AsH₃ | H₃PO₂ has two P–H bonds: strong reducing agent | Basicity: H₃PO₄ 3, H₃PO₃ 2, H₃PO₂ 1
+2: H₂O boils highest (H-bonds): H₂O > H₂Te > H₂Se > H₂S | Acidity rises H₂O < H₂S < H₂Se < H₂Te | O–O link: peroxodisulphuric acid; S–O–S link: pyrosulphuric acid | SO₂ decolourises acidic KMnO₄
+3: Oxidising power F₂ > Cl₂ > Br₂ > I₂ | Bond enthalpy Cl₂ > Br₂ > F₂ > I₂ | Acid strength HOCl < HClO₂ < HClO₃ < HClO₄ | Interhalogens are more reactive than halogens, except F₂
+4: Boiling point rises down the group; all are very low | XeF₂ linear, XeF₄ square planar, XeF₆ distorted octahedral, XeO₃ pyramidal | Helium is used with oxygen for diving since it dissolves little in blood
+C-organic-chemistry-basic-principles
+0: Carbocation: 3° > 2° > 1° > CH₃⁺, by hyperconjugation; benzyl and allyl by resonance | Carbanion: the reverse order | −I groups raise acidity; +R and +I raise basicity | Electrophiles accept a pair, nucleophiles give one
+1: Metamers differ in the groups around a functional group | Optical activity needs a chiral molecule; a meso form is inactive | Tautomers: keto and enol; needs an α-hydrogen | Enantiomers are non-superimposable mirror images
+2: Priority: –COOH > –SO₃H > ester > acid halide > amide > –CN > –CHO > C=O > –OH > –NH₂ | Lowest locants for the main group first, then multiple bonds | Prefixes in alphabetical order
+3: Lassaigne: N gives Prussian blue; N and S together give blood-red [Fe(SCN)]²⁺ | Kjeldahl fails for nitro, azo and ring nitrogen | %N (Kjeldahl) = 1.4 × meq of acid ÷ mass | Paper chromatography is partition chromatography
+C-hydrocarbons
+0: Staggered ethane is most stable, eclipsed least; dihedral 60° and 0° | More branching, lower boiling point | Wurtz couples two halides; soda lime removes CO₂ from a sodium salt
+1: Markovnikov: H goes to the carbon with more H | HBr with peroxide: reverse; not for HCl or HI | Ozonolysis splits C=C into two C=O | Hydroboration: anti-Markovnikov alcohol
+2: Terminal alkynes are weakly acidic: Ag⁺ or Cu⁺ precipitates | Lindlar gives cis alkene, Na/liquid NH₃ gives trans | Water with Hg²⁺/H⁺ gives a ketone (ethyne gives ethanal)
+3: Hückel: planar ring with 4n + 2 π electrons | o/p directors: –OH, –NH₂, –CH₃, halogens; meta: –NO₂, –COOH, –CHO | Halogens deactivate but direct o/p | Friedel–Crafts fails with nitrobenzene and aniline
+C-solutions
+0: \(P=x_AP_A^\circ+x_BP_B^\circ\) | Positive deviation: ethanol + acetone; negative: chloroform + acetone | Ideal: ΔH(mix) = 0 and ΔV(mix) = 0 | Positive deviation gives a minimum-boiling azeotrope
+1: \(\Delta T_b=iK_bm\), \(\Delta T_f=iK_fm\), \(\pi=iCRT\) | i: NaCl 2, CaCl₂ 3, K₄[Fe(CN)₆] 5 | Dimerising solute: i near ½ | Molar mass of polymers: osmotic pressure
+2: \(p=K_Hx\): larger \(K_H\), less soluble | Gases dissolve better in cold water at high pressure | Convert M to m using the density of the solution
+C-electrochemistry
+0: \(E=E^\circ-\frac{0.059}n\log Q\) at 298 K | \(\Delta G^\circ=-nFE^\circ\), \(\log K=\frac{nE^\circ}{0.059}\) | \(E^\circ_{cell}=E^\circ_{cathode}-E^\circ_{anode}\) | !E does not depend on n; ΔG does
+1: \(\Lambda_m=\frac{1000\,\kappa}{M}\) | Dilution: κ falls, Λm rises | Kohlrausch: ions add up; Λ°(CH₃COOH) = Λ°(CH₃COONa) + Λ°(HCl) − Λ°(NaCl) | α = Λm/Λ°
+2: \(m=ZIt=\frac{E\,I\,t}{96500}\) | 1 F deposits 1 equivalent: 1 mol Ag, ½ mol Cu, ⅓ mol Al | Dilute NaCl(aq) gives H₂ at the cathode; brine gives Cl₂ at the anode
+3: Lead storage: Pb anode, PbO₂ cathode, H₂SO₄ used on discharge | Fuel cell: H₂ + O₂ to water | Rusting is electrochemical; zinc protects iron even when scratched
+C-chemical-kinetics
+0: Rate \(=-\frac1a\frac{d[A]}{dt}\) | Units of k: \((mol/L)^{1-n}s^{-1}\) | Order comes from experiment and can be zero or a fraction; molecularity cannot | Zero-order: half-life ∝ starting concentration
+1: \(k=\frac{2.303}t\log\frac{[A]_0}{[A]}\), \(t_{1/2}=0.693/k\) | Half-life does not depend on concentration | 99.9% done takes ten half-lives; 75% takes two
+2: \(k=Ae^{-E_a/RT}\); slope of ln k against 1/T is \(-E_a/R\) | \(\log\frac{k_2}{k_1}=\frac{E_a}{2.303R}\left(\frac1{T_1}-\frac1{T_2}\right)\) | A catalyst lowers \(E_a\), leaves ΔH, ΔG and K alone | ΔH = \(E_a\)(forward) − \(E_a\)(reverse)
+C-d-and-f-block-elements
+0: Spin-only \(\mu=\sqrt{n(n+2)}\): 1, 2, 3, 4, 5 unpaired give 1.73, 2.83, 3.87, 4.90, 5.92 BM | d⁰ and d¹⁰ ions are colourless: Sc³⁺, Ti⁴⁺, Zn²⁺, Cu⁺ | Mn shows the most oxidation states | Interstitial compounds: hard, high melting, chemically inert
+1: Common state +3; Ce also +4, Eu and Yb +2 | Contraction from poor shielding by 4f | Diamagnetic: La³⁺, Ce⁴⁺, Yb²⁺, Lu³⁺ | Actinoids show more oxidation states
+2: MnO₄⁻ to Mn²⁺ in acid (5 e⁻), MnO₂ when neutral (3 e⁻) | Cr₂O₇²⁻ (orange) to Cr³⁺ (green) in acid, 6 e⁻ | CrO₄²⁻ is yellow in base | Manganate is green and paramagnetic
+C-coordination-compounds
+0: Strong field (CN⁻, CO) pairs electrons; weak field (F⁻, H₂O with 3+ Fe) does not | Octahedral CFSE = (−0.4 t₂g + 0.6 e_g)Δo | Δt = 4/9 Δo, so tetrahedral is high spin | I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO
+1: MA₄B₂ and square planar MA₂B₂: cis and trans; MA₃B₃: fac and mer | Optical: cis-[M(en)₂X₂] and [M(en)₃] | Linkage: NO₂⁻, SCN⁻ | Ionisation isomers give different ions in water
+2: Ligands in alphabetical order, then the metal with its oxidation state; anion ends in -ate | Primary valence = oxidation state; secondary = coordination number | Ions outside the bracket precipitate: [Co(NH₃)₅Cl]Cl₂ gives 2 AgCl | EDTA is hexadentate
+3: M–C bond: σ from CO to metal, π back from metal to CO | More back-bonding weakens C–O: longest in [Fe(CO)₄]²⁻ | Homoleptic: only one kind of ligand | Ni(CO)₄ is tetrahedral and diamagnetic
+C-haloalkanes-and-haloarenes
+0: SN1: 3° > 2° > 1°, carbocation, racemises, polar protic solvent | SN2: CH₃ > 1° > 2° > 3°, one step, inverts, polar aprotic solvent (DMF) | Leaving group I > Br > Cl > F
+1: Alcoholic KOH removes HX, Saytzeff alkene; aqueous KOH substitutes | KCN gives nitrile, AgCN gives isocyanide | Finkelstein: NaI/acetone; Swarts: AgF | Haloarenes resist substitution; –NO₂ at o/p helps
+C-alcohols-phenols-and-ethers
+0: Phenol is more acidic than alcohols and water, less than carboxylic acids | –NO₂ raises acidity, –CH₃ lowers it | Kolbe gives salicylic acid; Reimer–Tiemann gives salicylaldehyde (:CCl₂ attacks) | Bromine water: white tribromophenol
+1: Lucas: 3° at once, 2° in minutes, 1° not at room temperature | PCC stops at aldehyde; KMnO₄ or CrO₃/H⁺ goes to the acid | Dehydration ease: 3° > 2° > 1° | Iodoform: CH₃CH(OH)– or CH₃CO–
+2: Williamson: alkoxide + primary halide; tertiary halide gives an alkene | Cleavage with HI: smaller group becomes the iodide, but a tertiary group takes the iodide | Anisole + HI gives phenol + CH₃I
+C-aldehydes-ketones-and-carboxylic-acids
+0: Aldol: needs α-H, dilute base | Cannizzaro: no α-H, concentrated base; one half reduced, one oxidised | Clemmensen Zn–Hg/HCl and Wolff–Kishner N₂H₄/KOH turn C=O into CH₂ | Etard and Gattermann–Koch make benzaldehyde
+1: Reactivity: HCHO > RCHO > ketone | Tollens and Fehling: aldehydes, not ketones; benzaldehyde fails Fehling | Grignard: HCHO gives 1°, RCHO 2°, ketone 3° alcohol | 2,4-DNP gives orange crystals with any C=O
+2: –I groups strengthen: CCl₃COOH > CHCl₂COOH > CH₂ClCOOH > CH₃COOH | HVZ: X₂/red P halogenates the α-carbon | Soda lime removes CO₂ | Acyl reactivity: chloride > anhydride > ester > amide
+C-amines
+0: Basicity in water: (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃ > aniline; ethyl: 2° > 3° > 1° | Hoffmann bromamide loses one carbon | Gabriel gives only primary aliphatic amines | Carbylamine test: primary amines only
+1: Made from aniline with NaNO₂/HCl at 0–5 °C | CuCl/HCl Sandmeyer; Cu/HCl Gattermann; KI gives iodobenzene; HBF₄ with heat gives fluorobenzene; warm water gives phenol; H₃PO₂ gives benzene | Coupling with phenol: orange azo dye
+C-biomolecules-chemistry
+0: Sucrose = α-D-glucose + β-D-fructose, non-reducing | Maltose: two α-glucose; lactose: galactose + glucose | Cellulose β-1,4; amylose α-1,4; amylopectin also α-1,6 branches | Glucose gives an oxime but no Schiff test
+1: Zwitterion at the isoelectric point | Glycine is not optically active | Denaturing destroys 2° and 3° structure, not 1° | Acidic: Asp, Glu; basic: Lys, Arg, His
+2: DNA: deoxyribose, A G C T; RNA: ribose, A G C U | Fat-soluble vitamins A, D, E, K; B and C need a regular supply | Lack of A: night blindness; C: scurvy; D: rickets; B₁: beriberi; B₁₂: pernicious anaemia
+C-practical-chemistry
+0: Groups: I Pb²⁺; II Cu²⁺, As³⁺; III Al³⁺, Fe³⁺; IV Co²⁺, Ni²⁺, Mn²⁺, Zn²⁺; V Ba²⁺, Sr²⁺, Ca²⁺; VI Mg²⁺; zero NH₄⁺ | Flame: Na yellow, K violet, Ca brick red, Sr crimson, Ba apple green | Brown ring: nitrate
+1: \(M_1V_1/n_1=M_2V_2/n_2\) | Strong acid with weak base: methyl orange; weak acid with strong base: phenolphthalein | KMnO₄ is its own indicator; acidify with H₂SO₄, not HCl

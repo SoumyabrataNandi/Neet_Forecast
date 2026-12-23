@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Front-end tools
+node_modules/
+
+# Belongs to other people: never publish
+data/ncert/
+data/raw/
+data/cache/
+data/v1/
+data/explanations.json
+data/holdout/labelled_2025_partial.json
+
+# Local settings and secrets
+data/settings.json
+.env
+.env.*
+!.env.example
+.vercel/

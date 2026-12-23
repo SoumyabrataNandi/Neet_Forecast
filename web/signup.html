@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="berry" data-mode="light" data-scale="md">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#be185d" id="meta-theme-color">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/assets/bricolage-grotesque-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/theme.js"></script>
+<title>Create an account · NEET Forecast</title>
+<meta name="description" content="Create an account for NEET practice papers.">
+<link rel="canonical" href="https://neet-forecast.vercel.app/signup">
+  <script type="module" crossorigin src="/assets/prefs-BiF8eX63.js"></script>
+  <script type="module" crossorigin src="/assets/site-DoAOS6C9.js"></script>
+  <script type="module" crossorigin src="/assets/field-BzduMDjq.js"></script>
+  <script type="module" crossorigin src="/assets/sync-BNXnFB31.js"></script>
+  <script type="module" crossorigin src="/assets/auth-jxRSsTpk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/prefs-C1zR8xcO.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-DKdZKhKS.css">
+</head>
+<body class="site auth-body">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top site-top" id="top">
+  <a class="brand" href="/" aria-label="NEET Forecast home"><svg class="brand-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+      <defs>
+        <linearGradient id="nf-brand-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" style="stop-color:var(--brand-start)"/>
+          <stop offset="100%" style="stop-color:var(--brand-end)"/>
+        </linearGradient>
+        <radialGradient id="nf-brand-glow" cx="30" cy="10" r="18" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-brand-grad)"/>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-brand-glow)"/>
+      <rect x="2.25" y="2.25" width="35.5" height="35.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="10.5" cy="11" r="2.1" fill="none" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1.4"/>
+      <circle cx="17" cy="11" r="2.1" fill="#ffffff" fill-opacity="0.48"/>
+      <circle cx="10.5" cy="17.5" r="2.1" fill="#ffffff" fill-opacity="0.34"/>
+      <line x1="29.5" y1="16.5" x2="29.5" y2="30" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
+      <path d="M 7.5 26.5 L 12 26.5 L 15 19.5 L 18.8 30 L 23.2 17 L 28.8 11.8" fill="none" stroke="#ffffff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="29.5" cy="11" r="6" fill="#ffffff" fill-opacity="0.2"/>
+      <circle cx="29.5" cy="11" r="3.6" fill="#ffffff"/>
+      <circle cx="29.5" cy="11" r="1.5" style="fill:var(--brand-end)"/>
+    </svg><span class="brand-text"><span class="brand-name"><strong>NEET</strong> Forecast</span></span></a>
+  
+  <div class="site-actions"><button type="button" class="mode-btn" id="mode" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13Z"/></svg></button></div>
+</header>
+
+<main id="main" class="auth" tabindex="-1">
+  <aside class="auth-side" aria-hidden="true"><canvas id="sky"></canvas><p>180 questions.<br>Know which page to read next.</p></aside>
+  <section class="auth-card">
+    <h1>Create your account</h1><p class="sub">It keeps your answers and revision list, on any device you sign in from.</p>
+    <form id="signup" novalidate><p class="msg form-msg" id="form-err" role="alert"></p><div class="f"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="60" aria-describedby="name-err"><p class="msg" id="name-err"></p></div><div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="email-hint email-err"><p class="hint" id="email-hint">Use one you can open now. We check that it is real.</p><p class="msg" id="email-err"></p></div><div class="f"><label for="password">Password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="new-password" required maxlength="200" aria-describedby="password-err password-rules"><button type="button" data-show="password" aria-pressed="false">Show</button></div><p class="msg" id="password-err"></p><ul class="rules" id="password-rules" aria-label="Password rules"></ul></div>
+    <div class="f"><label class="agree"><input id="agree" name="agree" type="checkbox" required aria-describedby="agree-err"><span>I accept the <a href="/terms" target="_blank">terms</a> and the <a href="/privacy" target="_blank">privacy notice</a>. I am 18 or older, or my parent or guardian has agreed to this account.</span></label><p class="msg" id="agree-err"></p></div>
+    <button class="primary big" type="submit">Create account</button></form>
+    <p class="alt">Already have an account? <a href="/signin" data-keep>Sign in</a></p>
+  </section>
+</main>
+<footer class="legal">
+  <div class="legal-inner">
+    <p>Practice papers predicted from past papers. These are not real or leaked NEET papers. NEET Forecast is not connected with NTA or NCERT.</p>
+    <div class="legal-actions"><a class="linkish" href="/app#accuracy">Accuracy</a><a class="linkish" href="/privacy">Privacy</a><a class="linkish" href="/terms">Terms</a></div>
+  </div>
+</footer>
+</body>
+</html>

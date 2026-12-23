@@ -1,0 +1,4132 @@
+{
+"frozen_at": "2026-12-23T12:07:03",
+"years": {
+"2025": {
+"chapter": 0.7722222222222223,
+"topic": 0.5333333333333333,
+"topic_seen": 0.6888888888888889,
+"ceiling_chapter": 0.7215972222222217,
+"ceiling_topic": 0.5388194444444451,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6333333333333333,
+"topic": 0.4666666666666667,
+"topic_seen": 0.6888888888888889
+},
+"Copy last paper": {
+"chapter": 0.7333333333333333,
+"topic": 0.43333333333333335,
+"topic_seen": 0.5444444444444444
+},
+"Plain average": {
+"chapter": 0.7777777777777778,
+"topic": 0.5333333333333333,
+"topic_seen": 0.7111111111111111
+}
+},
+"subjects": {
+"Physics": {
+"chapter": 0.8,
+"topic": 0.5111111111111111,
+"topic_seen": 0.6222222222222222
+},
+"Chemistry": {
+"chapter": 0.7333333333333333,
+"topic": 0.4444444444444444,
+"topic_seen": 0.5333333333333333
+},
+"Biology": {
+"chapter": 0.7777777777777778,
+"topic": 0.5888888888888889,
+"topic_seen": 0.8
+}
+},
+"improved": {
+"chapter": 0.7611111111111111,
+"topic": 0.5388888888888889,
+"topic_seen": 0.7444444444444445,
+"subjects": {
+"Physics": {
+"chapter": 0.7333333333333333,
+"topic": 0.4888888888888889
+},
+"Chemistry": {
+"chapter": 0.7777777777777778,
+"topic": 0.5333333333333333
+},
+"Biology": {
+"chapter": 0.7666666666666667,
+"topic": 0.5666666666666667
+}
+}
+},
+"chapters": [
+{
+"id": "P-units-and-measurements",
+"name": "Units and Measurements",
+"subject": "Physics",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "P-motion-in-a-straight-line",
+"name": "Motion in a Straight Line",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-motion-in-a-plane",
+"name": "Motion in a Plane",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-laws-of-motion",
+"name": "Laws of Motion",
+"subject": "Physics",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "P-work-energy-and-power",
+"name": "Work, Energy and Power",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-system-of-particles-and-rotational-motion",
+"name": "System of Particles and Rotational Motion",
+"subject": "Physics",
+"predicted": 1,
+"actual": 3
+},
+{
+"id": "P-gravitation",
+"name": "Gravitation",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-mechanical-properties-of-solids",
+"name": "Mechanical Properties of Solids",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-mechanical-properties-of-fluids",
+"name": "Mechanical Properties of Fluids",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-thermal-properties-of-matter",
+"name": "Thermal Properties of Matter",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-thermodynamics",
+"name": "Thermodynamics",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-kinetic-theory",
+"name": "Kinetic Theory",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-oscillations",
+"name": "Oscillations",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-waves",
+"name": "Waves",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-electric-charges-and-fields",
+"name": "Electric Charges and Fields",
+"subject": "Physics",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "P-electrostatic-potential-and-capacitance",
+"name": "Electrostatic Potential and Capacitance",
+"subject": "Physics",
+"predicted": 0,
+"actual": 1
+},
+{
+"id": "P-current-electricity",
+"name": "Current Electricity",
+"subject": "Physics",
+"predicted": 6,
+"actual": 3
+},
+{
+"id": "P-moving-charges-and-magnetism",
+"name": "Moving Charges and Magnetism",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-magnetism-and-matter",
+"name": "Magnetism and Matter",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-electromagnetic-induction",
+"name": "Electromagnetic Induction",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-alternating-current",
+"name": "Alternating Current",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-electromagnetic-waves",
+"name": "Electromagnetic Waves",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-ray-optics-and-optical-instruments",
+"name": "Ray Optics and Optical Instruments",
+"subject": "Physics",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "P-wave-optics",
+"name": "Wave Optics",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-dual-nature-of-radiation-and-matter",
+"name": "Dual Nature of Radiation and Matter",
+"subject": "Physics",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "P-atoms",
+"name": "Atoms",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-nuclei",
+"name": "Nuclei",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-semiconductor-electronics",
+"name": "Semiconductor Electronics",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-some-basic-concepts-of-chemistry",
+"name": "Some Basic Concepts of Chemistry",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-structure-of-atom",
+"name": "Structure of Atom",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-classification-of-elements-and-periodicity",
+"name": "Classification of Elements and Periodicity",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "C-chemical-bonding-and-molecular-structure",
+"name": "Chemical Bonding and Molecular Structure",
+"subject": "Chemistry",
+"predicted": 6,
+"actual": 3
+},
+{
+"id": "C-chemical-thermodynamics",
+"name": "Chemical Thermodynamics",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 2
+},
+{
+"id": "C-equilibrium",
+"name": "Equilibrium",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 3
+},
+{
+"id": "C-redox-reactions",
+"name": "Redox Reactions",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-p-block-elements",
+"name": "p-Block Elements",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 1
+},
+{
+"id": "C-organic-chemistry-basic-principles",
+"name": "Organic Chemistry: Basic Principles",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 5
+},
+{
+"id": "C-hydrocarbons",
+"name": "Hydrocarbons",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 4
+},
+{
+"id": "C-solutions",
+"name": "Solutions",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "C-electrochemistry",
+"name": "Electrochemistry",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 1
+},
+{
+"id": "C-chemical-kinetics",
+"name": "Chemical Kinetics",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-d-and-f-block-elements",
+"name": "d- and f-Block Elements",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 2
+},
+{
+"id": "C-coordination-compounds",
+"name": "Coordination Compounds",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 3
+},
+{
+"id": "C-haloalkanes-and-haloarenes",
+"name": "Haloalkanes and Haloarenes",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-alcohols-phenols-and-ethers",
+"name": "Alcohols, Phenols and Ethers",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 0
+},
+{
+"id": "C-aldehydes-ketones-and-carboxylic-acids",
+"name": "Aldehydes, Ketones and Carboxylic Acids",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "C-amines",
+"name": "Amines",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-biomolecules-chemistry",
+"name": "Biomolecules (Chemistry)",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-practical-chemistry",
+"name": "Practical Chemistry",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 1
+},
+{
+"id": "B-the-living-world",
+"name": "The Living World",
+"subject": "Biology",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "B-biological-classification",
+"name": "Biological Classification",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-plant-kingdom",
+"name": "Plant Kingdom",
+"subject": "Biology",
+"predicted": 2,
+"actual": 5
+},
+{
+"id": "B-animal-kingdom",
+"name": "Animal Kingdom",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-morphology-of-flowering-plants",
+"name": "Morphology of Flowering Plants",
+"subject": "Biology",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "B-anatomy-of-flowering-plants",
+"name": "Anatomy of Flowering Plants",
+"subject": "Biology",
+"predicted": 4,
+"actual": 1
+},
+{
+"id": "B-structural-organisation-in-animals",
+"name": "Structural Organisation in Animals",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-cell-the-unit-of-life",
+"name": "Cell: The Unit of Life",
+"subject": "Biology",
+"predicted": 4,
+"actual": 4
+},
+{
+"id": "B-biomolecules",
+"name": "Biomolecules",
+"subject": "Biology",
+"predicted": 4,
+"actual": 4
+},
+{
+"id": "B-cell-cycle-and-cell-division",
+"name": "Cell Cycle and Cell Division",
+"subject": "Biology",
+"predicted": 3,
+"actual": 1
+},
+{
+"id": "B-photosynthesis-in-higher-plants",
+"name": "Photosynthesis in Higher Plants",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-respiration-in-plants",
+"name": "Respiration in Plants",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-plant-growth-and-development",
+"name": "Plant Growth and Development",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-breathing-and-exchange-of-gases",
+"name": "Breathing and Exchange of Gases",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-body-fluids-and-circulation",
+"name": "Body Fluids and Circulation",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-excretory-products-and-their-elimination",
+"name": "Excretory Products and Their Elimination",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-locomotion-and-movement",
+"name": "Locomotion and Movement",
+"subject": "Biology",
+"predicted": 3,
+"actual": 0
+},
+{
+"id": "B-neural-control-and-coordination",
+"name": "Neural Control and Coordination",
+"subject": "Biology",
+"predicted": 2,
+"actual": 0
+},
+{
+"id": "B-chemical-coordination-and-integration",
+"name": "Chemical Coordination and Integration",
+"subject": "Biology",
+"predicted": 2,
+"actual": 4
+},
+{
+"id": "B-sexual-reproduction-in-flowering-plants",
+"name": "Sexual Reproduction in Flowering Plants",
+"subject": "Biology",
+"predicted": 4,
+"actual": 5
+},
+{
+"id": "B-human-reproduction",
+"name": "Human Reproduction",
+"subject": "Biology",
+"predicted": 4,
+"actual": 5
+},
+{
+"id": "B-reproductive-health",
+"name": "Reproductive Health",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-principles-of-inheritance-and-variation",
+"name": "Principles of Inheritance and Variation",
+"subject": "Biology",
+"predicted": 5,
+"actual": 3
+},
+{
+"id": "B-molecular-basis-of-inheritance",
+"name": "Molecular Basis of Inheritance",
+"subject": "Biology",
+"predicted": 5,
+"actual": 7
+},
+{
+"id": "B-evolution",
+"name": "Evolution",
+"subject": "Biology",
+"predicted": 3,
+"actual": 1
+},
+{
+"id": "B-human-health-and-disease",
+"name": "Human Health and Disease",
+"subject": "Biology",
+"predicted": 3,
+"actual": 5
+},
+{
+"id": "B-microbes-in-human-welfare",
+"name": "Microbes in Human Welfare",
+"subject": "Biology",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "B-biotechnology-principles-and-processes",
+"name": "Biotechnology: Principles and Processes",
+"subject": "Biology",
+"predicted": 4,
+"actual": 6
+},
+{
+"id": "B-biotechnology-and-its-applications",
+"name": "Biotechnology and its Applications",
+"subject": "Biology",
+"predicted": 2,
+"actual": 4
+},
+{
+"id": "B-organisms-and-populations",
+"name": "Organisms and Populations",
+"subject": "Biology",
+"predicted": 2,
+"actual": 4
+},
+{
+"id": "B-ecosystem",
+"name": "Ecosystem",
+"subject": "Biology",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "B-biodiversity-and-conservation",
+"name": "Biodiversity and Conservation",
+"subject": "Biology",
+"predicted": 3,
+"actual": 2
+}
+],
+"exact_chapters": 28,
+"within_one": 60,
+"literal": {
+"checked": 156,
+"near_identical": 0,
+"very_similar": 0,
+"bank_near_identical": 0
+},
+"examples": [
+{
+"real": "A microscope has an objective of focal length 2 cm, an eyepiece of focal length 4 cm, and a tube length of 40 cm. If the distance of distinct vision of the eye is 25 cm, the magnification in the microscope is 150 250 100 125",
+"predicted": "An astronomical telescope in normal adjustment has an objective of focal length 200 cm and an eyepiece of focal length 4 cm. The magnitude of its magnifying power is 50 204 196 60",
+"sim": 0.44
+},
+{
+"real": "Match List- I with List-II. Choose the correct answer from the options given below A-II, B-IV, C-I, D-III A-III, B-II, C-IV, D-I A-IV, B-II, C-I, D-III A-IV, B-II, C-III, D-I",
+"predicted": "Match List I with List II : List I A. M Phase B. \\( \\mathrm { G } _ { 2 } \\) Phase C. Quiescent stage D. \\( G _ { 1 } \\) Phase List II I. Proteins are synthesized II. Inactive phase III. Interval between mitosis and initiation of DNA replication IV. Equational",
+"sim": 0.43
+},
+{
+"real": "Match List-I with List-II. Choose the    ",
+"predicted": "Match List-I with List-II List-I List-II (a) Bronchioles (i) Dense Regular Connective Tissue (b) Goblet Cell (ii) Loose Connective Tissue (c) Tendons (iii) Glandular Tissue (d) Adipose Tissue (iv) Ciliated Epithelium Choose the correct answer from the options ",
+"sim": 0.35
+},
+{
+"real": "Find the statement that is NOT correct with regard to the structure of monocot stem Vascular bundles are conjoint and closed. Phloem parenchyma is absent. Hypodermis is parenchymatous. Vascular bundles are scattered.",
+"predicted": "The transverse section of a plant shows following anatomical features : (a) Large number of scattered vascular bundles surrounded by bundle sheath. (b) Large conspicuous parenchymatous ground tissue. (c) Vascular bundles conjoint and closed. (d) Phloem parench",
+"sim": 0.34
+},
+{
+"real": "Out of the following complex compounds, which of the compounds will be having the minimum conductance in ? [Co(NH3)6]Cl3 [Co(NH3)5Cl]Cl [Co(NH3)3Cl3] [Co(NH3)4Cl2]",
+"predicted": "Given below are two statements : Statement I : [Co(NH3)6]3+ is a homoleptic complex whereas [Co(NH3)4Cl2]+ is a heteroleptic complex. Statement II : Complex [Co(NH3)6]3+ has only one kind of ligand but [Co(NH3)4Cl2]+ has more than one kind of ligand. In the li",
+"sim": 0.33
+},
+{
+"real": "Match the List-I with List-II A-I, B-III, C-IV, D-II A-III, B-I, C-IV, D-II A-II, B-I, C-III, D-IV A-IV, B-III, C-II, D-I",
+"predicted": "Match List I with List II: List I List II A. Unicellular glandular epithelium I. Salivary glands B. Compound epithelium II. Pancreas C. Multicellular glandular epithelium III. Goblet cells of alimentary canal D. Endocrine glandular epithelium IV. Moist surface",
+"sim": 0.3
+}
+],
+"questions": [
+{
+"n": 1,
+"chapter": "Mechanical Properties of Fluids",
+"topic": "Surface tension",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 2,
+"chapter": "Ray Optics and Optical Instruments",
+"topic": "Optical instruments",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 3,
+"chapter": "Moving Charges and Magnetism",
+"topic": "Lorentz force and circular motion",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 4,
+"chapter": "Laws of Motion",
+"topic": "Friction",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 5,
+"chapter": "Work, Energy and Power",
+"topic": "Work done by force",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 6,
+"chapter": "Current Electricity",
+"topic": "Circuits and Kirchhoff's laws",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 7,
+"chapter": "Laws of Motion",
+"topic": "Banking and circular dynamics",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 8,
+"chapter": "Semiconductor Electronics",
+"topic": "Logic gates",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 9,
+"chapter": "Electromagnetic Waves",
+"topic": "EM wave properties",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 10,
+"chapter": "Laws of Motion",
+"topic": "Momentum and impulse",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 11,
+"chapter": "Electromagnetic Induction",
+"topic": "Inductance and energy",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 12,
+"chapter": "Moving Charges and Magnetism",
+"topic": "Force and torque on current loops",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 13,
+"chapter": "Ray Optics and Optical Instruments",
+"topic": "Lenses",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 14,
+"chapter": "Kinetic Theory",
+"topic": "Ideal gas and rms speed",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 15,
+"chapter": "Motion in a Straight Line",
+"topic": "Calculus and graphs of motion",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 16,
+"chapter": "Alternating Current",
+"topic": "LCR circuits and resonance",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 17,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Torque and angular momentum",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 18,
+"chapter": "Atoms",
+"topic": "Bohr model and energy levels",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 19,
+"chapter": "Thermal Properties of Matter",
+"topic": "Thermal conduction",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 20,
+"chapter": "Electrostatic Potential and Capacitance",
+"topic": "Dielectrics",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 21,
+"chapter": "Motion in a Straight Line",
+"topic": "Average and relative velocity",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 22,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Torque and angular momentum",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 23,
+"chapter": "Oscillations",
+"topic": "Spring-mass systems",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 24,
+"chapter": "Units and Measurements",
+"topic": "Dimensional analysis",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 25,
+"chapter": "Units and Measurements",
+"topic": "Measuring instruments",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 26,
+"chapter": "Electromagnetic Waves",
+"topic": "Displacement current",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 27,
+"chapter": "Wave Optics",
+"topic": "Polarisation",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 28,
+"chapter": "Electric Charges and Fields",
+"topic": "Coulomb's law",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 29,
+"chapter": "Kinetic Theory",
+"topic": "Ideal gas and rms speed",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 30,
+"chapter": "Atoms",
+"topic": "Bohr model and energy levels",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 31,
+"chapter": "Gravitation",
+"topic": "Kepler's laws",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 32,
+"chapter": "Gravitation",
+"topic": "Acceleration due to gravity",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 33,
+"chapter": "Current Electricity",
+"topic": "Circuits and Kirchhoff's laws",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 34,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "de Broglie waves",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 35,
+"chapter": "Electric Charges and Fields",
+"topic": "Electric dipole",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 36,
+"chapter": "Current Electricity",
+"topic": "Circuits and Kirchhoff's laws",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 37,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "de Broglie waves",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 38,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "Photoelectric effect",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 39,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Moment of inertia",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 40,
+"chapter": "Semiconductor Electronics",
+"topic": "Rectifiers",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 41,
+"chapter": "Thermodynamics",
+"topic": "First law and processes",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 42,
+"chapter": "Units and Measurements",
+"topic": "Significant figures and errors",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 43,
+"chapter": "Wave Optics",
+"topic": "Polarisation",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 44,
+"chapter": "Oscillations",
+"topic": "Spring-mass systems",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 45,
+"chapter": "Waves",
+"topic": "Organ pipes and resonance",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 46,
+"chapter": "Structure of Atom",
+"topic": "Bohr model and spectra",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 47,
+"chapter": "Classification of Elements and Periodicity",
+"topic": "Electronegativity and trends",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 48,
+"chapter": "Practical Chemistry",
+"topic": "Qualitative salt analysis",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 49,
+"chapter": "Hydrocarbons",
+"topic": "Alkenes",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 50,
+"chapter": "Structure of Atom",
+"topic": "Bohr model and spectra",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 51,
+"chapter": "Coordination Compounds",
+"topic": "Crystal field theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 52,
+"chapter": "p-Block Elements",
+"topic": "Group 15",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 53,
+"chapter": "Classification of Elements and Periodicity",
+"topic": "Electronegativity and trends",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 54,
+"chapter": "Some Basic Concepts of Chemistry",
+"topic": "Mole concept",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 55,
+"chapter": "Redox Reactions",
+"topic": "Oxidation numbers",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 56,
+"chapter": "Chemical Kinetics",
+"topic": "First-order and half-life",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 57,
+"chapter": "Coordination Compounds",
+"topic": "Crystal field theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 58,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Isomerism",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 59,
+"chapter": "Equilibrium",
+"topic": "pH and ionic equilibrium",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 60,
+"chapter": "Hydrocarbons",
+"topic": "Aromatic hydrocarbons",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 61,
+"chapter": "Electrochemistry",
+"topic": "Conductance and Kohlrausch's law",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 62,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "Molecular orbital theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 63,
+"chapter": "Coordination Compounds",
+"topic": "Nomenclature and Werner's theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 64,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "VSEPR and shapes",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 65,
+"chapter": "Chemical Thermodynamics",
+"topic": "Enthalpy and Hess's law",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 66,
+"chapter": "Solutions",
+"topic": "Henry's law and concentration",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 67,
+"chapter": "Amines",
+"topic": "Basicity and preparation",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 68,
+"chapter": "Some Basic Concepts of Chemistry",
+"topic": "Mole concept",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 69,
+"chapter": "Biomolecules (Chemistry)",
+"topic": "Nucleic acids, vitamins and hormones",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 70,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Carboxylic acids",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 71,
+"chapter": "d- and f-Block Elements",
+"topic": "Transition metal properties",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 72,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Purification and analysis",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 73,
+"chapter": "Equilibrium",
+"topic": "Chemical equilibrium constants",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 74,
+"chapter": "Amines",
+"topic": "Diazonium salts",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 75,
+"chapter": "Hydrocarbons",
+"topic": "Alkanes and conformations",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 76,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Electronic effects and intermediates",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 77,
+"chapter": "Hydrocarbons",
+"topic": "Alkenes",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 78,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Carbonyl addition and derivatives",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 79,
+"chapter": "Solutions",
+"topic": "Colligative properties",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 80,
+"chapter": "d- and f-Block Elements",
+"topic": "Transition metal properties",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 81,
+"chapter": "Solutions",
+"topic": "Raoult's law and ideality",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 82,
+"chapter": "Biomolecules (Chemistry)",
+"topic": "Carbohydrates",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 83,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Carbonyl addition and derivatives",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 84,
+"chapter": "Haloalkanes and Haloarenes",
+"topic": "SN1 and SN2 reactions",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 85,
+"chapter": "Chemical Thermodynamics",
+"topic": "Enthalpy and Hess's law",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 86,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Isomerism",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 87,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "Dipole moment and polarity",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 88,
+"chapter": "Equilibrium",
+"topic": "Le Chatelier's principle",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 89,
+"chapter": "Chemical Kinetics",
+"topic": "First-order and half-life",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 90,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Purification and analysis",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 91,
+"chapter": "Respiration in Plants",
+"topic": "Electron transport and RQ",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 92,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Electrophoresis, PCR and gene transfer",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 93,
+"chapter": "Reproductive Health",
+"topic": "Infertility and ART",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 94,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 95,
+"chapter": "The Living World",
+"topic": "Taxonomy and nomenclature",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 96,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Search for genetic material and replication",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 97,
+"chapter": "Organisms and Populations",
+"topic": "Population interactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 98,
+"chapter": "Cell: The Unit of Life",
+"topic": "Mitochondria, plastids and ribosomes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 99,
+"chapter": "Biodiversity and Conservation",
+"topic": "Conservation strategies",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 100,
+"chapter": "Ecosystem",
+"topic": "Productivity and decomposition",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 101,
+"chapter": "Breathing and Exchange of Gases",
+"topic": "Respiratory disorders",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 102,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Pollination",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 103,
+"chapter": "Microbes in Human Welfare",
+"topic": "Industrial products of microbes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 104,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Families",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 105,
+"chapter": "Microbes in Human Welfare",
+"topic": "Industrial products of microbes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 106,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Human genome project and fingerprinting",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 107,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 108,
+"chapter": "Plant Growth and Development",
+"topic": "Plant hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 109,
+"chapter": "Animal Kingdom",
+"topic": "Non-chordate phyla",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 110,
+"chapter": "Human Reproduction",
+"topic": "Gametogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 111,
+"chapter": "Plant Kingdom",
+"topic": "Pteridophytes",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 112,
+"chapter": "Body Fluids and Circulation",
+"topic": "Heart and cardiac cycle",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 113,
+"chapter": "Biological Classification",
+"topic": "Monera and archaebacteria",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 114,
+"chapter": "Biotechnology and its Applications",
+"topic": "Transgenic plants and Bt crops",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 115,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Restriction enzymes and vectors",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 116,
+"chapter": "Biotechnology and its Applications",
+"topic": "Medical applications",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 117,
+"chapter": "Biomolecules",
+"topic": "Enzymes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 118,
+"chapter": "Anatomy of Flowering Plants",
+"topic": "Root, stem and leaf anatomy",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 119,
+"chapter": "Plant Kingdom",
+"topic": "Bryophytes",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 120,
+"chapter": "Human Health and Disease",
+"topic": "AIDS and cancer",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 121,
+"chapter": "Cell: The Unit of Life",
+"topic": "Nucleus and chromosomes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 122,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Light reactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 123,
+"chapter": "Human Reproduction",
+"topic": "Fertilisation, pregnancy and parturition",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 124,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Fruit and seed",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 125,
+"chapter": "Excretory Products and Their Elimination",
+"topic": "Urine formation and nephron",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 126,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Bioreactors and downstream processing",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 127,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Ovule and embryo sac",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 128,
+"chapter": "Cell: The Unit of Life",
+"topic": "Prokaryotic cell and membranes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 129,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Transcription and genetic code",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 130,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Mendelian genetics and crosses",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 131,
+"chapter": "Biomolecules",
+"topic": "Enzymes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 132,
+"chapter": "Biological Classification",
+"topic": "Monera and archaebacteria",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 133,
+"chapter": "Organisms and Populations",
+"topic": "Adaptations and environment",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 134,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Search for genetic material and replication",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 135,
+"chapter": "Human Health and Disease",
+"topic": "AIDS and cancer",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 136,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Electrophoresis, PCR and gene transfer",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 137,
+"chapter": "Biomolecules",
+"topic": "Metabolites and nucleic acids",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 138,
+"chapter": "Human Reproduction",
+"topic": "Gametogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 139,
+"chapter": "Animal Kingdom",
+"topic": "Chordates and classes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 140,
+"chapter": "Cell: The Unit of Life",
+"topic": "Endomembrane system and organelles",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 141,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Fertilisation, embryo and apomixis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 142,
+"chapter": "Animal Kingdom",
+"topic": "Chordates and classes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 143,
+"chapter": "Human Health and Disease",
+"topic": "Immunity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 144,
+"chapter": "Biotechnology and its Applications",
+"topic": "Transgenic plants and Bt crops",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 145,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Mendelian genetics and crosses",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 146,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "DNA structure and packaging",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 147,
+"chapter": "Human Reproduction",
+"topic": "Menstrual cycle",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 148,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 149,
+"chapter": "Biomolecules",
+"topic": "Enzymes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 150,
+"chapter": "Ecosystem",
+"topic": "Productivity and decomposition",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 151,
+"chapter": "Evolution",
+"topic": "Evidence for evolution",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 152,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Genetic disorders and pedigree",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 153,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Pollen and microsporogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 154,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Ovule and embryo sac",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 155,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Inflorescence and flower",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 156,
+"chapter": "Human Health and Disease",
+"topic": "Immunity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 157,
+"chapter": "Organisms and Populations",
+"topic": "Population interactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 158,
+"chapter": "Cell Cycle and Cell Division",
+"topic": "Mitosis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 159,
+"chapter": "Plant Kingdom",
+"topic": "Gymnosperms",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 160,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 161,
+"chapter": "Biotechnology and its Applications",
+"topic": "Medical applications",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 162,
+"chapter": "Plant Kingdom",
+"topic": "Pteridophytes",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 163,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Transcription and genetic code",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 164,
+"chapter": "Biodiversity and Conservation",
+"topic": "Loss of biodiversity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 165,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 166,
+"chapter": "Animal Kingdom",
+"topic": "Non-chordate phyla",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 167,
+"chapter": "Human Health and Disease",
+"topic": "Immunity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 168,
+"chapter": "Plant Kingdom",
+"topic": "Bryophytes",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 169,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 170,
+"chapter": "Ecosystem",
+"topic": "Food chain, energy flow and pyramids",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 171,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Calvin cycle and C4 pathway",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 172,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Restriction enzymes and vectors",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 173,
+"chapter": "Plant Growth and Development",
+"topic": "Plant hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 174,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Transcription and genetic code",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 175,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 176,
+"chapter": "Human Reproduction",
+"topic": "Fertilisation, pregnancy and parturition",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 177,
+"chapter": "Microbes in Human Welfare",
+"topic": "Industrial products of microbes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 178,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 179,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Restriction enzymes and vectors",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 180,
+"chapter": "Organisms and Populations",
+"topic": "Population growth and attributes",
+"subject": "Biology",
+"hit": true
+}
+]
+},
+"2026": {
+"chapter": 0.7111111111111111,
+"topic": 0.5222222222222223,
+"topic_seen": 0.6833333333333333,
+"ceiling_chapter": 0.7215972222222217,
+"ceiling_topic": 0.5388194444444451,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6666666666666666,
+"topic": 0.5555555555555556,
+"topic_seen": 0.7555555555555555
+},
+"Copy last paper": {
+"chapter": 0.7166666666666667,
+"topic": 0.4222222222222222,
+"topic_seen": 0.5277777777777778
+},
+"Plain average": {
+"chapter": 0.7222222222222222,
+"topic": 0.5722222222222222,
+"topic_seen": 0.7555555555555555
+}
+},
+"subjects": {
+"Physics": {
+"chapter": 0.7333333333333333,
+"topic": 0.4444444444444444,
+"topic_seen": 0.4666666666666667
+},
+"Chemistry": {
+"chapter": 0.6444444444444445,
+"topic": 0.4888888888888889,
+"topic_seen": 0.5777777777777777
+},
+"Biology": {
+"chapter": 0.7333333333333333,
+"topic": 0.5777777777777777,
+"topic_seen": 0.8444444444444444
+}
+},
+"improved": {
+"chapter": 0.7111111111111111,
+"topic": 0.5722222222222222,
+"topic_seen": 0.7888888888888889,
+"subjects": {
+"Physics": {
+"chapter": 0.6666666666666666,
+"topic": 0.4666666666666667
+},
+"Chemistry": {
+"chapter": 0.7555555555555555,
+"topic": 0.6222222222222222
+},
+"Biology": {
+"chapter": 0.7111111111111111,
+"topic": 0.6
+}
+}
+},
+"chapters": [
+{
+"id": "P-units-and-measurements",
+"name": "Units and Measurements",
+"subject": "Physics",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "P-motion-in-a-straight-line",
+"name": "Motion in a Straight Line",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-motion-in-a-plane",
+"name": "Motion in a Plane",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-laws-of-motion",
+"name": "Laws of Motion",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-work-energy-and-power",
+"name": "Work, Energy and Power",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-system-of-particles-and-rotational-motion",
+"name": "System of Particles and Rotational Motion",
+"subject": "Physics",
+"predicted": 1,
+"actual": 3
+},
+{
+"id": "P-gravitation",
+"name": "Gravitation",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-mechanical-properties-of-solids",
+"name": "Mechanical Properties of Solids",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-mechanical-properties-of-fluids",
+"name": "Mechanical Properties of Fluids",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-thermal-properties-of-matter",
+"name": "Thermal Properties of Matter",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-thermodynamics",
+"name": "Thermodynamics",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-kinetic-theory",
+"name": "Kinetic Theory",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-oscillations",
+"name": "Oscillations",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-waves",
+"name": "Waves",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-electric-charges-and-fields",
+"name": "Electric Charges and Fields",
+"subject": "Physics",
+"predicted": 3,
+"actual": 1
+},
+{
+"id": "P-electrostatic-potential-and-capacitance",
+"name": "Electrostatic Potential and Capacitance",
+"subject": "Physics",
+"predicted": 0,
+"actual": 3
+},
+{
+"id": "P-current-electricity",
+"name": "Current Electricity",
+"subject": "Physics",
+"predicted": 6,
+"actual": 1
+},
+{
+"id": "P-moving-charges-and-magnetism",
+"name": "Moving Charges and Magnetism",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "P-magnetism-and-matter",
+"name": "Magnetism and Matter",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-electromagnetic-induction",
+"name": "Electromagnetic Induction",
+"subject": "Physics",
+"predicted": 1,
+"actual": 3
+},
+{
+"id": "P-alternating-current",
+"name": "Alternating Current",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-electromagnetic-waves",
+"name": "Electromagnetic Waves",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-ray-optics-and-optical-instruments",
+"name": "Ray Optics and Optical Instruments",
+"subject": "Physics",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "P-wave-optics",
+"name": "Wave Optics",
+"subject": "Physics",
+"predicted": 1,
+"actual": 0
+},
+{
+"id": "P-dual-nature-of-radiation-and-matter",
+"name": "Dual Nature of Radiation and Matter",
+"subject": "Physics",
+"predicted": 3,
+"actual": 3
+},
+{
+"id": "P-atoms",
+"name": "Atoms",
+"subject": "Physics",
+"predicted": 1,
+"actual": 2
+},
+{
+"id": "P-nuclei",
+"name": "Nuclei",
+"subject": "Physics",
+"predicted": 1,
+"actual": 1
+},
+{
+"id": "P-semiconductor-electronics",
+"name": "Semiconductor Electronics",
+"subject": "Physics",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-some-basic-concepts-of-chemistry",
+"name": "Some Basic Concepts of Chemistry",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-structure-of-atom",
+"name": "Structure of Atom",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-classification-of-elements-and-periodicity",
+"name": "Classification of Elements and Periodicity",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "C-chemical-bonding-and-molecular-structure",
+"name": "Chemical Bonding and Molecular Structure",
+"subject": "Chemistry",
+"predicted": 6,
+"actual": 3
+},
+{
+"id": "C-chemical-thermodynamics",
+"name": "Chemical Thermodynamics",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 3
+},
+{
+"id": "C-equilibrium",
+"name": "Equilibrium",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 1
+},
+{
+"id": "C-redox-reactions",
+"name": "Redox Reactions",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-p-block-elements",
+"name": "p-Block Elements",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 2
+},
+{
+"id": "C-organic-chemistry-basic-principles",
+"name": "Organic Chemistry: Basic Principles",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 3
+},
+{
+"id": "C-hydrocarbons",
+"name": "Hydrocarbons",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 2
+},
+{
+"id": "C-solutions",
+"name": "Solutions",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-electrochemistry",
+"name": "Electrochemistry",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "C-chemical-kinetics",
+"name": "Chemical Kinetics",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-d-and-f-block-elements",
+"name": "d- and f-Block Elements",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 3
+},
+{
+"id": "C-coordination-compounds",
+"name": "Coordination Compounds",
+"subject": "Chemistry",
+"predicted": 4,
+"actual": 7
+},
+{
+"id": "C-haloalkanes-and-haloarenes",
+"name": "Haloalkanes and Haloarenes",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-alcohols-phenols-and-ethers",
+"name": "Alcohols, Phenols and Ethers",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 0
+},
+{
+"id": "C-aldehydes-ketones-and-carboxylic-acids",
+"name": "Aldehydes, Ketones and Carboxylic Acids",
+"subject": "Chemistry",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "C-amines",
+"name": "Amines",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "C-biomolecules-chemistry",
+"name": "Biomolecules (Chemistry)",
+"subject": "Chemistry",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "C-practical-chemistry",
+"name": "Practical Chemistry",
+"subject": "Chemistry",
+"predicted": 0,
+"actual": 1
+},
+{
+"id": "B-the-living-world",
+"name": "The Living World",
+"subject": "Biology",
+"predicted": 1,
+"actual": 3
+},
+{
+"id": "B-biological-classification",
+"name": "Biological Classification",
+"subject": "Biology",
+"predicted": 2,
+"actual": 5
+},
+{
+"id": "B-plant-kingdom",
+"name": "Plant Kingdom",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-animal-kingdom",
+"name": "Animal Kingdom",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-morphology-of-flowering-plants",
+"name": "Morphology of Flowering Plants",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-anatomy-of-flowering-plants",
+"name": "Anatomy of Flowering Plants",
+"subject": "Biology",
+"predicted": 4,
+"actual": 0
+},
+{
+"id": "B-structural-organisation-in-animals",
+"name": "Structural Organisation in Animals",
+"subject": "Biology",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "B-cell-the-unit-of-life",
+"name": "Cell: The Unit of Life",
+"subject": "Biology",
+"predicted": 4,
+"actual": 7
+},
+{
+"id": "B-biomolecules",
+"name": "Biomolecules",
+"subject": "Biology",
+"predicted": 4,
+"actual": 2
+},
+{
+"id": "B-cell-cycle-and-cell-division",
+"name": "Cell Cycle and Cell Division",
+"subject": "Biology",
+"predicted": 3,
+"actual": 2
+},
+{
+"id": "B-photosynthesis-in-higher-plants",
+"name": "Photosynthesis in Higher Plants",
+"subject": "Biology",
+"predicted": 2,
+"actual": 5
+},
+{
+"id": "B-respiration-in-plants",
+"name": "Respiration in Plants",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-plant-growth-and-development",
+"name": "Plant Growth and Development",
+"subject": "Biology",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "B-breathing-and-exchange-of-gases",
+"name": "Breathing and Exchange of Gases",
+"subject": "Biology",
+"predicted": 2,
+"actual": 0
+},
+{
+"id": "B-body-fluids-and-circulation",
+"name": "Body Fluids and Circulation",
+"subject": "Biology",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "B-excretory-products-and-their-elimination",
+"name": "Excretory Products and Their Elimination",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-locomotion-and-movement",
+"name": "Locomotion and Movement",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-neural-control-and-coordination",
+"name": "Neural Control and Coordination",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-chemical-coordination-and-integration",
+"name": "Chemical Coordination and Integration",
+"subject": "Biology",
+"predicted": 2,
+"actual": 3
+},
+{
+"id": "B-sexual-reproduction-in-flowering-plants",
+"name": "Sexual Reproduction in Flowering Plants",
+"subject": "Biology",
+"predicted": 4,
+"actual": 3
+},
+{
+"id": "B-human-reproduction",
+"name": "Human Reproduction",
+"subject": "Biology",
+"predicted": 4,
+"actual": 5
+},
+{
+"id": "B-reproductive-health",
+"name": "Reproductive Health",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-principles-of-inheritance-and-variation",
+"name": "Principles of Inheritance and Variation",
+"subject": "Biology",
+"predicted": 5,
+"actual": 3
+},
+{
+"id": "B-molecular-basis-of-inheritance",
+"name": "Molecular Basis of Inheritance",
+"subject": "Biology",
+"predicted": 5,
+"actual": 2
+},
+{
+"id": "B-evolution",
+"name": "Evolution",
+"subject": "Biology",
+"predicted": 3,
+"actual": 6
+},
+{
+"id": "B-human-health-and-disease",
+"name": "Human Health and Disease",
+"subject": "Biology",
+"predicted": 3,
+"actual": 4
+},
+{
+"id": "B-microbes-in-human-welfare",
+"name": "Microbes in Human Welfare",
+"subject": "Biology",
+"predicted": 3,
+"actual": 1
+},
+{
+"id": "B-biotechnology-principles-and-processes",
+"name": "Biotechnology: Principles and Processes",
+"subject": "Biology",
+"predicted": 4,
+"actual": 4
+},
+{
+"id": "B-biotechnology-and-its-applications",
+"name": "Biotechnology and its Applications",
+"subject": "Biology",
+"predicted": 2,
+"actual": 1
+},
+{
+"id": "B-organisms-and-populations",
+"name": "Organisms and Populations",
+"subject": "Biology",
+"predicted": 2,
+"actual": 4
+},
+{
+"id": "B-ecosystem",
+"name": "Ecosystem",
+"subject": "Biology",
+"predicted": 2,
+"actual": 2
+},
+{
+"id": "B-biodiversity-and-conservation",
+"name": "Biodiversity and Conservation",
+"subject": "Biology",
+"predicted": 3,
+"actual": 1
+}
+],
+"exact_chapters": 21,
+"within_one": 54,
+"literal": {
+"checked": 180,
+"near_identical": 0,
+"very_similar": 0,
+"bank_near_identical": 0
+},
+"examples": [
+{
+"real": "k 2A B ⎯⎯→ is a zero-order reaction, where 1 1 k 1.0 mol L min − − = . If the initial concentration of A is 2 M, then the time taken to complete 75% of the reaction will be (1) 1.0 min (2) 2.0 min (3) 1.5 min (4) 0.75 min",
+"predicted": "The half-life of a radioactive sample is 10 minutes. The time in which its activity falls to 1/8 of the initial value is 20 min 80 min 30 min 40 min",
+"sim": 0.39
+},
+{
+"real": "The inactive form of Bt toxin is converted to the active form in the insect gut _______ (1) by proteases (2) by nucleases (3) due to alkaline pH (4) due to acidic pH",
+"predicted": "Given below are two statements: Statement I : Bt toxins are insect group specific and coded by a gene cry IAc. Statement II : Bt toxin exists as inactive protoxin in B. thuringiensis. However, after ingestion by the insect the inactive protoxin gets converted ",
+"sim": 0.33
+},
+{
+"real": "The formula of tetraammineaquachloridocobalt(III) chloride is (1) [Co(NH3)4(H2O)Cl]Cl (2) [Co(NH3)4(H2O)Cl]Cl2 (3) [Co(NH3)4Cl2] × H2O (4) [Co(NH3)4]Cl3 × H2O",
+"predicted": "Given below are two statements : Statement I : [Co(NH3)6]3+ is a homoleptic complex whereas [Co(NH3)4Cl2]+ is a heteroleptic complex. Statement II : Complex [Co(NH3)6]3+ has only one kind of ligand but [Co(NH3)4Cl2]+ has more than one kind of ligand. In the li",
+"sim": 0.31
+},
+{
+"real": "A 1 : 3 electrolyte in an aqueous solution is (1) [Co(NH3)6]Cl3 (2) [Co(NH3)3(NO2)3] (3) [CoCl2(NH3)4]Cl (4) [CoCl(NH3)5]Cl2",
+"predicted": "Given below are two statements : Statement I : [Co(NH3)6]3+ is a homoleptic complex whereas [Co(NH3)4Cl2]+ is a heteroleptic complex. Statement II : Complex [Co(NH3)6]3+ has only one kind of ligand but [Co(NH3)4Cl2]+ has more than one kind of ligand. In the li",
+"sim": 0.3
+},
+{
+"real": "Match the vitamins in List I with their sources in List II List I List II A. vitamin A I. meat B. vitamin B12 II. sunflower oil C. vitamin E III. green leafy vegetables D. vitamin K IV. carrots Choose the correct answer from the options given below. (1) A-IV, ",
+"predicted": "Match List I with List II : List I A. M Phase B. \\( \\mathrm { G } _ { 2 } \\) Phase C. Quiescent stage D. \\( G _ { 1 } \\) Phase List II I. Proteins are synthesized II. Inactive phase III. Interval between mitosis and initiation of DNA replication IV. Equational",
+"sim": 0.28
+},
+{
+"real": "The lens combination as shown in the figure, consists of two lenses, L1 and L2, of the focal lengths +10 cm and – 10 cm, respectively. The position of the image formed is: (1) 30 cm to the right of the concave lens (2) 60 cm to the right of the concave lens (3",
+"predicted": "A convex lens of focal length 30 cm is placed in contact with a concave lens of focal length 60 cm. The power of the combination is 1.67 D 5 D -1.67 D 3.33 D",
+"sim": 0.25
+}
+],
+"questions": [
+{
+"n": 1,
+"chapter": "Alternating Current",
+"topic": "LCR circuits and resonance",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 2,
+"chapter": "Kinetic Theory",
+"topic": "Mean free path",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 3,
+"chapter": "Oscillations",
+"topic": "SHM equations",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 4,
+"chapter": "Oscillations",
+"topic": "Spring-mass systems",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 5,
+"chapter": "Thermodynamics",
+"topic": "First law and processes",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 6,
+"chapter": "Electromagnetic Waves",
+"topic": "EM spectrum",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 7,
+"chapter": "Electrostatic Potential and Capacitance",
+"topic": "Potential and potential energy",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 8,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "Photoelectric effect",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 9,
+"chapter": "Work, Energy and Power",
+"topic": "Collisions",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 10,
+"chapter": "Kinetic Theory",
+"topic": "Degrees of freedom and specific heats",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 11,
+"chapter": "Mechanical Properties of Fluids",
+"topic": "Viscosity and terminal velocity",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 12,
+"chapter": "Gravitation",
+"topic": "Kepler's laws",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 13,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Moment of inertia",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 14,
+"chapter": "Nuclei",
+"topic": "Binding energy and mass defect",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 15,
+"chapter": "Electrostatic Potential and Capacitance",
+"topic": "Potential and potential energy",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 16,
+"chapter": "Current Electricity",
+"topic": "Drift and resistivity",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 17,
+"chapter": "Electromagnetic Induction",
+"topic": "Faraday's and Lenz's laws",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 18,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "de Broglie waves",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 19,
+"chapter": "Units and Measurements",
+"topic": "Dimensional analysis",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 20,
+"chapter": "Moving Charges and Magnetism",
+"topic": "Force and torque on current loops",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 21,
+"chapter": "Ray Optics and Optical Instruments",
+"topic": "Lenses",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 22,
+"chapter": "Electromagnetic Induction",
+"topic": "Inductance and energy",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 23,
+"chapter": "Semiconductor Electronics",
+"topic": "p-n junction diode",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 24,
+"chapter": "Electrostatic Potential and Capacitance",
+"topic": "Energy stored",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 25,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Torque and angular momentum",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 26,
+"chapter": "Semiconductor Electronics",
+"topic": "Zener, LED and photodiode",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 27,
+"chapter": "Mechanical Properties of Fluids",
+"topic": "Bernoulli and flow",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 28,
+"chapter": "Laws of Motion",
+"topic": "Friction",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 29,
+"chapter": "Dual Nature of Radiation and Matter",
+"topic": "Photoelectric effect",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 30,
+"chapter": "Atoms",
+"topic": "Bohr model and energy levels",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 31,
+"chapter": "Laws of Motion",
+"topic": "Banking and circular dynamics",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 32,
+"chapter": "Thermodynamics",
+"topic": "P-V diagrams and cyclic process",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 33,
+"chapter": "System of Particles and Rotational Motion",
+"topic": "Centre of mass",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 34,
+"chapter": "Ray Optics and Optical Instruments",
+"topic": "Lenses",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 35,
+"chapter": "Gravitation",
+"topic": "Satellites and escape speed",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 36,
+"chapter": "Electromagnetic Waves",
+"topic": "EM wave properties",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 37,
+"chapter": "Motion in a Straight Line",
+"topic": "Average and relative velocity",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 38,
+"chapter": "Atoms",
+"topic": "Rutherford scattering",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 39,
+"chapter": "Waves",
+"topic": "Organ pipes and resonance",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 40,
+"chapter": "Electromagnetic Induction",
+"topic": "Inductance and energy",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 41,
+"chapter": "Moving Charges and Magnetism",
+"topic": "Field due to currents",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 42,
+"chapter": "Thermal Properties of Matter",
+"topic": "Thermal expansion",
+"subject": "Physics",
+"hit": false
+},
+{
+"n": 43,
+"chapter": "Units and Measurements",
+"topic": "Measuring instruments",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 44,
+"chapter": "Ray Optics and Optical Instruments",
+"topic": "Total internal reflection and refraction",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 45,
+"chapter": "Electric Charges and Fields",
+"topic": "Electric field",
+"subject": "Physics",
+"hit": true
+},
+{
+"n": 46,
+"chapter": "d- and f-Block Elements",
+"topic": "Lanthanoids and actinoids",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 47,
+"chapter": "Electrochemistry",
+"topic": "Nernst equation and cell EMF",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 48,
+"chapter": "p-Block Elements",
+"topic": "Halogens",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 49,
+"chapter": "Coordination Compounds",
+"topic": "Isomerism in complexes",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 50,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "IUPAC nomenclature",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 51,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "VSEPR and shapes",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 52,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Purification and analysis",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 53,
+"chapter": "Chemical Thermodynamics",
+"topic": "Entropy and spontaneity",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 54,
+"chapter": "Chemical Kinetics",
+"topic": "First-order and half-life",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 55,
+"chapter": "Coordination Compounds",
+"topic": "Isomerism in complexes",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 56,
+"chapter": "d- and f-Block Elements",
+"topic": "Transition metal properties",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 57,
+"chapter": "Coordination Compounds",
+"topic": "Crystal field theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 58,
+"chapter": "Coordination Compounds",
+"topic": "Crystal field theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 59,
+"chapter": "Coordination Compounds",
+"topic": "Nomenclature and Werner's theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 60,
+"chapter": "Classification of Elements and Periodicity",
+"topic": "Ionisation enthalpy and electron affinity",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 61,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Carboxylic acids",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 62,
+"chapter": "Organic Chemistry: Basic Principles",
+"topic": "Electronic effects and intermediates",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 63,
+"chapter": "Structure of Atom",
+"topic": "Quantum numbers and orbitals",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 64,
+"chapter": "Equilibrium",
+"topic": "Solubility product",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 65,
+"chapter": "Coordination Compounds",
+"topic": "Nomenclature and Werner's theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 66,
+"chapter": "Biomolecules (Chemistry)",
+"topic": "Amino acids and proteins",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 67,
+"chapter": "Haloalkanes and Haloarenes",
+"topic": "Preparation and reactions of halides",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 68,
+"chapter": "Practical Chemistry",
+"topic": "Volumetric analysis",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 69,
+"chapter": "Hydrocarbons",
+"topic": "Alkynes",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 70,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "Dipole moment and polarity",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 71,
+"chapter": "Chemical Thermodynamics",
+"topic": "Work and internal energy",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 72,
+"chapter": "d- and f-Block Elements",
+"topic": "KMnO4 and K2Cr2O7",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 73,
+"chapter": "Some Basic Concepts of Chemistry",
+"topic": "Mole concept",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 74,
+"chapter": "Hydrocarbons",
+"topic": "Alkenes",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 75,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Named reactions of carbonyls",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 76,
+"chapter": "Biomolecules (Chemistry)",
+"topic": "Nucleic acids, vitamins and hormones",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 77,
+"chapter": "Some Basic Concepts of Chemistry",
+"topic": "Stoichiometry and limiting reagent",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 78,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Named reactions of carbonyls",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 79,
+"chapter": "p-Block Elements",
+"topic": "Group 13 and 14",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 80,
+"chapter": "Coordination Compounds",
+"topic": "Nomenclature and Werner's theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 81,
+"chapter": "Solutions",
+"topic": "Raoult's law and ideality",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 82,
+"chapter": "Amines",
+"topic": "Basicity and preparation",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 83,
+"chapter": "Redox Reactions",
+"topic": "Oxidation numbers",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 84,
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"topic": "Named reactions of carbonyls",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 85,
+"chapter": "Chemical Thermodynamics",
+"topic": "Entropy and spontaneity",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 86,
+"chapter": "Chemical Kinetics",
+"topic": "Arrhenius equation",
+"subject": "Chemistry",
+"hit": false
+},
+{
+"n": 87,
+"chapter": "Solutions",
+"topic": "Raoult's law and ideality",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 88,
+"chapter": "Chemical Bonding and Molecular Structure",
+"topic": "Molecular orbital theory",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 89,
+"chapter": "Electrochemistry",
+"topic": "Conductance and Kohlrausch's law",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 90,
+"chapter": "Classification of Elements and Periodicity",
+"topic": "Ionisation enthalpy and electron affinity",
+"subject": "Chemistry",
+"hit": true
+},
+{
+"n": 91,
+"chapter": "Cell Cycle and Cell Division",
+"topic": "Meiosis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 92,
+"chapter": "Animal Kingdom",
+"topic": "Chordates and classes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 93,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Root, stem and leaf modifications",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 94,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 95,
+"chapter": "Cell: The Unit of Life",
+"topic": "Mitochondria, plastids and ribosomes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 96,
+"chapter": "Biological Classification",
+"topic": "Fungi",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 97,
+"chapter": "Plant Kingdom",
+"topic": "Gymnosperms",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 98,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 99,
+"chapter": "Biological Classification",
+"topic": "Viruses, viroids, lichens and prions",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 100,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Calvin cycle and C4 pathway",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 101,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Light reactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 102,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Calvin cycle and C4 pathway",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 103,
+"chapter": "Cell: The Unit of Life",
+"topic": "Mitochondria, plastids and ribosomes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 104,
+"chapter": "Body Fluids and Circulation",
+"topic": "Blood and coagulation",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 105,
+"chapter": "Plant Kingdom",
+"topic": "Pteridophytes",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 106,
+"chapter": "Biological Classification",
+"topic": "Monera and archaebacteria",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 107,
+"chapter": "Cell: The Unit of Life",
+"topic": "Prokaryotic cell and membranes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 108,
+"chapter": "Cell: The Unit of Life",
+"topic": "Endomembrane system and organelles",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 109,
+"chapter": "Animal Kingdom",
+"topic": "Chordates and classes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 110,
+"chapter": "Structural Organisation in Animals",
+"topic": "Frog",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 111,
+"chapter": "Cell: The Unit of Life",
+"topic": "Prokaryotic cell and membranes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 112,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 113,
+"chapter": "Biological Classification",
+"topic": "Monera and archaebacteria",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 114,
+"chapter": "Plant Growth and Development",
+"topic": "Growth phases and plasticity",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 115,
+"chapter": "Neural Control and Coordination",
+"topic": "Brain and reflex",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 116,
+"chapter": "Plant Growth and Development",
+"topic": "Plant hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 117,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Inflorescence and flower",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 118,
+"chapter": "Plant Growth and Development",
+"topic": "Plant hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 119,
+"chapter": "Animal Kingdom",
+"topic": "Non-chordate phyla",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 120,
+"chapter": "Biomolecules",
+"topic": "Proteins and amino acids",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 121,
+"chapter": "Locomotion and Movement",
+"topic": "Skeletal system and joints",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 122,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Light reactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 123,
+"chapter": "The Living World",
+"topic": "Taxonomy and nomenclature",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 124,
+"chapter": "The Living World",
+"topic": "Taxonomy and nomenclature",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 125,
+"chapter": "Biomolecules",
+"topic": "Metabolites and nucleic acids",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 126,
+"chapter": "Cell: The Unit of Life",
+"topic": "Mitochondria, plastids and ribosomes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 127,
+"chapter": "Body Fluids and Circulation",
+"topic": "Heart and cardiac cycle",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 128,
+"chapter": "Biological Classification",
+"topic": "Viruses, viroids, lichens and prions",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 129,
+"chapter": "Respiration in Plants",
+"topic": "Glycolysis and fermentation",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 130,
+"chapter": "Locomotion and Movement",
+"topic": "Skeletal system and joints",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 131,
+"chapter": "The Living World",
+"topic": "Taxonomy and nomenclature",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 132,
+"chapter": "Cell Cycle and Cell Division",
+"topic": "Cell cycle and interphase",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 133,
+"chapter": "Cell: The Unit of Life",
+"topic": "Endomembrane system and organelles",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 134,
+"chapter": "Photosynthesis in Higher Plants",
+"topic": "Calvin cycle and C4 pathway",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 135,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Families",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 136,
+"chapter": "Human Reproduction",
+"topic": "Gametogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 137,
+"chapter": "Organisms and Populations",
+"topic": "Population interactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 138,
+"chapter": "Organisms and Populations",
+"topic": "Population interactions",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 139,
+"chapter": "Human Reproduction",
+"topic": "Male and female reproductive system",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 140,
+"chapter": "Morphology of Flowering Plants",
+"topic": "Fruit and seed",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 141,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Lac operon and regulation",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 142,
+"chapter": "Human Health and Disease",
+"topic": "Drugs and alcohol abuse",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 143,
+"chapter": "Locomotion and Movement",
+"topic": "Skeletal system and joints",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 144,
+"chapter": "Locomotion and Movement",
+"topic": "Muscle contraction",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 145,
+"chapter": "Evolution",
+"topic": "Evidence for evolution",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 146,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Genetic disorders and pedigree",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 147,
+"chapter": "Excretory Products and Their Elimination",
+"topic": "Urine formation and nephron",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 148,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Fertilisation, embryo and apomixis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 149,
+"chapter": "Biodiversity and Conservation",
+"topic": "Biodiversity patterns and species-area",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 150,
+"chapter": "Evolution",
+"topic": "Hardy-Weinberg and natural selection",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 151,
+"chapter": "Body Fluids and Circulation",
+"topic": "Heart and cardiac cycle",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 152,
+"chapter": "Molecular Basis of Inheritance",
+"topic": "Transcription and genetic code",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 153,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Electrophoresis, PCR and gene transfer",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 154,
+"chapter": "Human Reproduction",
+"topic": "Fertilisation, pregnancy and parturition",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 155,
+"chapter": "Human Health and Disease",
+"topic": "Immunity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 156,
+"chapter": "Organisms and Populations",
+"topic": "Population growth and attributes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 157,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Restriction enzymes and vectors",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 158,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Electrophoresis, PCR and gene transfer",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 159,
+"chapter": "Biotechnology: Principles and Processes",
+"topic": "Restriction enzymes and vectors",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 160,
+"chapter": "Evolution",
+"topic": "Evidence for evolution",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 161,
+"chapter": "Human Reproduction",
+"topic": "Gametogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 162,
+"chapter": "Ecosystem",
+"topic": "Food chain, energy flow and pyramids",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 163,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Pollen and microsporogenesis",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 164,
+"chapter": "Human Health and Disease",
+"topic": "Diseases and pathogens",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 165,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Mendelian genetics and crosses",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 166,
+"chapter": "Microbes in Human Welfare",
+"topic": "Industrial products of microbes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 167,
+"chapter": "Reproductive Health",
+"topic": "STIs, MTP and population",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 168,
+"chapter": "Principles of Inheritance and Variation",
+"topic": "Mendelian genetics and crosses",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 169,
+"chapter": "Reproductive Health",
+"topic": "Infertility and ART",
+"subject": "Biology",
+"hit": false
+},
+{
+"n": 170,
+"chapter": "Biotechnology and its Applications",
+"topic": "Transgenic plants and Bt crops",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 171,
+"chapter": "Organisms and Populations",
+"topic": "Population growth and attributes",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 172,
+"chapter": "Human Health and Disease",
+"topic": "Immunity",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 173,
+"chapter": "Sexual Reproduction in Flowering Plants",
+"topic": "Ovule and embryo sac",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 174,
+"chapter": "Human Reproduction",
+"topic": "Menstrual cycle",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 175,
+"chapter": "Evolution",
+"topic": "Human evolution and origin of life",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 176,
+"chapter": "Ecosystem",
+"topic": "Food chain, energy flow and pyramids",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 177,
+"chapter": "Evolution",
+"topic": "Evidence for evolution",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 178,
+"chapter": "Animal Kingdom",
+"topic": "Non-chordate phyla",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 179,
+"chapter": "Chemical Coordination and Integration",
+"topic": "Glands and hormones",
+"subject": "Biology",
+"hit": true
+},
+{
+"n": 180,
+"chapter": "Evolution",
+"topic": "Hardy-Weinberg and natural selection",
+"subject": "Biology",
+"hit": true
+}
+]
+}
+},
+"rolling": [
+{
+"year": 2016,
+"chapter": 0.723756472285884,
+"topic": 0.5950980392156863,
+"topic_seen": 0.7794499618029029,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.5386819879466939,
+"topic": 0.451844070961718,
+"topic_seen": 0.5622771836007131
+},
+"Copy last paper": {
+"chapter": 0.6850256769374417,
+"topic": 0.4452476445123504,
+"topic_seen": 0.5499299719887956
+},
+"Plain average": {
+"chapter": 0.7308897801544861,
+"topic": 0.5494822171292759,
+"topic_seen": 0.6918162719633308
+}
+}
+},
+{
+"year": 2017,
+"chapter": 0.7677352796255235,
+"topic": 0.5170454545454546,
+"topic_seen": 0.7080099778270511,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.5345713229859571,
+"topic": 0.4588968957871397,
+"topic_seen": 0.591879157427938
+},
+"Copy last paper": {
+"chapter": 0.7523158413402317,
+"topic": 0.40878603104212874,
+"topic_seen": 0.5013858093126387
+},
+"Plain average": {
+"chapter": 0.7585396649421041,
+"topic": 0.5124106922887411,
+"topic_seen": 0.6848669623059868
+}
+}
+},
+{
+"year": 2018,
+"chapter": 0.7857963875205254,
+"topic": 0.5724137931034483,
+"topic_seen": 0.7348111658456485,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.577408319649699,
+"topic": 0.4801450465243568,
+"topic_seen": 0.6160098522167488
+},
+"Copy last paper": {
+"chapter": 0.7161056376573618,
+"topic": 0.4760946907498631,
+"topic_seen": 0.5564039408866995
+},
+"Plain average": {
+"chapter": 0.7846195949644226,
+"topic": 0.5406267104542967,
+"topic_seen": 0.6662014230979748
+}
+}
+},
+{
+"year": 2019,
+"chapter": 0.7280550286168262,
+"topic": 0.5445068664169788,
+"topic_seen": 0.7479814193297339,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.5486064497300451,
+"topic": 0.45831245845290786,
+"topic_seen": 0.6141805292086191
+},
+"Copy last paper": {
+"chapter": 0.7176514340840182,
+"topic": 0.41328513870648703,
+"topic_seen": 0.5310417578676004
+},
+"Plain average": {
+"chapter": 0.7386444703860434,
+"topic": 0.5233294015597386,
+"topic_seen": 0.685180456247872
+}
+}
+},
+{
+"year": 2020,
+"chapter": 0.7664141414141413,
+"topic": 0.6005050505050505,
+"topic_seen": 0.7556818181818181,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6420454545454545,
+"topic": 0.545959595959596,
+"topic_seen": 0.6931818181818181
+},
+"Copy last paper": {
+"chapter": 0.7069444444444445,
+"topic": 0.44116161616161614,
+"topic_seen": 0.5113636363636362
+},
+"Plain average": {
+"chapter": 0.751010101010101,
+"topic": 0.5627525252525254,
+"topic_seen": 0.7045454545454546
+}
+}
+},
+{
+"year": 2021,
+"chapter": 0.7609863945578231,
+"topic": 0.5349659863945578,
+"topic_seen": 0.733061224489796,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6003287981859411,
+"topic": 0.5065873015873016,
+"topic_seen": 0.6531632653061225
+},
+"Copy last paper": {
+"chapter": 0.7716439909297053,
+"topic": 0.491281179138322,
+"topic_seen": 0.612857142857143
+},
+"Plain average": {
+"chapter": 0.7411904761904762,
+"topic": 0.5184013605442177,
+"topic_seen": 0.6825510204081634
+}
+}
+},
+{
+"year": 2022,
+"chapter": 0.7803545321637426,
+"topic": 0.5246527777777777,
+"topic_seen": 0.8092105263157895,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6079678362573099,
+"topic": 0.44824561403508767,
+"topic_seen": 0.6551535087719298
+},
+"Copy last paper": {
+"chapter": 0.775767543859649,
+"topic": 0.4673428362573099,
+"topic_seen": 0.647203947368421
+},
+"Plain average": {
+"chapter": 0.7689510233918128,
+"topic": 0.5291483918128654,
+"topic_seen": 0.7765899122807016
+}
+}
+},
+{
+"year": 2023,
+"chapter": 0.8079634910189858,
+"topic": 0.571567838951037,
+"topic_seen": 0.7693755940630256,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.5736223830762108,
+"topic": 0.49861568082669194,
+"topic_seen": 0.615038629329044
+},
+"Copy last paper": {
+"chapter": 0.813662840291487,
+"topic": 0.5357363944334771,
+"topic_seen": 0.6381552972143015
+},
+"Plain average": {
+"chapter": 0.7984353293850991,
+"topic": 0.5716397358095099,
+"topic_seen": 0.7231276352026517
+}
+}
+},
+{
+"year": 2024,
+"chapter": 0.7754861111111111,
+"topic": 0.5429166666666666,
+"topic_seen": 0.802638888888889,
+"baselines": {
+"Every chapter equal": {
+"chapter": 0.6875694444444445,
+"topic": 0.4986111111111111,
+"topic_seen": 0.7440277777777778
+},
+"Copy last paper": {
+"chapter": 0.7638888888888888,
+"topic": 0.45256944444444447,
+"topic_seen": 0.5945833333333334
+},
+"Plain average": {
+"chapter": 0.7695833333333334,
+"topic": 0.5319444444444444,
+"topic_seen": 0.7533333333333334
+}
+}
+}
+],
+"calibration": [
+{
+"lo": 0,
+"hi": 0.1,
+"n": 30,
+"predicted": 0.0,
+"actual": 0.0
+},
+{
+"lo": 0.1,
+"hi": 0.3,
+"n": 116,
+"predicted": 0.23987909452828013,
+"actual": 0.3103448275862069
+},
+{
+"lo": 0.3,
+"hi": 0.5,
+"n": 250,
+"predicted": 0.4069320990097765,
+"actual": 0.408
+},
+{
+"lo": 0.5,
+"hi": 0.7,
+"n": 166,
+"predicted": 0.582137535864826,
+"actual": 0.6024096385542169
+},
+{
+"lo": 0.7,
+"hi": 0.85,
+"n": 32,
+"predicted": 0.7590065602161002,
+"actual": 0.75
+},
+{
+"lo": 0.85,
+"hi": 1,
+"n": 2,
+"predicted": 0.8642975011129863,
+"actual": 1.0
+}
+],
+"label_audit": {
+"independent_rows": 162,
+"consistent": 151
+},
+"auto_label_2026": {
+"rows": 180,
+"chapter_agree": 0.7611111111111111,
+"topic_agree": 0.6611111111111111,
+"chapter": 0.7,
+"topic": 0.5388888888888889,
+"topic_seen": 0.8277777777777777
+}
+}

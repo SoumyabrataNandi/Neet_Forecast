@@ -1,0 +1,7 @@
+# Everything needed to run, test and contribute on your own computer
+-r requirements.txt
+uvicorn
+pymupdf
+pillow
+pytest
+httpx

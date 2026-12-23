@@ -1,0 +1,137 @@
+B-the-living-world
+0: Order: species, genus, family, order, class, phylum (division in plants), kingdom | Names: genus capital, species small, both in italics or underlined separately | Mango: Mangifera indica, Anacardiaceae, Sapindales; housefly: Musca domestica, Muscidae, Diptera | Going up the ladder, fewer shared characters
+B-biological-classification
+0: Archaebacteria: branched-chain lipids in the membrane; methanogens in cattle gut make biogas | Heterocysts of Nostoc and Anabaena fix nitrogen | Mycoplasma: no cell wall, smallest cells, live without oxygen | Whittaker's five kingdoms: cell type, body organisation, nutrition, reproduction, phylogeny
+1: Diatoms: silica walls, leave diatomaceous earth, chief ocean producers | Dinoflagellates: two flagella; Gonyaulax causes red tides | Euglena: pellicle, no cell wall, mixotrophic | Slime moulds: plasmodium with very tough spores
+2: Phycomycetes: aseptate (Rhizopus, Albugo) | Ascomycetes: sac fungi (yeast, Aspergillus, Claviceps, Neurospora) | Basidiomycetes: mushrooms, rust (Puccinia), smut (Ustilago); no sex organs | Deuteromycetes: only asexual stage known (Alternaria, Trichoderma)
+3: Virus: protein coat + DNA or RNA, never both | Viroid: naked RNA, potato spindle tuber | Prion: misfolded protein, mad cow disease | Lichen: alga + fungus; does not grow in SO₂-polluted air
+B-plant-kingdom
+0: Green: chlorophyll a, b, starch | Brown: a, c, fucoxanthin; stores laminarin and mannitol; algin | Red: a, d, r-phycoerythrin; floridean starch; agar and carrageenan | Volvox and Fucus are oogamous; Spirogyra isogamous without flagella
+1: Main plant body is the haploid gametophyte | Sporophyte depends on the gametophyte | Need water for fertilisation: amphibians of the plant kingdom | Sphagnum forms peat; Marchantia has gemma cups
+2: First land plants with xylem and phloem; main body is the sporophyte | Heterosporous: Selaginella, Salvinia, a step towards the seed habit | Classes: Psilotum, Selaginella and Equisetum, Dryopteris
+3: Naked ovules, no fruit | Cycas: coralloid roots with cyanobacteria, unbranched stem; Pinus: mycorrhiza, winged pollen | Sequoia is among the tallest trees | Male and female gametophytes are not free-living
+4: Haplontic: Volvox, Spirogyra; diplontic: Fucus, all seed plants; haplo-diplontic: bryophytes, pteridophytes, Ectocarpus, Polysiphonia | Meiosis: in the zygote (haplontic), at gamete formation or spores (others)
+B-animal-kingdom
+0: Porifera: choanocytes, canal system | Cnidaria: cnidoblasts, polyp and medusa; Ctenophora: comb plates | Flatworms acoelomate with flame cells; roundworms pseudocoelomate | Arthropoda largest phylum; Mollusca: radula; Echinodermata: water vascular system, larva bilateral | Hemichordata: stomochord, proboscis gland
+1: Cartilaginous fish: placoid scales, no air bladder; bony fish: cycloid or ctenoid scales, operculum | Reptiles: three-chambered heart, except crocodile | Birds: pneumatic bones, air sacs | Egg-laying mammal: Ornithorhynchus; flying: Pteropus | Cyclostomes: 6–15 pairs of gill slits, no jaws
+B-morphology-of-flowering-plants
+0: Pneumatophores: Rhizophora; prop roots: banyan; stilt roots: maize | Stem tubers: potato; thorns: Citrus, Bougainvillea; phylloclade: Opuntia | Leaf tendril: pea; spine: cactus; phyllode: Australian acacia | Alternate leaves: china rose; opposite: guava; whorled: Alstonia
+1: Aestivation: valvate Calotropis, twisted china rose, imbricate Cassia, vexillary pea | Placentation: marginal pea, axile lemon and tomato, parietal mustard, free central Dianthus, basal sunflower | Hypogynous mustard, perigynous rose and plum, epigynous guava | Racemose grows on, cymose ends in a flower
+2: Drupe: mango, coconut | Parthenocarpic: banana | Endosperm present: castor, maize; absent: bean, gram, pea | Maize: scutellum, aleurone layer, coleoptile, coleorhiza
+3: Fabaceae: vexillary petals, (9)+1 stamens, marginal placentation, pea | Solanaceae: 5 epipetalous stamens, swollen axile placenta, brinjal, tomato | Liliaceae: 3+3 tepals, trimerous, superior ovary, onion
+B-anatomy-of-flowering-plants
+0: Parenchyma living, stores; collenchyma living, flexible support; sclerenchyma dead, lignified | Sclereids: nut shells, pear pulp, tea leaves | Gymnosperms lack vessels, companion cells and sieve tubes | Bulliform cells roll grass leaves inwards
+1: Dicot stem: bundles in a ring, open; monocot stem: scattered, closed, water cavity | Dicot root: 2–4 xylem strands; monocot root: more than 6, large pith | Casparian strips lie in the endodermis | Dicot leaf has palisade; isobilateral leaf does not
+2: Spring wood is light and wide; autumn wood is dark and dense; together one annual ring | Heartwood: dark, tannins and resins, no water transport; sapwood conducts | Cork cambium gives cork outside and secondary cortex inside; lenticels exchange gases
+B-structural-organisation-in-animals
+0: Squamous: air sacs, vessels; cuboidal: kidney tubules; columnar: stomach, intestine; ciliated: bronchioles, fallopian tubes | Tendon joins muscle to bone, ligament bone to bone | Tight junctions stop leaks, adhering junctions cement, gap junctions connect cytoplasm | Cardiac muscle has intercalated discs
+1: Not in the current NCERT book, but asked often before | 10 pairs of spiracles, 13-chambered heart, malpighian tubules, uric acid | Blood carries no oxygen | Male has anal styles; mosaic vision through ommatidia
+2: Rana tigrina: breathes by skin, buccal cavity and lungs | Heart: 3 chambers; also sinus venosus and conus arteriosus | Ureotelic; male has vocal sacs and a copulatory pad | External fertilisation, tadpole larva
+3: Not in the current NCERT book | Clitellum: segments 14–16; coelomic fluid acts as a skeleton | Hermaphrodite but cross-fertilised; spermathecae store sperm | Nephridia excrete
+B-cell-the-unit-of-life
+0: Endomembrane system: ER, Golgi, lysosomes, vacuoles | Not included: mitochondria, chloroplasts, peroxisomes | Golgi makes glycoproteins and glycolipids; smooth ER makes lipids | Lysosomes work at acidic pH
+1: Both have double membranes, own circular DNA and 70S ribosomes, and divide | Cristae: oxidative phosphorylation; matrix: Krebs cycle | Thylakoid: light reaction; stroma: Calvin cycle | Amyloplast starch, elaioplast oil, aleuroplast protein
+2: Nucleolus: no membrane, makes rRNA | Centromere: middle metacentric, near the middle sub-metacentric, near the end acrocentric, at the end telocentric | Satellite: a knob beyond a secondary constriction
+3: Prokaryote: no nucleus, 70S ribosomes; mesosomes help respiration and wall formation | Polysome: many ribosomes on one mRNA | Fluid mosaic model: Singer and Nicolson | Inclusion bodies store reserve food, with no membrane
+4: Cilia and flagella: 9 + 2; centriole and basal body: 9 + 0 | Cytoskeleton: protein filaments for support and movement | Centrioles are made of tubulin and form spindle poles in animal cells
+B-biomolecules
+0: Amino acid: acidic glutamic, basic lysine, neutral valine; aromatic tyrosine, tryptophan, phenylalanine | Primary sequence, secondary helix or sheet, tertiary 3-D fold, quaternary subunits | Collagen: most abundant animal protein; RuBisCO: in the biosphere
+1: Cellulose: glucose polymer, no iodine colour; starch: blue; inulin: fructose polymer | Chitin: N-acetylglucosamine | Glycogen: branched, right end is reducing | Lecithin is a phospholipid; oils have more double bonds than fats
+2: Enzymes lower activation energy | Low Km means high affinity | Competitive inhibitor: malonate against succinate; Km rises, Vmax same | Cofactors: prosthetic group (haem), coenzyme (NAD), metal ion (Zn in carboxypeptidase) | Ribozyme: RNA enzyme
+3: Primary metabolites run the cell; secondary: morphine, abrin, ricin, vinblastine, curcumin, rubber | Nucleoside = base + sugar; nucleotide adds phosphate | Concanavalin A is a lectin
+B-cell-cycle-and-cell-division
+0: Prophase I: leptotene, zygotene (synapsis), pachytene (crossing over, recombinase), diplotene (chiasmata), diakinesis (terminalisation) | Anaphase I separates homologues; anaphase II chromatids | Result: four haploid cells
+1: Metaphase: chromosomes at the equator, spindle on kinetochores, best stage to count | Anaphase: centromeres split | Plant cells form a cell plate from the centre; animal cells a furrow from outside | Keeps chromosome number the same
+2: G₁ growth, S doubles DNA (4C, still 2n), G₂ makes proteins and tubulin | G₀: active but not dividing | M phase lasts about 1 hour of a 24-hour human cycle | !In S phase DNA doubles but the chromosome number does not
+B-photosynthesis-in-higher-plants
+0: PS II is P680, PS I is P700 | Water splits at PS II on the lumen side; needs Mn, Cl, Ca | Z scheme gives ATP and NADPH; cyclic flow gives ATP only | ATP forms from a proton gradient; protons gather in the lumen
+1: C₃: RuBP takes CO₂, first product PGA | One glucose: 6 turns, 18 ATP, 12 NADPH; C₄ needs 30 ATP | C₄: PEP takes CO₂ in mesophyll, first product OAA; RuBisCO in bundle sheath (Kranz) | Photorespiration makes no ATP or sugar
+2: Blackman: the factor nearest its minimum limits the rate | C₄ saturates near 360 ppm CO₂, C₃ beyond 450 | C₃ optimum 20–25 °C, C₄ 30–40 °C | Light saturates at about 10% of full sun
+B-respiration-in-plants
+0: Glycolysis in cytoplasm: glucose to 2 pyruvate, net 2 ATP and 2 NADH | ATP is used at two steps: glucose to G-6-P, and F-6-P to F-1,6-bisP | Yeast: ethanol + CO₂; muscle: lactic acid | Less than 7% of the energy is released
+1: In the matrix; acetyl CoA + OAA gives citrate | Per turn: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂ | Link reaction needs Mg²⁺ and NAD⁺ | Succinyl CoA to succinate gives GTP
+2: Inner mitochondrial membrane; oxygen is the last acceptor | Older NCERT count: NADH 3 ATP, FADH₂ 2 ATP | Complex IV: cytochrome c oxidase with a, a₃, two Cu | RQ: carbohydrate 1, fat about 0.7, protein about 0.9
+B-plant-growth-and-development
+0: Auxin: roots cuttings, apical dominance, 2,4-D kills dicot weeds | Gibberellin: longer sugarcane, bolting, malting | Cytokinin: delays ageing, breaks apical dominance | Ethylene: ripens fruit, lifts deep-water rice | ABA: stress, closes stomata, dormancy
+1: Short-day plants flower below a critical day length, long-day above | Leaves sense light, the shoot apex flowers | Vernalisation: cold needed, winter wheat | Check the current syllabus: trimmed in recent editions
+2: Phases: meristematic, elongation, maturation | Arithmetic: \(L_t=L_0+rt\); geometric: \(W_1=W_0e^{rt}\); S-shaped with lag, log, stationary | Dedifferentiation: cork cambium from parenchyma | Plasticity: heterophylly in buttercup, coriander
+B-breathing-and-exchange-of-gases
+0: TV 500, IRV 2500–3000, ERV 1000–1100, RV 1100–1200 mL | VC = TV + IRV + ERV; FRC = ERV + RV; TLC = VC + RV | Inspiration: diaphragm and external intercostals contract | Residual volume cannot be measured by a spirometer
+1: O₂: 97% as oxyhaemoglobin; CO₂: 70% bicarbonate, 20–25% carbamino, 7% dissolved | Alveoli: pO₂ 104, pCO₂ 40; tissues: pO₂ 40, pCO₂ 45 mm Hg | Right shift of the curve: more CO₂, H⁺, heat | Carbonic anhydrase is in RBCs
+2: Asthma: inflamed, narrowed bronchi, wheezing | Emphysema: broken alveolar walls, mostly from smoking | Occupational: silicosis, asbestosis cause fibrosis | Altitude sickness: low pO₂; body makes more RBCs
+B-body-fluids-and-circulation
+0: Neutrophils most common (60–65%), basophils least | Clotting: thrombokinase, prothrombin to thrombin, fibrinogen to fibrin, needs Ca²⁺ | O: universal donor; AB: universal recipient | Rh⁻ mother, Rh⁺ baby: erythroblastosis fetalis in later pregnancies
+1: SA node, AV node, bundle of His, Purkinje fibres | Cycle 0.8 s; stroke volume 70 mL; output about 5 L/min | Lub: AV valves close; dub: semilunar valves close | ECG: P atria depolarise, QRS ventricles depolarise, T ventricles repolarise
+2: Hypertension: 140/90 or above on repeated checks | Atherosclerosis: fat and calcium narrow arteries; angina: chest pain | Heart failure: pumps too little, lungs congest; cardiac arrest: heart stops
+B-excretory-products-and-their-elimination
+0: GFR 125 mL/min, 180 L/day; urine 1.5 L | PCT reabsorbs 70–80% of water and salts, and nearly all glucose | Descending limb passes water, ascending passes salts | Juxtamedullary nephrons are fewer, with long loops and vasa recta | Medulla reaches 1200 mOsm/L
+1: ADH: more water reabsorbed; lack causes diabetes insipidus | Renin, angiotensin II, aldosterone raise pressure; ANF opposes them | Uremia, kidney stones (calcium oxalate), glomerulonephritis | Ammonotelic: bony fish; ureotelic: mammals; uricotelic: birds, insects
+B-locomotion-and-movement
+0: Contraction: I band and H zone shrink, A band stays the same | Ca²⁺ binds troponin and uncovers sites on actin; myosin head has ATPase | Red fibres: myoglobin, many mitochondria, aerobic | !Filaments slide; they do not shorten
+1: 206 bones: 80 axial, 126 appendicular | 12 pairs of ribs: 7 true, 3 false, 2 floating | Vertebrae 7, 12, 5, 1 (5 fused), 1 (4 fused) | Pivot: atlas and axis; saddle: thumb; hinge: knee; ball and socket: shoulder, hip
+2: Myasthenia gravis: autoimmune, neuromuscular junction | Muscular dystrophy: genetic wasting; tetany: low Ca²⁺ | Osteoporosis: less oestrogen, weak bones; gout: uric acid crystals | Arthritis: inflamed joints
+B-neural-control-and-coordination
+0: At rest: K⁺ high inside, Na⁺ outside; pump moves 3 Na⁺ out, 2 K⁺ in | Depolarisation: Na⁺ rushes in; repolarisation: K⁺ goes out | Myelinated fibres conduct faster, node to node | Nissl granules: cell body and dendrites, not the axon
+1: Forebrain: cerebrum, thalamus, hypothalamus (temperature, hunger, thirst) | Hindbrain: pons, cerebellum (balance), medulla (breathing, heart) | Brain stem: midbrain, pons, medulla | Corpus callosum joins the hemispheres
+2: Not in the current NCERT book | Rods: dim light, rhodopsin from vitamin A; cones: colour | Fovea has only cones; blind spot has no receptors | Organ of Corti hears; semicircular canals keep balance | Ligaments hold the lens to the ciliary body
+B-chemical-coordination-and-integration
+0: Posterior pituitary releases oxytocin and ADH made in the hypothalamus | Thyroid: T₃, T₄, TCT; parathyroid PTH raises blood Ca²⁺ | α cells glucagon, β cells insulin | Adrenal cortex: cortisol, aldosterone; medulla: adrenaline | ANF: heart; erythropoietin: kidney
+1: Too much GH: gigantism in children, acromegaly in adults | Low thyroxine: cretinism, goitre; high: Graves' disease | Low cortisol: Addison's; high: Cushing's | Low insulin: diabetes mellitus; low ADH: diabetes insipidus
+2: Protein hormones bind membrane receptors and use second messengers (cAMP, IP₃, Ca²⁺) | Steroid and thyroid hormones enter the cell and act on genes | Peptide: insulin; steroid: cortisol, oestradiol; amino-acid type: adrenaline
+B-sexual-reproduction-in-flowering-plants
+0: Anther wall: epidermis, endothecium, middle layers, tapetum (feeds pollen) | Exine: sporopollenin, resists everything, so pollen fossilises | Pollen is shed at 2 cells in over 60% of plants | Viability: rice, wheat 30 minutes; pea, rose family months
+1: Megaspore mother cell gives 4 megaspores, 1 works | Embryo sac: 7 cells, 8 nuclei: egg, 2 synergids, 3 antipodals, central cell with 2 polar nuclei | Filiform apparatus guides the pollen tube | Nucellus stores food
+2: Autogamy same flower, geitonogamy same plant, xenogamy another plant | Wind: light dry pollen, feathery stigma; Vallisneria: water surface; Zostera: under water | Yucca and its moth need each other | Bagging and emasculation in hybridisation
+3: One male gamete + egg = zygote (2n); other + 2 polar nuclei = endosperm (3n) | Order: globular, heart-shaped, mature embryo | Coconut water is free-nuclear endosperm | Apomixis: seed without fertilisation; polyembryony in Citrus
+B-human-reproduction
+0: One primary spermatocyte gives 4 sperm; one primary oocyte gives 1 ovum | Oocyte stops at prophase I, then at metaphase II until a sperm enters | Leydig cells: androgens; Sertoli cells: feed sperm | FSH acts on Sertoli, LH on Leydig
+1: Menstrual, follicular, ovulatory (LH surge, day 14), luteal | Corpus luteum: progesterone keeps the lining | No fertilisation: corpus luteum breaks down, menses follow
+2: Fertilisation at the ampulla; blastocyst implants | Trophoblast forms placenta, inner cell mass the embryo | hCG, hPL, relaxin appear only in pregnancy | Birth: oxytocin, oestrogen over progesterone, prostaglandins; prolactin is for milk | Colostrum gives IgA
+3: Sperm path: seminiferous tubule, rete testis, vasa efferentia, epididymis, vas deferens | Seminal plasma: fructose, Ca²⁺, enzymes | Fallopian tube: infundibulum, ampulla, isthmus | Testes stay 2–2.5 °C cooler than the body
+B-reproductive-health
+0: IUDs: Lippes loop (no drug); CuT, Multiload 375 (copper slows sperm); LNG-20, Progestasert (hormone) | Saheli: non-steroidal, once a week | Pills stop ovulation and implantation | Vasectomy cuts vas deferens; tubectomy the fallopian tube
+1: ZIFT: embryo up to 8 cells to the fallopian tube; more than 8 cells (IUT) to the uterus | GIFT: ovum to the tube; ICSI: sperm injected into the ovum | IUI: semen into the uterus, for low sperm count
+2: Curable: gonorrhoea, syphilis, chlamydiasis, trichomoniasis | Not fully curable: hepatitis B, genital herpes, HIV | MTP is safest in the first 12 weeks | Amniocentesis is for genetic disorders; its use to find sex is banned
+B-principles-of-inheritance-and-variation
+0: Monohybrid 3 : 1 and 1 : 2 : 1; dihybrid 9 : 3 : 3 : 1; test cross 1 : 1 | Incomplete dominance: snapdragon, pink; codominance: AB blood group | n gene pairs give 2ⁿ gametes | Polygenic: skin colour; pleiotropy: phenylketonuria
+1: Linked genes break Mendel's independent assortment; found by Morgan in Drosophila | 1% recombination = 1 map unit (Sturtevant) | XO: grasshopper; ZW: birds, female decides sex | Honey bee: males are haploid
+2: X-linked recessive: colour blindness, haemophilia; carrier mothers pass to half the sons | Autosomal recessive: sickle cell (Glu to Val at position 6), PKU, thalassaemia | Down 21 trisomy, Klinefelter XXY, Turner XO | Two carriers: 25% affected child
+B-molecular-basis-of-inheritance
+0: Chargaff: A = T, G = C | 0.34 nm per pair, 10 pairs per turn, antiparallel | Length = pairs × 0.34 nm | Nucleosome: 200 bp around a histone octamer; H1 outside | Euchromatin is active and light, heterochromatin dark
+1: Griffith: transformation; Avery, MacLeod, McCarty: DNA; Hershey and Chase: final proof with ³²P and ³⁵S | Meselson and Stahl: semi-conservative, ¹⁵N in E. coli | DNA polymerase works 5′ to 3′; ligase joins Okazaki fragments
+2: Template is read 3′ to 5′; RNA is made 5′ to 3′ | Pol I rRNA, Pol II hnRNA, Pol III tRNA, 5S rRNA, snRNA | Processing: 5′ cap, poly-A tail, splicing of introns | AUG start; UAA, UAG, UGA stop | Unit: promoter, structural gene, terminator
+3: Aminoacyl tRNA synthetase charges tRNA | 23S rRNA is the peptide-bond ribozyme in bacteria | UTRs sit before the start and after the stop codon, and improve translation | tRNA: clover leaf in 2-D, L-shape in 3-D
+4: i gene makes the repressor; z β-galactosidase, y permease, a transacetylase | Lactose (allolactose) is the inducer: removes the repressor | If the repressor cannot bind the inducer, z, y and a stay off | Negative regulation
+5: HGP: 3164.7 million bp, about 30,000 genes, under 2% codes for protein | Most genes chromosome 1 (2968), fewest Y (231) | Fingerprinting: VNTRs, Alec Jeffreys, Southern blot | BAC and YAC were the vectors; ESTs are expressed genes
+B-evolution
+0: Homologous: same origin, different use (forelimbs; Bougainvillea thorn and Cucurbita tendril), divergent | Analogous: same use, different origin (wings of bird and butterfly; potato and sweet potato), convergent | Adaptive radiation: Darwin's finches, marsupials
+1: p² + 2pq + q² = 1; find q from the recessive group first | Upset by gene flow, drift, mutation, recombination, selection | Selection: stabilising, directional, disruptive | Founder effect is a kind of drift | Industrial melanism: moths
+2: Miller: CH₄, NH₃, H₂, water vapour at 800 °C gave amino acids | Brain: Homo habilis 650–800, erectus 900, Neanderthal 1400 cc | Dryopithecus ape-like, Ramapithecus man-like | Oparin and Haldane: chemical evolution
+B-human-health-and-disease
+0: Typhoid: Salmonella typhi, Widal test; pneumonia: Streptococcus, Haemophilus; common cold: rhinovirus | Malaria: sporozoites infect, haemozoin causes chills; sexual stage finishes in the mosquito | Filaria: Wuchereria; ringworm: Microsporum, Trichophyton
+1: B cells: antibodies; T cells: cell-mediated, graft rejection | Antibody H₂L₂; IgA in colostrum, IgE in allergy (histamine) | Active: slow and lasting; passive: ready-made (antivenom) | Primary organs: bone marrow, thymus | Rheumatoid arthritis: autoimmune
+2: HIV: RNA virus with reverse transcriptase; attacks helper T cells; ELISA test | Macrophages act as the HIV factory | Cancer cells lose contact inhibition; malignant ones show metastasis | Proto-oncogenes turn into oncogenes
+3: Opioids: morphine, heroin (smack), from poppy; sedative | Cannabinoids: heart and circulation, from Cannabis | Cocaine: Erythroxylum coca, blocks dopamine transport, stimulant | Nicotine raises adrenaline and blood pressure
+B-microbes-in-human-welfare
+0: Citric acid: Aspergillus niger; acetic: Acetobacter; butyric: Clostridium; lactic: Lactobacillus | Streptokinase: clot buster, Streptococcus; cyclosporin A: Trichoderma polysporum; statins: Monascus purpureus | Swiss cheese: Propionibacterium sharmanii
+1: Primary treatment: physical, removes solids; secondary: biological, flocs lower BOD | High BOD = more polluted | Anaerobic digester gas: CH₄, H₂S, CO₂ | Biocontrol: Bt, Trichoderma, baculovirus (NPV) | Biofertilisers: Rhizobium, Azotobacter, Glomus, Anabaena
+B-biotechnology-principles-and-processes
+0: EcoRI cuts GAATTC between G and A: sticky ends; sites are palindromes | First found: Hind II, 6 bp | pBR322: ori, ampR, tetR, rop; BamHI in tetR kills tetracycline resistance | Insertion in lacZ: colonies stay white | Ti plasmid: Agrobacterium
+1: PCR: denature, anneal, extend; Taq polymerase from Thermus aquaticus | Gel: DNA moves to the anode, small fragments go farthest; ethidium bromide + UV shows orange | Chilled ethanol precipitates DNA | Gene gun for plants, microinjection for animal cells
+2: Stirred-tank bioreactor: 100–1000 L, good oxygen and mixing | Downstream: separation and purification, then quality control | Foam control, pH and temperature control are built in
+B-biotechnology-and-its-applications
+0: Bt toxin is an inactive protoxin; alkaline gut pH activates it; it makes pores in the midgut | cryIAc, cryIIAb: bollworm; cryIAb: corn borer | RNAi: dsRNA silences mRNA of Meloidogyne incognita in tobacco | Golden rice: vitamin A
+1: Eli Lilly 1983: A and B chains made separately, joined by disulphide bonds; C peptide is absent in mature insulin | Gene therapy 1990: ADA deficiency | ELISA: antigen and antibody; PCR: early detection | Rosie: milk with human alpha-lactalbumin
+2: GEAC decides on safety of GM research and release | Biopiracy: using bio-resources without permission or payment | Basmati patent 1997; turmeric and neem cases
+B-organisms-and-populations
+0: \(N_{t+1}=N_t+(B+I)-(D+E)\) | Exponential: dN/dt = rN, J-shaped; logistic: \(rN\frac{K-N}{K}\), S-shaped | Fastest growth at N = K/2 | Age pyramids: expanding, stable, declining
+1: Mutualism +/+, competition −/−, predation and parasitism +/−, commensalism +/0, amensalism −/0 | Gause: competitors for one resource cannot live together for ever | Commensal: orchid on mango, barnacle on whale | Brood parasite: koel in crow's nest
+2: Kangaroo rat makes water from fat | Allen: cold-climate mammals have short ears and limbs | Desert plants: thick cuticle, sunken stomata, CAM | Mangrove roots: pneumatophores in salty, airless mud
+B-ecosystem
+0: NPP = GPP − R | Oceans: 70% of the surface, only 55 of 170 billion tonnes | Decomposition: fragmentation, leaching, catabolism, humification, mineralisation | Warm and moist speeds it up; lignin and chitin slow it
+1: 10% law; plants catch 2–10% of PAR; PAR is under 50% of sunlight | Energy pyramid is always upright | Sea biomass pyramid is inverted; tree numbers pyramid may be too | Pyramids ignore saprophytes and food webs
+2: Not in the current NCERT book | Pioneers: lichens on rock, phytoplankton in water; both end in a mesic climax | Carbon cycle gaseous, phosphorus sedimentary | Oceans hold about 71% of carbon
+B-biodiversity-and-conservation
+0: \(\log S=\log C+Z\log A\); Z 0.1–0.2 usually, 0.6–1.2 for continents | Most species near the equator | Insects over 70% of animals; fungi outnumber all vertebrates | Tilman: diverse plots are more stable; Ehrlich: rivet popper | Robert May: 7 million species
+1: Evil Quartet: habitat loss (biggest), over-exploitation, alien invasions, co-extinction | Alien: Nile perch, Parthenium, Lantana, Clarias | Lost: dodo, quagga, thylacine, Steller's sea cow | Amphibians are the most at risk
+2: In situ: national parks, biosphere reserves, sanctuaries, sacred groves, hotspots | Ex situ: zoos, seed banks, botanical gardens, cryopreservation | 34 hotspots; India: Western Ghats, Himalaya, Indo-Burma, Sundaland | IUCN Red List

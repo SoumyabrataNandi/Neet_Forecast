@@ -1,0 +1,1629 @@
+{
+"note": "Concept labels assigned by reading the real papers after predictions were frozen, before scores were computed. 2025 = 4 May 2025, code 45. 2026 = official re-exam of 21 June 2026, code 60 (the 3 May 2026 sitting was cancelled).",
+"papers": {
+"2025": [
+{
+"n": 1,
+"topic": "P-mechanical-properties-of-fluids/0"
+},
+{
+"n": 2,
+"topic": "P-ray-optics-and-optical-instruments/3"
+},
+{
+"n": 3,
+"topic": "P-moving-charges-and-magnetism/1"
+},
+{
+"n": 4,
+"topic": "P-laws-of-motion/0"
+},
+{
+"n": 5,
+"topic": "P-work-energy-and-power/0"
+},
+{
+"n": 6,
+"topic": "P-current-electricity/1"
+},
+{
+"n": 7,
+"topic": "P-laws-of-motion/3"
+},
+{
+"n": 8,
+"topic": "P-semiconductor-electronics/1"
+},
+{
+"n": 9,
+"topic": "P-electromagnetic-waves/0"
+},
+{
+"n": 10,
+"topic": "P-laws-of-motion/2"
+},
+{
+"n": 11,
+"topic": "P-electromagnetic-induction/2"
+},
+{
+"n": 12,
+"topic": "P-moving-charges-and-magnetism/2"
+},
+{
+"n": 13,
+"topic": "P-ray-optics-and-optical-instruments/0"
+},
+{
+"n": 14,
+"topic": "P-kinetic-theory/0"
+},
+{
+"n": 15,
+"topic": "P-motion-in-a-straight-line/2"
+},
+{
+"n": 16,
+"topic": "P-alternating-current/0"
+},
+{
+"n": 17,
+"topic": "P-system-of-particles-and-rotational-motion/2"
+},
+{
+"n": 18,
+"topic": "P-atoms/0"
+},
+{
+"n": 19,
+"topic": "P-thermal-properties-of-matter/1"
+},
+{
+"n": 20,
+"topic": "P-electrostatic-potential-and-capacitance/1"
+},
+{
+"n": 21,
+"topic": "P-motion-in-a-straight-line/3"
+},
+{
+"n": 22,
+"topic": "P-system-of-particles-and-rotational-motion/2"
+},
+{
+"n": 23,
+"topic": "P-oscillations/1"
+},
+{
+"n": 24,
+"topic": "P-units-and-measurements/0"
+},
+{
+"n": 25,
+"topic": "P-units-and-measurements/2"
+},
+{
+"n": 26,
+"topic": "P-electromagnetic-waves/2"
+},
+{
+"n": 27,
+"topic": "P-wave-optics/2"
+},
+{
+"n": 28,
+"topic": "P-electric-charges-and-fields/0"
+},
+{
+"n": 29,
+"topic": "P-kinetic-theory/0"
+},
+{
+"n": 30,
+"topic": "P-atoms/0"
+},
+{
+"n": 31,
+"topic": "P-gravitation/2"
+},
+{
+"n": 32,
+"topic": "P-gravitation/0"
+},
+{
+"n": 33,
+"topic": "P-current-electricity/1"
+},
+{
+"n": 34,
+"topic": "P-dual-nature-of-radiation-and-matter/1"
+},
+{
+"n": 35,
+"topic": "P-electric-charges-and-fields/3"
+},
+{
+"n": 36,
+"topic": "P-current-electricity/1"
+},
+{
+"n": 37,
+"topic": "P-dual-nature-of-radiation-and-matter/1"
+},
+{
+"n": 38,
+"topic": "P-dual-nature-of-radiation-and-matter/0"
+},
+{
+"n": 39,
+"topic": "P-system-of-particles-and-rotational-motion/0"
+},
+{
+"n": 40,
+"topic": "P-semiconductor-electronics/4"
+},
+{
+"n": 41,
+"topic": "P-thermodynamics/0"
+},
+{
+"n": 42,
+"topic": "P-units-and-measurements/1"
+},
+{
+"n": 43,
+"topic": "P-wave-optics/2"
+},
+{
+"n": 44,
+"topic": "P-oscillations/1"
+},
+{
+"n": 45,
+"topic": "P-waves/0"
+},
+{
+"n": 46,
+"topic": "C-structure-of-atom/1"
+},
+{
+"n": 47,
+"topic": "C-classification-of-elements-and-periodicity/2"
+},
+{
+"n": 48,
+"topic": "C-practical-chemistry/0"
+},
+{
+"n": 49,
+"topic": "C-hydrocarbons/1"
+},
+{
+"n": 50,
+"topic": "C-structure-of-atom/1"
+},
+{
+"n": 51,
+"topic": "C-coordination-compounds/0"
+},
+{
+"n": 52,
+"topic": "C-p-block-elements/1"
+},
+{
+"n": 53,
+"topic": "C-classification-of-elements-and-periodicity/2"
+},
+{
+"n": 54,
+"topic": "C-some-basic-concepts-of-chemistry/0"
+},
+{
+"n": 55,
+"topic": "C-redox-reactions/0"
+},
+{
+"n": 56,
+"topic": "C-chemical-kinetics/1"
+},
+{
+"n": 57,
+"topic": "C-coordination-compounds/0"
+},
+{
+"n": 58,
+"topic": "C-organic-chemistry-basic-principles/1"
+},
+{
+"n": 59,
+"topic": "C-equilibrium/2"
+},
+{
+"n": 60,
+"topic": "C-hydrocarbons/3"
+},
+{
+"n": 61,
+"topic": "C-electrochemistry/1"
+},
+{
+"n": 62,
+"topic": "C-chemical-bonding-and-molecular-structure/2"
+},
+{
+"n": 63,
+"topic": "C-coordination-compounds/2"
+},
+{
+"n": 64,
+"topic": "C-chemical-bonding-and-molecular-structure/0"
+},
+{
+"n": 65,
+"topic": "C-chemical-thermodynamics/0"
+},
+{
+"n": 66,
+"topic": "C-solutions/2"
+},
+{
+"n": 67,
+"topic": "C-amines/0"
+},
+{
+"n": 68,
+"topic": "C-some-basic-concepts-of-chemistry/0"
+},
+{
+"n": 69,
+"topic": "C-biomolecules-chemistry/2"
+},
+{
+"n": 70,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/2"
+},
+{
+"n": 71,
+"topic": "C-d-and-f-block-elements/0"
+},
+{
+"n": 72,
+"topic": "C-organic-chemistry-basic-principles/3"
+},
+{
+"n": 73,
+"topic": "C-equilibrium/0"
+},
+{
+"n": 74,
+"topic": "C-amines/1"
+},
+{
+"n": 75,
+"topic": "C-hydrocarbons/0"
+},
+{
+"n": 76,
+"topic": "C-organic-chemistry-basic-principles/0"
+},
+{
+"n": 77,
+"topic": "C-hydrocarbons/1"
+},
+{
+"n": 78,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/1"
+},
+{
+"n": 79,
+"topic": "C-solutions/1"
+},
+{
+"n": 80,
+"topic": "C-d-and-f-block-elements/0"
+},
+{
+"n": 81,
+"topic": "C-solutions/0"
+},
+{
+"n": 82,
+"topic": "C-biomolecules-chemistry/0"
+},
+{
+"n": 83,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/1"
+},
+{
+"n": 84,
+"topic": "C-haloalkanes-and-haloarenes/0"
+},
+{
+"n": 85,
+"topic": "C-chemical-thermodynamics/0"
+},
+{
+"n": 86,
+"topic": "C-organic-chemistry-basic-principles/1"
+},
+{
+"n": 87,
+"topic": "C-chemical-bonding-and-molecular-structure/3"
+},
+{
+"n": 88,
+"topic": "C-equilibrium/1"
+},
+{
+"n": 89,
+"topic": "C-chemical-kinetics/1"
+},
+{
+"n": 90,
+"topic": "C-organic-chemistry-basic-principles/3"
+},
+{
+"n": 91,
+"topic": "B-respiration-in-plants/2"
+},
+{
+"n": 92,
+"topic": "B-biotechnology-principles-and-processes/1"
+},
+{
+"n": 93,
+"topic": "B-reproductive-health/1"
+},
+{
+"n": 94,
+"topic": "B-structural-organisation-in-animals/2"
+},
+{
+"n": 95,
+"topic": "B-the-living-world/0"
+},
+{
+"n": 96,
+"topic": "B-molecular-basis-of-inheritance/1"
+},
+{
+"n": 97,
+"topic": "B-organisms-and-populations/1"
+},
+{
+"n": 98,
+"topic": "B-cell-the-unit-of-life/1"
+},
+{
+"n": 99,
+"topic": "B-biodiversity-and-conservation/2"
+},
+{
+"n": 100,
+"topic": "B-ecosystem/0"
+},
+{
+"n": 101,
+"topic": "B-breathing-and-exchange-of-gases/2"
+},
+{
+"n": 102,
+"topic": "B-sexual-reproduction-in-flowering-plants/2"
+},
+{
+"n": 103,
+"topic": "B-microbes-in-human-welfare/0"
+},
+{
+"n": 104,
+"topic": "B-morphology-of-flowering-plants/3"
+},
+{
+"n": 105,
+"topic": "B-microbes-in-human-welfare/0"
+},
+{
+"n": 106,
+"topic": "B-molecular-basis-of-inheritance/5"
+},
+{
+"n": 107,
+"topic": "B-structural-organisation-in-animals/2"
+},
+{
+"n": 108,
+"topic": "B-plant-growth-and-development/0"
+},
+{
+"n": 109,
+"topic": "B-animal-kingdom/0"
+},
+{
+"n": 110,
+"topic": "B-human-reproduction/0"
+},
+{
+"n": 111,
+"topic": "B-plant-kingdom/2"
+},
+{
+"n": 112,
+"topic": "B-body-fluids-and-circulation/1"
+},
+{
+"n": 113,
+"topic": "B-biological-classification/0"
+},
+{
+"n": 114,
+"topic": "B-biotechnology-and-its-applications/0"
+},
+{
+"n": 115,
+"topic": "B-biotechnology-principles-and-processes/0"
+},
+{
+"n": 116,
+"topic": "B-biotechnology-and-its-applications/1"
+},
+{
+"n": 117,
+"topic": "B-biomolecules/2"
+},
+{
+"n": 118,
+"topic": "B-anatomy-of-flowering-plants/1"
+},
+{
+"n": 119,
+"topic": "B-plant-kingdom/1"
+},
+{
+"n": 120,
+"topic": "B-human-health-and-disease/2"
+},
+{
+"n": 121,
+"topic": "B-cell-the-unit-of-life/2"
+},
+{
+"n": 122,
+"topic": "B-photosynthesis-in-higher-plants/0"
+},
+{
+"n": 123,
+"topic": "B-human-reproduction/2"
+},
+{
+"n": 124,
+"topic": "B-morphology-of-flowering-plants/2"
+},
+{
+"n": 125,
+"topic": "B-excretory-products-and-their-elimination/0"
+},
+{
+"n": 126,
+"topic": "B-biotechnology-principles-and-processes/2"
+},
+{
+"n": 127,
+"topic": "B-sexual-reproduction-in-flowering-plants/1"
+},
+{
+"n": 128,
+"topic": "B-cell-the-unit-of-life/3"
+},
+{
+"n": 129,
+"topic": "B-molecular-basis-of-inheritance/2"
+},
+{
+"n": 130,
+"topic": "B-principles-of-inheritance-and-variation/0"
+},
+{
+"n": 131,
+"topic": "B-biomolecules/2"
+},
+{
+"n": 132,
+"topic": "B-biological-classification/0"
+},
+{
+"n": 133,
+"topic": "B-organisms-and-populations/2"
+},
+{
+"n": 134,
+"topic": "B-molecular-basis-of-inheritance/1"
+},
+{
+"n": 135,
+"topic": "B-human-health-and-disease/2"
+},
+{
+"n": 136,
+"topic": "B-biotechnology-principles-and-processes/1"
+},
+{
+"n": 137,
+"topic": "B-biomolecules/3"
+},
+{
+"n": 138,
+"topic": "B-human-reproduction/0"
+},
+{
+"n": 139,
+"topic": "B-animal-kingdom/1"
+},
+{
+"n": 140,
+"topic": "B-cell-the-unit-of-life/0"
+},
+{
+"n": 141,
+"topic": "B-sexual-reproduction-in-flowering-plants/3"
+},
+{
+"n": 142,
+"topic": "B-animal-kingdom/1"
+},
+{
+"n": 143,
+"topic": "B-human-health-and-disease/1"
+},
+{
+"n": 144,
+"topic": "B-biotechnology-and-its-applications/0"
+},
+{
+"n": 145,
+"topic": "B-principles-of-inheritance-and-variation/0"
+},
+{
+"n": 146,
+"topic": "B-molecular-basis-of-inheritance/0"
+},
+{
+"n": 147,
+"topic": "B-human-reproduction/1"
+},
+{
+"n": 148,
+"topic": "B-chemical-coordination-and-integration/0"
+},
+{
+"n": 149,
+"topic": "B-biomolecules/2"
+},
+{
+"n": 150,
+"topic": "B-ecosystem/0"
+},
+{
+"n": 151,
+"topic": "B-evolution/0"
+},
+{
+"n": 152,
+"topic": "B-principles-of-inheritance-and-variation/2"
+},
+{
+"n": 153,
+"topic": "B-sexual-reproduction-in-flowering-plants/0"
+},
+{
+"n": 154,
+"topic": "B-sexual-reproduction-in-flowering-plants/1"
+},
+{
+"n": 155,
+"topic": "B-morphology-of-flowering-plants/1"
+},
+{
+"n": 156,
+"topic": "B-human-health-and-disease/1"
+},
+{
+"n": 157,
+"topic": "B-organisms-and-populations/1"
+},
+{
+"n": 158,
+"topic": "B-cell-cycle-and-cell-division/1"
+},
+{
+"n": 159,
+"topic": "B-plant-kingdom/3"
+},
+{
+"n": 160,
+"topic": "B-chemical-coordination-and-integration/0"
+},
+{
+"n": 161,
+"topic": "B-biotechnology-and-its-applications/1"
+},
+{
+"n": 162,
+"topic": "B-plant-kingdom/2"
+},
+{
+"n": 163,
+"topic": "B-molecular-basis-of-inheritance/2"
+},
+{
+"n": 164,
+"topic": "B-biodiversity-and-conservation/1"
+},
+{
+"n": 165,
+"topic": "B-chemical-coordination-and-integration/0"
+},
+{
+"n": 166,
+"topic": "B-animal-kingdom/0"
+},
+{
+"n": 167,
+"topic": "B-human-health-and-disease/1"
+},
+{
+"n": 168,
+"topic": "B-plant-kingdom/1"
+},
+{
+"n": 169,
+"topic": "B-structural-organisation-in-animals/2"
+},
+{
+"n": 170,
+"topic": "B-ecosystem/1"
+},
+{
+"n": 171,
+"topic": "B-photosynthesis-in-higher-plants/1"
+},
+{
+"n": 172,
+"topic": "B-biotechnology-principles-and-processes/0"
+},
+{
+"n": 173,
+"topic": "B-plant-growth-and-development/0"
+},
+{
+"n": 174,
+"topic": "B-molecular-basis-of-inheritance/2"
+},
+{
+"n": 175,
+"topic": "B-structural-organisation-in-animals/2"
+},
+{
+"n": 176,
+"topic": "B-human-reproduction/2"
+},
+{
+"n": 177,
+"topic": "B-microbes-in-human-welfare/0"
+},
+{
+"n": 178,
+"topic": "B-chemical-coordination-and-integration/0"
+},
+{
+"n": 179,
+"topic": "B-biotechnology-principles-and-processes/0"
+},
+{
+"n": 180,
+"topic": "B-organisms-and-populations/0"
+}
+],
+"2026": [
+{
+"n": 1,
+"topic": "P-alternating-current/0",
+"text": "An ac voltage V = 220 sin(2 × 103t) Volt is applied to a series LCR circuit. Then the current amplitude in this circuit is: (Given : L = 10 mH, C = 25 F, R = 100 ) (1) 11.0 A (2) 22.0 A (3) 2.2 A (4) 5.5 A"
+},
+{
+"n": 2,
+"topic": "P-kinetic-theory/2",
+"text": "The mean free path of molecules in an ideal gas A is half that of another ideal gas B. The diameter of the spherical molecules of gas A is twice the diameter of the molecules of B. If number densities of the gases A and B are nA and nB, respectively, the correct option is: (1) 1 4 A B n n = (2) 1 2 A B n n = (3) nA = nB (4) nA = 2nB"
+},
+{
+"n": 3,
+"topic": "P-oscillations/0",
+"text": "A cylindrical cork of uniform density floats in a liquid of density 1 . If the cork is depressed slightly and released, it oscillates harmonically with time period T. If the same cork floats in another liquid of density 2 , then the similar oscillation has time period 2T. The value of 2 1 /   is: (1) 1/2 (2) 1/4 (3) 4 (4) 2"
+},
+{
+"n": 4,
+"topic": "P-oscillations/1",
+"text": "Consider a spring-mass simple harmonic oscillator in one dimension. The mass of the particle is m kg and the spring constant is k Nm–1. At a given instant, the extension of the spring is x-meter and the speed of the particle is v ms–1. On the x - v plane, if the graph of v as a function of x is a circle, then the correct option is: (1) k = m2 (2) k m = (3) 1 k m = (4) k = m"
+},
+{
+"n": 5,
+"topic": "P-thermodynamics/0",
+"text": "In an adiabatic expansion, the temperature of one mole of an ideal monatomic gas ( = 5/3) decreases from 60 K to 50 K. The work done by the gas in the process is: (Take the universal gas constant as R = 8.3 J mol–1 K–1) (1) 124.5 J (2) 166 J (3) 41.5 J (4) 83 J"
+},
+{
+"n": 6,
+"topic": "P-electromagnetic-waves/1",
+"text": "The following table presents the part of the electromagnetic spectrum and their corresponding major applications. Part of the electromagnetic spectrum Applications P. Microwave I. For purifying the water Q. UV rays II. For warming the food R. Gamma rays III. For AM and FM communication systems S. Radio wave IV. For treating the Cancer cells The correct option is: (1) P-II, Q-I, R-IV, S-III (2) P-II, Q-IV, R-III, S-I (3) P-I, Q-II, R-III, S-IV (4) P-I, Q-IV, R-II, S-III"
+},
+{
+"n": 7,
+"topic": "P-electrostatic-potential-and-capacitance/2",
+"text": "A unit positive point charge is taken slowly through an infinitesimally thin tube that is inside a charged dielectric sphere of radius R, having uniform positive charge density , as shown in the figure. The initial and final positions of the charge are marked by A and B at distance 2R and 3R respectively, from the centre of the sphere. In this process, the magnitude of the total work done on the point charge is 2 0   R n . The value of n is : (0 is the permittivity of vacuum) (1) 9 (2) 18 (3) 2 (4) 6"
+},
+{
+"n": 8,
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"text": "A beam of light falls on a metal surface such that photo-electrons are generated. If power of the light source starts to decrease linearly with time t, then variation of the photocurrent I and magnitude of the stopping potential |V| with time is best represented by: (1) (2) (3) (4)"
+},
+{
+"n": 9,
+"topic": "P-work-energy-and-power/1",
+"text": "Bob B of mass m at rest is hanging vertically from the ceiling via a massless string of length 10 m, as shown in the figure. Point mass A of mass m travelling horizontally with speed 10 ms–1 hits bob B elastically. The bob B rises h meter after the collision. Taking the acceleration due to gravity g = 10 ms–2 and neglecting the size of the bob, the value of h is: (1) 5 (2) 2.5 (3) 8 (4) 7"
+},
+{
+"n": 10,
+"topic": "P-kinetic-theory/1",
+"text": "An ideal gas is made of polyatomic molecules. Each of the molecules has three translational, three rotational and f number of vibrational modes. If the ratio of heat capacities CP/CV of the gas is 8/7, then the value of f is: (1) 2 (2) 1 (3) 4 (4) 3"
+},
+{
+"n": 11,
+"topic": "P-mechanical-properties-of-fluids/1",
+"text": "In the measurement of viscosity of liquids using terminal velocity experiment, spherical balls of same radius but having different densities are used. The variation of the terminal velocity (v) with the ratio of density of spherical ball () to density of the liquid (), is best represented by: (1) (2) (3) (4)"
+},
+{
+"n": 12,
+"topic": "P-gravitation/2",
+"text": "In a solar system, the time-period of revolution of a planet tracing a circular orbit of radius R is proportional to: (1) R2 (2) R3 (3) R1/2 (4) R3/2"
+},
+{
+"n": 13,
+"topic": "P-system-of-particles-and-rotational-motion/0",
+"text": "A solid sphere A of radius R and mass M is attached at a point to a smaller solid sphere B of radius r < R and mass m < M. Assume that the line joining their centres lies along the horizontal. The moment of inertia of the system calculated about a vertical axis passing through the centre of A is IA and that calculated about a vertical axis passing through the centre of B is IB. The difference IA – IB is: (1) (m – M)(R – r)2 (2) 0 (3) (M – m)(R + r)2 (4) (m – M)(R + r)2"
+},
+{
+"n": 14,
+"topic": "P-nuclei/1",
+"text": "Consider the following nuclear reaction 234 238 4 U Th He ⎯⎯→ + Take masses of 238U, 234Th and 4He as 238.050 u, 234.043 u and 4.003 u, respectively. The Q value for the reaction, in keV, is: [Given: 1 u = 931.5 MeV c–2] (1) 3736 (2) 3740 (3) 3726 (4) 3730"
+},
+{
+"n": 15,
+"topic": "P-electrostatic-potential-and-capacitance/2",
+"text": "Consider a fixed uniformly charged insulating sphere with radius R and total charge +Q. A point charge –q (q<<Q) with mass m is released from rest at a distance of 3R from the centre of the charged sphere. When the point charge reaches the surface of the sphere, its speed is: (0 is the permittivity of vacuum, neglect gravitational forces). (1) 0 3 Qq mR  (2) 0 4 Qq mR  (3) 0 3 4 Qq mR  (4) 0 2 3 Qq mR "
+},
+{
+"n": 16,
+"topic": "P-current-electricity/0",
+"text": "Consider two circuits, (A) and (B), each having two resistors. One of them has a positive temperature coefficient of resistance, +, while the other one has a negative temperature of coefficient, –, as shown in the figure. The current through these circuits are denoted by IA and IB. At initial temperature, the resistance of the two resistors is R0. As the temperature is increased, the correct option that describes the variation of current in these circuits is: (1) IA increases while IB decreases (2) Both IA and IB remain constant (3) IA remains constant while IB increases (4) IA decreases while IB increases"
+},
+{
+"n": 17,
+"topic": "P-electromagnetic-induction/0",
+"text": "A conducting loop of finite resistance lies on the x – y plane. There is a constant magnetic field in the z direction. The area of the loop varies with time t, as A = A0(1 + sint) in appropriate units. The figure that correctly indicates the qualitative behaviour of the power P dissipated in the loop as a function of time is: (1) (2) (3) (4)"
+},
+{
+"n": 18,
+"topic": "P-dual-nature-of-radiation-and-matter/1",
+"text": "A photon and an electron, each of 20 eV energy, move in free space. The ratio of linear momentum of electron pe to that of photon pPh, e Ph p p is: [Take speed of light = 3 × 108 ms–1, charge of electron = –1.6 × 10–19 C and mass of electron = 9 × 10–31 kg] (1) 225 (2) 275 (3) 2 450 (4) 1 250"
+},
+{
+"n": 19,
+"topic": "P-units-and-measurements/0",
+"text": "Consider that s, kB, b represents Stefan-Boltzmann constant, Boltzmann constant and Wien’s displacement law constant, respectively. The dimension of 1 − s B k b is (1) [L–1T–1K–3] (2) [L–1T–1K–4] (3) [L–1T–1K–2] (4) [L–1K–2]"
+},
+{
+"n": 20,
+"topic": "P-moving-charges-and-magnetism/2",
+"text": "Two infinitely long parallel conducting wires A and B carry currents I and 2I, respectively, in the same direction. The wire A has uniform mass per unit length  and lies on an insulated floor. The wire B is kept fixed at a height h above the floor. The minimum magnitude of h so that the wire A does not rise from the floor is: [g is the acceleration due to gravity and 0 is the permeability of free space.] (1) 2 0 2 I g   (2) 2 0 4 I g   (3) 2 0 2 I g   (4) 2 0I g  "
+},
+{
+"n": 21,
+"topic": "P-ray-optics-and-optical-instruments/0",
+"text": "Which of the following measurements require ‘index correction’? (1) Measurement of focal length of lenses using optical bench (2) Measurement of speed of sound using resonance tube (3) Measurement of resistance of a wire using meter bridge (4) Measurement of gravitational acceleration using simple pendulum"
+},
+{
+"n": 22,
+"topic": "P-electromagnetic-induction/2",
+"text": "Two identical inductors are connected in two different configurations P and Q, where a time varying current I(t) is flowing, as shown in the figure. The induced emf between points a and b for configuration P is EP and that for configuration Q is EQ. The ratio EP/EQ is: [Neglect the effect of mutual inductance.] (1) 1 (2) 2 (3) 1 4 (4) 1 2"
+},
+{
+"n": 23,
+"topic": "P-semiconductor-electronics/0",
+"text": "Three identical p-n junction diodes D1, D2, and D3 are connected across a battery as shown in the figure. If the width of the depletion regions of D1, D2 and D3 are W1, W2 and W3, respectively, then the correct option is: (1) W3 > W2 > W1 (2) W2 > W1 = W3 (3) W1 > W2 > W3 (4) W3 = W1 > W2"
+},
+{
+"n": 24,
+"topic": "P-electrostatic-potential-and-capacitance/3",
+"text": "Three identical capacitors, P, Q and S, each of the capacitance C, are connected to a battery of voltage V, as shown in the figure. If the energy stored in the capacitor P and total energy stored in the system are UP and UT, respectively, then the ratio P T U U is: (1) 1/2 (2) 1/6 (3) 2/3 (4) 1/3"
+},
+{
+"n": 25,
+"topic": "P-system-of-particles-and-rotational-motion/2",
+"text": "A thin horizontal disc is rotating about a vertical axis passing through its fixed centre O. Its angular momentum is LA and LB computed about points A and B, respectively, with OB = 2 × OA. The value of A B L L is: (1) 1 (2) 2 (3) 1 4 (4) 1 2"
+},
+{
+"n": 26,
+"topic": "P-semiconductor-electronics/3",
+"text": "An ideal Zener diode with breakdown voltage of –3 V is reverse biased with a negative input voltage Vi = –5 V. The magnitude of voltage difference between point B and A is: (1) 1 V (2) 0 V (3) 3 V (4) 2 V"
+},
+{
+"n": 27,
+"topic": "P-mechanical-properties-of-fluids/2",
+"text": "Water flows in a streamline motion through a horizontal pipe of circular cross-section as shown in the figure. The pressure difference of water between P and Q is 15 Nm–2. The area of cross-section at P and Q are 40 cm2 and 20 cm2, respectively. The rate of flow of water through the pipe, in cm3s–1, is: [Take density of water = 1000 kg m–3] (1) 300 (2) 400 (3) 100 (4) 200"
+},
+{
+"n": 28,
+"topic": "P-laws-of-motion/0",
+"text": "A particle of mass M moves along a horizontal x axis from x = 0 to x = L. The coefficient of kinetic friction varies as a function of x as k(x) = 0 – x, where 0,  are constants of appropriate dimensions, so that k(L) = 0. The total work done by the frictional force during the motion is n0MgL, where g is the acceleration due to gravity. The value of n is: (1) 1 3 (2) 1 2 (3) 3 (4) 1"
+},
+{
+"n": 29,
+"topic": "P-dual-nature-of-radiation-and-matter/0",
+"text": "A ray of light with wavelength  is incident on three different photoelectric cells namely 1, 2 and 3. The threshold wavelength of these photoelectric cells are 1, 2, and 3, respectively and the magnitude of stopping potentials of these cells are V1, V2 and V3, respectively. The relation between  and threshold wavelengths are 1 < , 2 >  and 3 >> . The correct option is: (1) V1 > V2, V3 = 0 (2) V1 < V2, V3 = 0 (3) V1 = 0, V2 < V3 (4) V1 = 0, V2 > V3"
+},
+{
+"n": 30,
+"topic": "P-atoms/0",
+"text": "Consider that an electron is revolving in an excited state of Hydrogen atom with velocity 5 1 25.6 10 ms−  . The radius of the orbit is x × 10–9 m. The value of x is: [Take the mass of electron to the 9 × 10–31 kg, charge of electron = –1.6 × 10–19 C and 9 2 2 0 1 9 10 Nm C 4 − =   ] (1) 2 (2) 1 (3) 4 (4) 3"
+},
+{
+"n": 31,
+"topic": "P-laws-of-motion/3",
+"text": "A car travels on a circular racetrack of radius 50 m, which is banked at an angle . If the car travels at a speed 10 ms–1, then the wear and tear on its tyres is minimum. Taking the acceleration due to gravity to be 10 ms–2, the value of  is: (1) 1 tan ( 3 / 2) − (2) 1 tan (2 3) − (3) 1 1 tan 5 −      (4) 1 2 tan 5 −     "
+},
+{
+"n": 32,
+"topic": "P-thermodynamics/1",
+"text": "One mole of an ideal monatomic gas undergoes a cyclic process as shown in the figure. The total heat supplied to the gas is: (1) 600 J (2) 800 J (3) 400 J (4) 500 J"
+},
+{
+"n": 33,
+"topic": "P-system-of-particles-and-rotational-motion/1",
+"text": "A frictionless circular wire of unit radius is fixed on the horizontal plane. Two-point particles of unit mass start moving simultaneously from point 2    =     A with identical uniform angular speeds in opposite directions, and meet again at point 2    = −     B . During this time, which of the following figures schematically represent the magnitude of the total linear momentum P of the system, as a function of ? (1) (2) (3) (4)"
+},
+{
+"n": 34,
+"topic": "P-ray-optics-and-optical-instruments/0",
+"text": "The lens combination as shown in the figure, consists of two lenses, L1 and L2, of the focal lengths +10 cm and – 10 cm, respectively. The position of the image formed is: (1) 30 cm to the right of the concave lens (2) 60 cm to the right of the concave lens (3) 20 cm to the left of the concave lens (4) 60 cm to the left of the concave lens"
+},
+{
+"n": 35,
+"topic": "P-gravitation/1",
+"text": "Two planets P1 and P2 with equal mass have radii R1 and R2, respectively, where 1 2 2 R R = . The escape speeds of P1 and P2 are v1 and v2, respectively. Then 2 1 v v is: (1) 2 (2) 2 (3) 1 2 (4) 1"
+},
+{
+"n": 36,
+"topic": "P-electromagnetic-waves/0",
+"text": "An electromagnetic wave travelling in a lossless dielectric medium having a dielectric constant, r = 9, has the electric field, Ex = E0 sin (kz – 2 × 106t) Vm–1 where E0 is the amplitude and k is the wave vector. Among the following options, the incorrect choice is (1) The magnetic field is given by the relation 6 0 sin( 2 10 ) y B B kz t v = − where v is the speed of the electromagnetic wave inside the medium (2) The direction of propagation of the electromagnetic wave is along +z (3) The speed of the electromagnetic wave inside the medium is 108 ms–1 (4) The wavelength of the electromagnetic wave inside the medium is 300 m"
+},
+{
+"n": 37,
+"topic": "P-motion-in-a-straight-line/3",
+"text": "Consider a particle moving along a straight line, whose position as a function of time is given by s(t) = t2 – t + , where  = 1 ms–2,  = 6 ms–1 and  = 5 m. The average speed of the particle, in ms–1 from t = 0 to t = 6 s is: (1) 3 (2) 0 (3) 12 (4) 6"
+},
+{
+"n": 38,
+"topic": "P-atoms/2",
+"text": "In Geiger-Marsden experiment, the number of scattered -particles N() is plotted as a function of scattering angle . Which of the following options represents the correct plot? (1) (2) (3) (4)"
+},
+{
+"n": 39,
+"topic": "P-waves/0",
+"text": "For sound waves, if the number of nodes for the 5th harmonic of an open-ended pipe is n and that for the 9th harmonic of the same pipe with one of its ends closed is m, the ratio n m is (1) 1 (2) 3 5 (3) 5 9 (4) 9 5"
+},
+{
+"n": 40,
+"topic": "P-electromagnetic-induction/2",
+"text": "Consider a long solenoid of length l and radius r. If n is the number of turns per unit length and 0 is the permeability of free space, the inductance of the solenoid is : (1) (0/2)n2r2l (2) 20n2r2l (3) 0n2r2l (4) 0n2r2l"
+},
+{
+"n": 41,
+"topic": "P-moving-charges-and-magnetism/0",
+"text": "A current I0 flows through a metallic circular loop of radius r as shown in the figure. Resistance of the segment ABC is half that of ADC. Magnitude of magnetic field at the centre O of the loop is : (1) 0 0 2 I r (2) 0 0 2   I r (3) 0 0 12 I r (4) 0 0 4 I r"
+},
+{
+"n": 42,
+"topic": "P-thermal-properties-of-matter/4",
+"text": "The temperature of a metallic sphere of radius R is increased by a small amount T. If the linear coefficient of thermal expansion of the metal is , the approximate increase in the volume of the sphere is: (1) 4R3T (2) 6R3T (3) 2R3T (4) 3R3T"
+},
+{
+"n": 43,
+"topic": "P-units-and-measurements/2",
+"text": "One main scale division of a Vernier calliper is equal to 1 mm and the number of divisions on the Vernier scale is 10. When both the jaws touch each other, the Vernier scale shifts to the left of zero of the main scale in such a way that 4th Vernier division coincides with a division of the main scale. If this Vernier calliper measures the length of the wire to be 1 cm, the actual length of the wire is : (1) 1.00 cm (2) 1.04 cm (3) 0.60 cm (4) 0.96 cm"
+},
+{
+"n": 44,
+"topic": "P-ray-optics-and-optical-instruments/2",
+"text": "Consider three media P, Q and R with refractive indices 1, 1.25, and 1.5 respectively. The medium Q having a thickness of 5 cm is placed between extended media P and R as shown in the figure. An object O is placed at the centre of medium Q. If viewed from medium P near the normal direction, the apparent depth of O is h1. For similar observation from medium R, the apparent depth is h2. The value of |h1 – h2|, in cm, is: (1) 2 (2) 3 (3) 0 (4) 1"
+},
+{
+"n": 45,
+"topic": "P-electric-charges-and-fields/1",
+"text": "A point charge Q is placed inside a cavity within a solid isolated conducting sphere. Consider points A, B and C as shown in the figure, where the magnitudes of the electric fields are EA, EB, EC, respectively. The points B and C are at the same distance from the center of the solid sphere. The correct option is : (1) EA = 0, EB > EC (2) EA  0, EB < EC (3) EA = 0, EB = EC (4) EA  0, EB = EC"
+},
+{
+"n": 46,
+"topic": "C-d-and-f-block-elements/1",
+"text": "The lanthanide ion having four unpaired electrons is (Given : Atomic numbers of Ce = 58, Nd = 60, Tb = 65 and Ho = 67) (1) Tb3+ (2) Ho3+ (3) Nd3+ (4) Ce3+"
+},
+{
+"n": 47,
+"topic": "C-electrochemistry/0",
+"text": "The standard electrode potential (E°) for the half-cell reaction Fe3+ + e– → Fe2+ at 298 K is (Given : E°(Fe3+/Fe) = –0.04 V and E°(Fe2+/Fe) = –0.44 V at 298 K) (1) –0.48 V (2) +0.92 V (3) +0.40 V (4) +0.76 V"
+},
+{
+"n": 48,
+"topic": "C-p-block-elements/3",
+"text": "Given below are two statements : Statement-I : Heating NaCl with concentrated H2SO4 and MnO2 results in oxidation of Mn. Statement-II : Heating NaI with concentrated H2SO4 and MnO2 results in reduction of Mn. In light of the above statements, choose the most appropriate answer from the options given below. (1) Statement-I is correct but Statement-II is incorrect (2) Statement-I is incorrect but Statement-II is correct (3) Both Statement-I and Statement-II are correct (4) Both Statement-I and Statement-II are incorrect"
+},
+{
+"n": 49,
+"topic": "C-coordination-compounds/1",
+"text": "The complex which has facial and meridional isomers is (Given : py = pyridine and en = H2N – CH2 – CH2 – NH2) (1) [Co(NH3)4(H2O)2]3+ (2) [Ni(en)2(H2O)2]2+ (3) [Cr(py)3(Cl)3] (4) [Cr(H2O)6]3+"
+},
+{
+"n": 50,
+"topic": "C-organic-chemistry-basic-principles/2",
+"text": "Among the following, the compound having conjugated double bonds is (1) hepta-1,5-diene (2) hepta-1,6-diene (3) hepta-1,3-diene (4) hepta-1,4-diene"
+},
+{
+"n": 51,
+"topic": "C-chemical-bonding-and-molecular-structure/0",
+"text": "Match the species in List-I with their geometry in List-II. List-I List-II A. PCl5 I. Tetrahedral B. BrF5 II. Square Planar C. – 4 BF III. Trigonal bipyramidal D. 2– 4 [Ni(CN) ] IV. Square pyramidal Choose the correct answer from the options given below: (1) A-III, B-I, C-II, D-IV (2) A-III, B-II, C-I, D-IV (3) A-IV, B-III, C-I, D-II (4) A-III, B-IV, C-I, D-II"
+},
+{
+"n": 52,
+"topic": "C-organic-chemistry-basic-principles/3",
+"text": "The amino acid that gives a red-blood colour on treating its sodium fusion extract with sodium nitroprusside is (1) methionine (2) serine (3) leucine (4) threonine"
+},
+{
+"n": 53,
+"topic": "C-chemical-thermodynamics/1",
+"text": "A protein undergoes reversible thermal denaturation from its initial state N to denatured state D according to N D   . At 60ºC, the concentrations of both N and D are equal at equilibrium, and the standard enthalpy change of denaturation is 666 kJ mol–1. The standard entropy change ( Sº  in kJ K–1 mol–1) of the protein upon denaturation at 60ºC is closest to (1) 333.0 (2) 11.1 (3) 2.0 (4) 2000.0"
+},
+{
+"n": 54,
+"topic": "C-chemical-kinetics/1",
+"text": "k 2A B ⎯⎯→ is a zero-order reaction, where 1 1 k 1.0 mol L min − − = . If the initial concentration of A is 2 M, then the time taken to complete 75% of the reaction will be (1) 1.0 min (2) 2.0 min (3) 1.5 min (4) 0.75 min"
+},
+{
+"n": 55,
+"topic": "C-coordination-compounds/1",
+"text": "Given below are two statements: Statement-I : [Fe(ox)3]3– is chiral. Statement-II : trans – [Cr(H2O)2(ox)2]– is chiral. (Given : oxH2 = HOOC – COOH) In light of the above statements, choose the most appropriate answer from the options given below: (1) Statement-I is correct but Statement-II is incorrect (2) Statement-I is incorrect but Statement-II is correct (3) Both Statement-I and Statement-II are correct (4) Both Statement-I and Statement-II are incorrect"
+},
+{
+"n": 56,
+"topic": "C-d-and-f-block-elements/0",
+"text": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Generally, 3d transition metals have high melting points. Reason R: Involvement of 3d-electrons in addition to 4s-electrons in the interatomic metallic bonding. In light of the above statements, choose the most appropriate answer from the options given below: (1) A is correct but R is not correct. (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct and R is NOT the correct explanation of A"
+},
+{
+"n": 57,
+"topic": "C-coordination-compounds/0",
+"text": "Among the species given below, the spin-only magnetic moment is highest for (Given: Atomic number of Ti = 22, Mn = 25, Fe = 26 and Co = 27) (1)   3 3 6 Co(NH ) + (2)   3 2 6 Ti(H O) + (3)   3 6 Mn(CN) − (4)   3 6 Fe(CN) − - 32 - NEET (UG)-2026 (Re-Examination) (Code-60)"
+},
+{
+"n": 58,
+"topic": "C-coordination-compounds/0",
+"text": "According to crystal field theory, the correct order of ligands with respect to their decreasing order of field strength is (1) Cl– > H2O > NH3 > CO (2) Cl– > NH3 > H2O > CO (3) CO > NH3 > H2O > Cl– (4) CO > H2O > NH3 > Cl–"
+},
+{
+"n": 59,
+"topic": "C-coordination-compounds/2",
+"text": "In potash alum, the ratio of K+ and 2 4 SO − ions is (1) 2 : 3 (2) 3 : 2 (3) 1 : 2 (4) 2 : 1"
+},
+{
+"n": 60,
+"topic": "C-classification-of-elements-and-periodicity/1",
+"text": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. Assertion A: The first ionization enthalpy of O is lower than that of N and F. Reason R: The loss of an electron from O leads to stable half-filled p orbital. In light of the above statements, choose the most appropriate answer from the options given below: (1) A is correct but R is not correct. (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct and R is NOT the correct explanation of A"
+},
+{
+"n": 61,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/2",
+"text": "Given below are two statements: Statement-I : Oxidation of p-nitrotoluene with acidic KMnO4 gives an acid that is stronger than benzoic acid. Statement-II : Reduction of p-nitrotoluene with Sn/HCl followed by neutralization gives an amine that is more basic than aniline. In light of the above statements, choose the most appropriate answer from the options given below. (1) Statement-I is correct but Statement-II is incorrect (2) Statement-I is incorrect but Statement-II is correct (3) Both Statement-I and Statement-II are correct (4) Both Statement-I and Statement-II are incorrect"
+},
+{
+"n": 62,
+"topic": "C-organic-chemistry-basic-principles/0",
+"text": "The following carbocation is stabilized by the interaction of the empty p orbital with (1) empty * and filled  orbitals (2) empty * and empty * orbitals (3) filled  and filled  orbitals (4) empty  and empty * orbitals"
+},
+{
+"n": 63,
+"topic": "C-structure-of-atom/0",
+"text": "Consider the following schematic plots of orbital wavefunction (r) against distance (r) from the nucleus. The figure representing two radial nodes in the orbital is (1) C (2) D (3) A (4) B"
+},
+{
+"n": 64,
+"topic": "C-equilibrium/4",
+"text": "The correct order of solubility of the given salts in water at 298 K is Salt Ksp at 298 K AgBr 5.0 × 10–13 Zn(OH)2 1.0 × 10–15 Hg2Cl2 1.3 × 10–18 (1) Hg2Cl2 > AgBr > Zn(OH)2 (2) Zn(OH)2 > AgBr > Hg2Cl2 (3) Hg2Cl2 > Zn(OH)2 > AgBr (4) AgBr > Zn(OH)2 > Hg2Cl2"
+},
+{
+"n": 65,
+"topic": "C-coordination-compounds/2",
+"text": "A 1 : 3 electrolyte in an aqueous solution is (1) [Co(NH3)6]Cl3 (2) [Co(NH3)3(NO2)3] (3) [CoCl2(NH3)4]Cl (4) [CoCl(NH3)5]Cl2"
+},
+{
+"n": 66,
+"topic": "C-biomolecules-chemistry/1",
+"text": "The correct statement about peptides and proteins is (1) In -pleated sheet structures, peptide chains are held together by intermolecular hydrogen bonds (2) In -helices, the polypeptide chain is twisted into a left-handed screw (helix) through intramolecular hydrogen bonds (3) Tertiary structure of proteins has two or more polypeptide subunits (4) Only the proteins having a quaternary structure are biologically active"
+},
+{
+"n": 67,
+"topic": "C-haloalkanes-and-haloarenes/1",
+"text": "One of the products formed in the following reaction is (1) (2) (3) (4)"
+},
+{
+"n": 68,
+"topic": "C-practical-chemistry/1",
+"text": "In an acidic medium, 10 mL of 0.25 M oxalic acid is titrated with KMnO4 solution. If the volume of KMnO4 solution required to reach end point is 10 mL, the strength of the KMnO4 solution is (1) 0.25 M (2) 0.15 M (3) 0.10 M (4) 0.20 M"
+},
+{
+"n": 69,
+"topic": "C-hydrocarbons/2",
+"text": "Consider the following reaction sequences and choose the correct option. (1) M and N are geometrical isomers (2) M and N are stereoisomers (3) K and L are geometrical isomers (4) K and L are enantiomers"
+},
+{
+"n": 70,
+"topic": "C-chemical-bonding-and-molecular-structure/3",
+"text": "Arrange the following compounds in the increasing order of polarity A. CH3CH2OCH2CH3 B. CH3CH2OH C. CH3COCH3 D. CH3COOH Choose the correct answer from the options given below. (1) C < A < B < D (2) A < C < B < D (3) A < B < C < D (4) C < A < D < B"
+},
+{
+"n": 71,
+"topic": "C-chemical-thermodynamics/2",
+"text": "Consider the reversible processes for 1.0 mol of an ideal gas as shown in the figure. w1, w2, w3 and w4 represent work done (in calories) in the processes 1, 2, 3 and 4, respectively; U2 and 4 U  are changes in the internal energy for the processes 2 and 4, respectively. [use R = 2 cal K–1 mol–1] The correct option is (1) 2 1 2 1 1 V w w 2Tln V + = (2) 1 2 3 4 w w w w 0 + + + = (3) 2 4 1 3 1 2 1 3 V V w w 2TIn 2T In V V + = − − (4) 2 4 2 4 w w U U + =  −"
+},
+{
+"n": 72,
+"topic": "C-d-and-f-block-elements/2",
+"text": "The green paramagnetic species formed by heating KMnO4 at 513 K is (1) MnO (2) KO2 (3) K2MnO4 (4) Mn3O4"
+},
+{
+"n": 73,
+"topic": "C-some-basic-concepts-of-chemistry/0",
+"text": "The numbers 17.0145 and 21.0235 were rounded to three figures after the decimal point. The resulting numbers, respectively, are (1) 17.014 and 21.024 (2) 17.015 and 21.024 (3) 17.014 and 21.023 (4) 17.015 and 21.023"
+},
+{
+"n": 74,
+"topic": "C-hydrocarbons/1",
+"text": "Given below are two statements : Statement I : trans-But-2-ene upon treatment with Br2 in CCl4 gives the following product. Statement II : cis-But-2-ene upon treatment with alkaline KMnO4 gives the following product. - 40 - NEET (UG)-2026 (Re-Examination) (Code-60) In the light of the above statements, choose the most appropriate answer from the options given below. (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 75,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"text": "Consider the following reaction, and choose the correct option. (1) On treatment with bromine water, compound P gives a white precipitate (2) Compound P is obtained by the hydrogenation of benzoyl chloride with Pd on BaSO4 (3) On treating compound P with saturated NaHCO3 solution, brisk effervescence is observed (4) Compound P can be prepared by treating benzene with anhydrous AlCl3 and CH3COCl"
+},
+{
+"n": 76,
+"topic": "C-biomolecules-chemistry/2",
+"text": "Match the vitamins in List I with their sources in List II List I List II A. vitamin A I. meat B. vitamin B12 II. sunflower oil C. vitamin E III. green leafy vegetables D. vitamin K IV. carrots Choose the correct answer from the options given below. (1) A-IV, B-II, C-I, D-III (2) A-III, B-I, C-IV, D-II (3) A-II, B-III, C-IV, D-I (4) A-IV, B-I, C-II, D-III"
+},
+{
+"n": 77,
+"topic": "C-some-basic-concepts-of-chemistry/1",
+"text": "The amount of carbon dioxide evolved upon complete combustion of 116 g of n-butane is (Given: atomic mass in amu H = 1, C = 12 and O = 16) (1) 176 g (2) 362 g (3) 352 g (4) 322 g"
+},
+{
+"n": 78,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"text": "The compound that CANNOT be obtained from the aldol condensation reaction shown below, is (1) (2) (3) (4)"
+},
+{
+"n": 79,
+"topic": "C-p-block-elements/0",
+"text": "The correct statement is (1) Magnesium has a maximum covalency of four. (2) Aluminium has five valence orbitals. (3) Boron has a maximum covalency of four. (4) Beryllium has three valence orbitals."
+},
+{
+"n": 80,
+"topic": "C-coordination-compounds/2",
+"text": "The formula of tetraammineaquachloridocobalt(III) chloride is (1) [Co(NH3)4(H2O)Cl]Cl (2) [Co(NH3)4(H2O)Cl]Cl2 (3) [Co(NH3)4Cl2] × H2O (4) [Co(NH3)4]Cl3 × H2O"
+},
+{
+"n": 81,
+"topic": "C-solutions/0",
+"text": "Assertion A: For an ideal solution formed by mixing liquids P and Q, mix H = 0 and mix V = 0 Reason R: No interactions occur between P and Q In the light of the above statements, choose the most appropriate answer from the options given below. (1) A is correct but R is not correct (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct but R is NOT the correct explanation of A"
+},
+{
+"n": 82,
+"topic": "C-amines/0",
+"text": "Identify the reactions which give aniline as the major product. Choose the correct answer from the options given below. (1) A and C only (2) C and D only (3) A and B only (4) B and D only"
+},
+{
+"n": 83,
+"topic": "C-redox-reactions/0",
+"text": "The correct decreasing order of oxidation state of the underlined atom in each molecule is (1) PbO2 > N2O3 > SO3 (2) P4O6 > Cl2O7 > AlH3 (3) P4O10 > SO3 > H2O (4) N2O5 > Al2O3 > H2S"
+},
+{
+"n": 84,
+"topic": "C-aldehydes-ketones-and-carboxylic-acids/0",
+"text": "For the following reaction sequence, choose the correct option (1) If P gives a carboxylic acid on acidification, Q gives a poisonous gas on exposure to air and light (2) Both P and Q are carbonyl compounds (3) If P is the sodium salt of a carboxylic acid, Q is a primary alcohol (4) P and Q are aromatic compounds"
+},
+{
+"n": 85,
+"topic": "C-chemical-thermodynamics/1",
+"text": "Two moles of an ideal gas undergo free expansion from 10 L to 100 L at 300 K. The values of Ssystem and Ssurroundings are (R is universal gas constant) (1) Ssystem = 0; Ssurroundings = 4.606 R (2) Ssystem = 4.606 R; Ssurroundings = 0 (3) Ssystem = 0; Ssurroundings = 0 (4) Ssystem = 4.606 R; Ssurroundings = – 4.606 R"
+},
+{
+"n": 86,
+"topic": "C-chemical-kinetics/2",
+"text": "For an elementary chemical reaction, the Arrhenius plot is given below. If the energy of activation is 6.64 kJ mol–1 and R = 8.3 J K–1 mol–1, the temperature at which the rate constant becomes e2 min–1, is (1) 200 K (2) 250 K (3) 125 K (4) 150 K"
+},
+{
+"n": 87,
+"topic": "C-solutions/0",
+"text": "Consider the following statements about the solutions formed by mixing two liquids. A. An ideal solution thus formed obeys Raoult’s law throughout the composition range. B. Mixture of chloroform and acetone shows negative deviation from Raoult’s law. C. Mixture of aniline and phenol shows positive deviation from Raoult’s law. (1) A only (2) A and C only (3) A and B only (4) B and C only"
+},
+{
+"n": 88,
+"topic": "C-chemical-bonding-and-molecular-structure/2",
+"text": "The highest occupied molecular orbital for Ne2 is (1) * 2p  (2) * 2p  (3) 2p  (4) 2p "
+},
+{
+"n": 89,
+"topic": "C-electrochemistry/1",
+"text": "For a salt XY, which is a strong electrolyte, the plot of m  versus c has a slope of –90.0 S cm2 mol–3/2 L1/2 at 298 K. At 0.01 M concentration of XY, the value of m  is 145.0 S cm2 mol–1. The limiting molar conductivity of Y– ion ( 0 Y−  , in S cm2 mol–1) at 298 K will be (Given : 0 X+  = 74.0 S cm2 mol–1) (1) 90.0 (2) 76.0 (3) 80.0 (4) 100.0"
+},
+{
+"n": 90,
+"topic": "C-classification-of-elements-and-periodicity/1",
+"text": "Among the following options, the correct trend in the electron gain enthalpy is (1) Cl > F > Br > I (2) I > Br > Cl > F (3) F > Cl > Br > I (4) Br > Cl > F > I"
+},
+{
+"n": 91,
+"topic": "B-cell-cycle-and-cell-division/0",
+"text": "Given below are two statements : Statement I : Chromosomes are fully condensed at the end of prophase I. Statement II : Meiosis I resembles mitosis. In the light of the above statements, choose the most appropriate answer from the options given below : (1) Statement I is correct, but Statement II is false (2) Statement I is incorrect, but Statement II is true (3) Both Statement I and Statement II are true (4) Both Statement I and Statement II are false"
+},
+{
+"n": 92,
+"topic": "B-animal-kingdom/1",
+"text": "Which of the following is not a characteristic of chordates? (1) Absence of gills (2) Presence of post anal part (tail) (3) Presence of notochord (4) Central nervous system is dorsal"
+},
+{
+"n": 93,
+"topic": "B-morphology-of-flowering-plants/0",
+"text": "Phyllotaxy is the pattern of arrangement of ________. (1) fruits (2) sepals (3) leaves (4) flowers"
+},
+{
+"n": 94,
+"topic": "B-chemical-coordination-and-integration/0",
+"text": "Which one of the following statements is incorrect? (1) Glucagon stimulates glycogenolysis (2) -cells of pancreas secrete insulin (3) -cells of pancreas secrete glucagon (4) -cells of pancreas secrete insulin"
+},
+{
+"n": 95,
+"topic": "B-cell-the-unit-of-life/1",
+"text": "The plastid that stores xanthophyll is known as __________. (1) aleuroplast (2) amyloplast (3) chloroplast (4) chromoplast"
+},
+{
+"n": 96,
+"topic": "B-biological-classification/2",
+"text": "Match List-I with List-II. List-I List-II A. Fusion of protoplasms between gametes I. Meiosis B. Fusion of two nuclei II. Plasmogamy C. Generation of haploid spores III. Karyogamy Choose the correct answer from the options given below : (1) A-III, B-II, C-I (2) A-I, B-III, C-II (3) A-II, B-III, C-I (4) A-II, B-I, C-III"
+},
+{
+"n": 97,
+"topic": "B-plant-kingdom/3",
+"text": "Given below are two statements: Statement I: In gymnosperms, the male and female gametophytes remain within the sporangia. Statement II: In gymnosperms, seeds are not covered. In the light of the above statements, choose the most appropriate answer from the options given below: (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 98,
+"topic": "B-structural-organisation-in-animals/2",
+"text": "In water, frogs respire using _____________. (1) lungs (2) trachea (3) skin (4) buccal cavity"
+},
+{
+"n": 99,
+"topic": "B-biological-classification/3",
+"text": "Mad cow disease is caused by _______. (1) Aspergillus sp. (2) Mycoplasma sp. (3) prions (4) viroids"
+},
+{
+"n": 100,
+"topic": "B-photosynthesis-in-higher-plants/1",
+"text": "Which of the following statements regarding photorespiration are correct? (a) Do not occur in C3 plants (b) CO2 is consumed and O2 is generated (c) Phosphoglycolate is formed (d) No synthesis of ATP and NADPH Choose the correct answer from the options given below: (1) (b) and (d) only (2) (a) and (b) only (3) (a) and (d) only (4) (c) and (d) only"
+},
+{
+"n": 101,
+"topic": "B-photosynthesis-in-higher-plants/0",
+"text": "Select the correct sequence of experiments that led to a gradual understanding of photosynthesis in green plants. (1) Release of oxygen → production of glucose → absorption spectra of chlorophyll a and b → role of air (2) Production of glucose → role of air → release of oxygen → absorption spectra of chlorophyll a and b (3) Absorption spectra of chlorophyll a and b → production of glucose → release of oxygen → role of air (4) Role of air → release of oxygen → production of glucose → absorption spectra of chlorophyll a and b"
+},
+{
+"n": 102,
+"topic": "B-photosynthesis-in-higher-plants/1",
+"text": "How many turns of Calvin cycle are required for the formation of three molecules of glucose? (1) 1 (2) 18 (3) 6 (4) 3"
+},
+{
+"n": 103,
+"topic": "B-cell-the-unit-of-life/1",
+"text": "Mitochondrial inner membrane encloses ___________ . (1) mucus (2) aqueous humor (3) matrix (4) cytosol"
+},
+{
+"n": 104,
+"topic": "B-body-fluids-and-circulation/0",
+"text": "Which of the following statements is incorrect? (1) Fibrin is produced from fibrinogen (2) Fibrinogen is produced from fibrin (3) Blood coagulates in response to an injury (4) Blood clot consists of fibrins"
+},
+{
+"n": 105,
+"topic": "B-plant-kingdom/2",
+"text": "Sphenopsida class belongs to _____________. (1) gymnosperms (2) pteridophytes (3) bryophytes (4) angiosperms"
+},
+{
+"n": 106,
+"topic": "B-biological-classification/0",
+"text": "Match List-I with List-II. List-I List-II A. Spherical I. Vibrio B. Rod II. Cocci C. Comma III. Spirilla D. Spirillum IV. Bacilli Choose the correct answer from the options given below : (1) A-II, B-I, C-IV, D-III (2) A-II, B-IV, C-I, D-III (3) A-I, B-III, C-II, D-IV (4) A-III, B-II, C-I, D-IV"
+},
+{
+"n": 107,
+"topic": "B-cell-the-unit-of-life/3",
+"text": "Which of the following are characteristics of prokaryotic cells? (a) Ribosomes are made of 50S and 30S subunits (b) They can have plasmids (c) They contain mesosome (d) They have peroxisomes Choose the correct answer from the options given below : (1) (a), (c) and (d) only (2) (a), (b) and (c) only (3) (b) and (c) only (4) (a) and (c) only"
+},
+{
+"n": 108,
+"topic": "B-cell-the-unit-of-life/0",
+"text": "Smooth endoplasmic reticulum ___________ . (1) is actively involved in protein synthesis (2) is a site for the synthesis of carbohydrates (3) has ribosomes attached to its surface (4) is the major site for the synthesis of lipids"
+},
+{
+"n": 109,
+"topic": "B-animal-kingdom/1",
+"text": "Given below are two statements: Statement I : The class name Reptilia refers to creeping or crawling mode of locomotion. Statement II : All organisms belonging to Reptilia have three chambered heart. In the light of the above statements, choose the most appropriate answer from the options given below: (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 110,
+"topic": "B-structural-organisation-in-animals/2",
+"text": "In frogs, the number of pairs of cranial nerves arising from the brain are ______. (1) 10 (2) 12 (3) 6 (4) 9"
+},
+{
+"n": 111,
+"topic": "B-cell-the-unit-of-life/3",
+"text": "Cell theory was formulated by ______________. (1) Singer and Nicolson (2) Antonie Von Leeuwenhoek (3) Schleiden and Schwann (4) Robert Brown"
+},
+{
+"n": 112,
+"topic": "B-chemical-coordination-and-integration/0",
+"text": "Which of the following statements related to pituitary gland are correct? (a) It is divided anatomically into adenohypophysis and neurohypophysis (b) It secretes follicle stimulating hormone (c) It secretes melanocyte stimulating hormone (d) It does not secrete prolactin Choose the correct answer from the options given below : (1) (c) and (d) only (2) (b) and (c) only (3) (a) and (b) only (4) (a), (b) and (c) only"
+},
+{
+"n": 113,
+"topic": "B-biological-classification/0",
+"text": "Which of the following is not a prokaryote? (1) Mycoplasma (2) Fungi (3) Bacteria (4) Blue green algae"
+},
+{
+"n": 114,
+"topic": "B-plant-growth-and-development/2",
+"text": "Length of the stem at time 0 is 20 cm. The arithmetic growth rate is 30 cm per day. What is the length of the stem at the end of the 7th day? (1) 230 cm (2) 460 cm (3) 50 cm (4) 170 cm"
+},
+{
+"n": 115,
+"topic": "B-neural-control-and-coordination/1",
+"text": "Which of the following is not a part of human central neural system? (1) Pia mater (2) Pericardium (3) Arachnoid (4) Dura mater"
+},
+{
+"n": 116,
+"topic": "B-plant-growth-and-development/0",
+"text": "Which of the following plant growth regulators promotes internode elongation prior to flowering in cabbage? (1) Indole butyric acid (2) Ethephon (3) Abscisic acid (4) Gibberellin"
+},
+{
+"n": 117,
+"topic": "B-morphology-of-flowering-plants/1",
+"text": "Match List-I with List-II. List-I List-II A. Marginal placentation I. Argemone B. Axile placentation II. Tomato C. Parietal placentation III. Primrose D. Free central placentation IV. Pea Choose the correct answer from the options given below : (1) A-IV, B-III, C-I, D-II (2) A-IV, B-II, C-I, D-III (3) A-II, B-IV, C-I, D-III (4) A-IV, B-II, C-III, D-I"
+},
+{
+"n": 118,
+"topic": "B-plant-growth-and-development/0",
+"text": "Which of the following plant growth regulators is used as herbicide? (1) Abscisic acid (2) Gibberellin (3) 2, 4-D (4) Kinetin"
+},
+{
+"n": 119,
+"topic": "B-animal-kingdom/0",
+"text": "Given below are two statements : Statement I : When any plane passing through the central axis of the body divides the organism into two identical halves, it is called radial symmetry. Statement II : In phylum Echinodermata, both adults and larvae are radially symmetrical. In the light of the above statements, choose the most appropriate answer from the options given below : (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 120,
+"topic": "B-biomolecules/0",
+"text": "Match List-I with List-II. List-I List-II A. Starch I. Fights infection B. Antibody II. Energy storage C. Concanavalin A III. Glucose transport D. Glut-4 IV. Lectin Choose the correct answer from the options given below : (1) A-II, B-I, C-III, D-IV (2) A-I, B-II, C-III, D-IV (3) A-I, B-II, C-IV, D-III (4) A-II, B-I, C-IV, D-III"
+},
+{
+"n": 121,
+"topic": "B-locomotion-and-movement/1",
+"text": "The number of vertebrae in a human is ________. (1) 26 (2) 206 (3) 7 (4) 12"
+},
+{
+"n": 122,
+"topic": "B-photosynthesis-in-higher-plants/0",
+"text": "Which pigment has absorption peak at 700 nm in the photosynthetic reaction centre PS I (P700)? (1) Xanthophylls (2) Carotenoids (3) Chlorophyll b (4) Chlorophyll a"
+},
+{
+"n": 123,
+"topic": "B-the-living-world/0",
+"text": "Arrange the following taxonomic categories in ascending order. (a) Genus (b) Class (c) Order (d) Phylum (e) Family (f) Kingdom (g) Species Choose the correct answer from the options given below : (1) (g), (c), (d), (b), (e), (a), (f) (2) (f), (c), (b), (g), (d), (e), (a) (3) (g), (a), (e), (c), (b), (d), (f) (4) (a), (c), (d), (g), (f), (b), (e)"
+},
+{
+"n": 124,
+"topic": "B-the-living-world/0",
+"text": "Match List-I with List-II. List-I List-II A. Family I. Sapindales B. Genus II. Dicotyledonae C. Class III. Anacardiaceae D. Phylum IV. Angiospermae E. Order V. Mangifera Choose the correct answer from the options given below : (1) A-II, B-III, C-V, D-I, E-IV (2) A-III, B-V, C-II, D-IV, E-I (3) A-I, B-V, C-II, D-IV, E-III (4) A-II, B-I, C-III, D-IV, E-V"
+},
+{
+"n": 125,
+"topic": "B-biomolecules/3",
+"text": "Arrange the following elements in descending order of their contribution to percentage weight of the human body. (a) Oxygen (b) Carbon (c) Hydrogen (d) Nitrogen Choose the correct answer from the options given below : (1) (b), (c), (d), (a) (2) (b), (a), (c), (d) (3) (a), (b), (c), (d) (4) (c), (a), (b), (d)"
+},
+{
+"n": 126,
+"topic": "B-cell-the-unit-of-life/1",
+"text": "Match List-I with List-II. List-I List-II A. Cristae I. Flat membrane sacs in stroma of chloroplast B. Cisternae II. Infoldings in mitochondria C. Thylakoids III. Cell membrane D. Phospholipid IV. Disc shaped sacs in the Golgi apparatus Choose the correct answer from the options given below: (1) A-II, B-IV, C-III, D-I (2) A-IV, B-III, C-I, D-II (3) A-III, B-IV, C-I, D-II (4) A-II, B-IV, C-I, D-III"
+},
+{
+"n": 127,
+"topic": "B-body-fluids-and-circulation/1",
+"text": "The number of action potentials generated by sino-atrial node (SAN) in a healthy human is _______ per minute. (1) 100 - 110 (2) 120 - 140 (3) 28 - 30 (4) 70 – 75"
+},
+{
+"n": 128,
+"topic": "B-biological-classification/3",
+"text": "Symbiotic association between fungi and algae are called ________. (1) mycorrhiza (2) chrysophytes (3) lichens (4) sponges"
+},
+{
+"n": 129,
+"topic": "B-respiration-in-plants/0",
+"text": "How many molecules of pyruvic acid are produced at the end of glycolysis from 206 molecules of glucose? (1) 103 (2) 412 (3) 206 (4) 309"
+},
+{
+"n": 130,
+"topic": "B-locomotion-and-movement/1",
+"text": "Which of the following represents the correct sequence of arrangement of bones in the lower limb of humans? (1) Femur-patella-tibia-tarsal (2) Femur-tarsal-patella-tibia (3) Femur-tibia-patella-tarsal (4) Patella-femur-tibia-tarsal"
+},
+{
+"n": 131,
+"topic": "B-the-living-world/0",
+"text": "Genus represents __________. (1) a group of closely related species (2) a group of closely related families (3) an individual plant or animal (4) a population of plants and animals"
+},
+{
+"n": 132,
+"topic": "B-cell-cycle-and-cell-division/2",
+"text": "The correct sequence of adult cell cycle phases is ________. (1) G1-S-G2-M (2) S-M-G2-G1 (3) G1-G2-S-M (4) G1-M-G2-S"
+},
+{
+"n": 133,
+"topic": "B-cell-the-unit-of-life/0",
+"text": "Endomembrane system includes _______. (1) mitochondria, chloroplast, peroxisomes and vacuole (2) Golgi complex, chloroplast, peroxisomes and vacuole (3) endoplasmic reticulum, Golgi complex, lysosomes and vacuole (4) endoplasmic reticulum, chloroplast, peroxisomes and vacuole"
+},
+{
+"n": 134,
+"topic": "B-photosynthesis-in-higher-plants/1",
+"text": "Photorespiration reaction catalyzed by RuBisCo is shown below: RuBP + O2 → 3-Phosphoglycerate + X. Identify “X” from the given options: (1) Oxaloacetate (2) Malate (3) Phosphoenolpyruvate (4) 2-Phosphoglycolate"
+},
+{
+"n": 135,
+"topic": "B-morphology-of-flowering-plants/3",
+"text": "Which of the following are characteristic features of Solanaceae family? (a) Flowers are bisexual and actinomorphic (b) Calyx have five sepals and are united (c) Androecium have five stamens and are epipetalous (d) Ovary is inferior Choose the correct answer from the options given below : (1) (a) and (b) only (2) (b), (c) and (d) only (3) (a), (b) and (c) only (4) (d) only"
+},
+{
+"n": 136,
+"topic": "B-human-reproduction/0",
+"text": "Sperm motility is due to ___________. (1) amoeboid movement (2) muscular movement (3) flagellar movement (4) ciliary movement"
+},
+{
+"n": 137,
+"topic": "B-organisms-and-populations/1",
+"text": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : Abingdon tortoise in Galapagos islands became extinct within a decade after goats were introduced. Reason R : Goats were more efficient at browsing than Abingdon tortoise. In the light of the above statements, choose the most appropriate answer from the options given below: (1) A is correct but R is not correct (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct but R is not the correct explanation of A"
+},
+{
+"n": 138,
+"topic": "B-organisms-and-populations/1",
+"text": "Match List-I with List-II. List-I List-II A. Both species are harmed I. Predation B. One species is harmed and the other is benefited II. Mutualism C. Both species are benefited III. Competition D. One is benefited while the other has no effect IV. Commensalism Choose the correct answer from the options given below: (1) A-II, B-I, C-IV, D-III (2) A-III, B-I, C-II, D-IV (3) A-III, B-IV, C-II, D-I (4) A-I, B-II, C-III, D-IV"
+},
+{
+"n": 139,
+"topic": "B-human-reproduction/3",
+"text": "Which of the following structure is not a part of the male reproductive system? (1) Vasa efferentia (2) Infundibulum (3) Rete testis (4) Epididymis"
+},
+{
+"n": 140,
+"topic": "B-morphology-of-flowering-plants/2",
+"text": "Which of the following plant produces non-albuminous seeds? (1) Barley (2) Pea (3) Wheat (4) Maize"
+},
+{
+"n": 141,
+"topic": "B-molecular-basis-of-inheritance/4",
+"text": "Which of the following statements about lac-operon is correct? (1) Genes i, z, y and a share single common promoter (2) Galactose can act as an inducer of lac operon (3) Gene i is constitutively expressed (4) Lactose activates repressor to bind to the operator"
+},
+{
+"n": 142,
+"topic": "B-human-health-and-disease/3",
+"text": "Which of the following is used as an effective sedative and painkiller for treating post-surgery patients? (1) Morphine (2) Anti-retroviral drugs (3) Interferon (4) Antibiotics"
+},
+{
+"n": 143,
+"topic": "B-locomotion-and-movement/1",
+"text": "Which of the following is the correct order of arrangement of vertebrate column from the head to toe? (1) Cervical vertebra, lumbar vertebra, thoracic vertebra, sacrum (2) Cervical vertebra, thoracic vertebra, lumbar vertebra, sacrum (3) Cervical vertebra, thoracic vertebra, sacrum, lumbar vertebra (4) Sacrum, lumbar vertebra, thoracic vertebra, cervical vertebra"
+},
+{
+"n": 144,
+"topic": "B-locomotion-and-movement/0",
+"text": "Muscle contraction is initiated by a signal sent by the central nervous system by the release of _____ . (1) cyclic guanine monophosphate (2) cyclic adenine monophosphate (3) acetyl choline (4) acetyl coenzyme A"
+},
+{
+"n": 145,
+"topic": "B-evolution/0",
+"text": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : Forelimbs of human and bats are homologous. Reason R : Forelimbs of humans and bats have similar anatomical structure. In the light of the above statements, choose the most appropriate answer from the options given below. (1) A is true but R is false (2) A is false but R is true (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are true, but R is not the correct explanation of A"
+},
+{
+"n": 146,
+"topic": "B-principles-of-inheritance-and-variation/2",
+"text": "Given below are two statements : Statement I : Down’s syndrome is caused by the absence of one of the X-chromosomes. Statement II : Turner’s syndrome is caused by the presence of an additional copy of the chromosomes. In the light of the above statements, choose the correct answer from the options given below : (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 147,
+"topic": "B-excretory-products-and-their-elimination/0",
+"text": "Which of the following statements about the reabsorption process in Henle's loop are correct? (a) The descending limb of Henle's loop is permeable to water but almost impermeable to electrolytes. (b) Urine gets concentrated in Henle's loop. (c) Reabsorption of Na+ and water takes place in Henle's loop. (d) Active or passive transport of electrolytes occurs in the ascending limb of Henle's loop. Choose the correct answer from the options given below: (1) (a), (b) and (c) only (2) (a), (b) and (d) only (3) (a) and (b) only (4) (b), (c) and (d) only"
+},
+{
+"n": 148,
+"topic": "B-sexual-reproduction-in-flowering-plants/3",
+"text": "If the diploid chromosome number of typical angiosperm is 36, what would be the chromosome number in its endosperm? (1) 54 (2) 72 (3) 18 (4) 36"
+},
+{
+"n": 149,
+"topic": "B-biodiversity-and-conservation/0",
+"text": "Arrange the following in descending order of number of species in the Amazonian rain forest. (a) Plants (b) Birds (c) Fishes (d) Invertebrates (e) Mammals Choose the correct answer from the options given below : (1) (e) > (b) > (a) > (c) > (d) (2) (b) > (a) > (d) > (c) > (e) (3) (c) > (b) > (d) > (e) > (a) (4) (d) > (a) > (c) > (b) > (e)"
+},
+{
+"n": 150,
+"topic": "B-evolution/1",
+"text": "A population of diploid organisms is at Hardy-Weinberg equilibrium. If the frequency of allele A is 0.1, the frequency of AA is ________. (1) 0.10 (2) 0.99 (3) 0.01 (4) 0.02"
+},
+{
+"n": 151,
+"topic": "B-body-fluids-and-circulation/1",
+"text": "The opening between the right atrium and the right ventricle is guarded by _________. (1) semilunar valve (2) sino-atrial node (3) bicuspid valve (4) tricuspid valve"
+},
+{
+"n": 152,
+"topic": "B-molecular-basis-of-inheritance/2",
+"text": "Which of the following enzymes synthesizes precursor mRNA? (1) RNA polymerase III (2) DNA polymerase (3) RNA polymerase I (4) RNA polymerase II"
+},
+{
+"n": 153,
+"topic": "B-biotechnology-principles-and-processes/1",
+"text": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : In recombinant DNA technology, lysozyme is used for disrupting bacterial cells while cellulase is for plant cells. Reason R : Isolation of genetic material needs disruption of cells. In the light of the above statements, choose the most appropriate answer from the options given below : (1) A is correct but R is not correct (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct but R is not the correct explanation of A"
+},
+{
+"n": 154,
+"topic": "B-human-reproduction/2",
+"text": "Which of the following hormone is not secreted by human placenta? (1) Progesterone (2) LH (3) hCG (4) Estrogen"
+},
+{
+"n": 155,
+"topic": "B-human-health-and-disease/1",
+"text": "Colostrum, secreted by mother during initial days of lactation, is abundant in ________. (1) IgA (2) IgD (3) IgG (4) IgM"
+},
+{
+"n": 156,
+"topic": "B-organisms-and-populations/0",
+"text": "Consider a population of 10 million cells. Given the per-capita birth rate of 0.002 (per unit time) and the per- capita death rate of 0.002 (per unit time), the expected number of cells after 10 generations is ______. (1) 10 million (2) 100 million (3) 1 million (4) 5 million"
+},
+{
+"n": 157,
+"topic": "B-biotechnology-principles-and-processes/0",
+"text": "Given below are two statements : Statement I : Plasmids are autonomously replicating DNA. Statement II : Plasmids are extrachromosomal DNA. In the light of the above statements, choose the most appropriate answer from the options given below : (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 158,
+"topic": "B-biotechnology-principles-and-processes/1",
+"text": "During PCR, primers bind to the DNA strands in the ______step. (1) annealing (2) ligation (3) denaturation (4) extension"
+},
+{
+"n": 159,
+"topic": "B-biotechnology-principles-and-processes/0",
+"text": "Match List-I with List-II. List-I List-II A. Transformation I. Restriction enzyme B. Cloning site II. Transfer DNA to host bacteria C. Selection III. Replication D. Ori IV. Antibiotic Choose the correct answer from the options given below: (1) A-III, B-IV, C-II, D-I (2) A-IV, B-I, C-III, D-II (3) A-II, B-I, C-IV, D-III (4) A-I, B-II, C-IV, D-III"
+},
+{
+"n": 160,
+"topic": "B-evolution/0",
+"text": "Adaptive radiation in placental mammals and Australian Marsupials leading to similarity between distant species is an example of ________. (1) founder effect (2) genetic drift (3) divergent evolution (4) convergent evolution"
+},
+{
+"n": 161,
+"topic": "B-human-reproduction/0",
+"text": "The covering of ovum at ovulation is _________. (1) zona pellucida (2) chorion (3) endometrium (4) zona radiata"
+},
+{
+"n": 162,
+"topic": "B-ecosystem/1",
+"text": "Which of the following statements are Correct ? (a) Energy flow from producers to consumers is unidirectional (b) Energy pyramid can never be inverted (c) Transfer of energy follows the 1% law Choose the correct answer from the options given below : (1) (a) and (c) only (2) (b) and (c) only (3) (a), (b) and (c) (4) (a) and (b) only"
+},
+{
+"n": 163,
+"topic": "B-sexual-reproduction-in-flowering-plants/0",
+"text": "How many theca are present in each lobe of a typical bilobed angiosperm anther ? (1) 8 (2) 12 (3) 2 (4) 6"
+},
+{
+"n": 164,
+"topic": "B-human-health-and-disease/0",
+"text": "Which of the following statements is correct about Plasmodium? (1) Gametocytes develop in mosquito gut (2) Fertilization takes place in mosquito gut (3) Reproduces sexually in liver cells (4) Reproduces sexually in RBCs"
+},
+{
+"n": 165,
+"topic": "B-principles-of-inheritance-and-variation/0",
+"text": "For a person with blood group ‘O’, which of the following is not a possible combination of parents’ blood group genotypes? (1) Father : IBi and Mother : IBi (2) Father : IAIB and Mother : IAi (3) Father : IAi and Mother : IBi (4) Father : IAi and Mother : IAi"
+},
+{
+"n": 166,
+"topic": "B-microbes-in-human-welfare/0",
+"text": "Which of the following is used as a clot buster? (1) Cyclosporin A (2) Statins (3) Streptokinase (4) Penicillin"
+},
+{
+"n": 167,
+"topic": "B-reproductive-health/2",
+"text": "Which of the following disease is not sexually transmitted? (1) Gonorrhoea (2) Genital warts (3) Syphilis (4) Tuberculosis"
+},
+{
+"n": 168,
+"topic": "B-principles-of-inheritance-and-variation/0",
+"text": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : In an experiment, Mendel observed that the F1 progeny plants are all tall and none are dwarf. Reason R : Stem height is a contrasting trait, with tall being dominant and dwarf being recessive. In the light of the above statements, choose the most appropriate answer from the options given below : (1) A is correct but R is not correct (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct but R is not the correct explanation of A"
+},
+{
+"n": 169,
+"topic": "B-reproductive-health/1",
+"text": "The method of directly of injecting a sperm into ovum in assisted reproductive technology is called : (1) Intra cytoplasmic sperm injection (ICSI) (2) Embryo transfer (ET) (3) Gamete intra fallopian transfer (GIFT) (4) Zygote intra fallopian transfer (ZIFT)"
+},
+{
+"n": 170,
+"topic": "B-biotechnology-and-its-applications/0",
+"text": "The inactive form of Bt toxin is converted to the active form in the insect gut _______ (1) by proteases (2) by nucleases (3) due to alkaline pH (4) due to acidic pH"
+},
+{
+"n": 171,
+"topic": "B-organisms-and-populations/0",
+"text": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : The logistic growth model of populations is considered more realistic than the exponential growth model. Reason R : Resources are finite. In the light of the above statements, choose the most appropriate answer from the options given below : (1) A is correct but R is not correct (2) A is not correct but R is correct (3) Both A and R are correct and R is the correct explanation of A (4) Both A and R are correct but R is not the correct explanation of A"
+},
+{
+"n": 172,
+"topic": "B-human-health-and-disease/1",
+"text": "Which of the following are secondary lymphoid organs? (a) Bone marrow (b) Tonsils (c) Spleen (d) Thymus Choose the correct answer from the options given below: (1) (b) and (d) only (2) (a) and (d) only (3) (a) and (b) only (4) (b) and (c) only"
+},
+{
+"n": 173,
+"topic": "B-sexual-reproduction-in-flowering-plants/1",
+"text": "Which of the following in female gametophyte of an angiosperm helps in guiding the pollen tube for fertilizing the eggs? (1) Central cells (2) Polar nucleus (3) Antipodals (4) Synergids"
+},
+{
+"n": 174,
+"topic": "B-human-reproduction/1",
+"text": "Given below are two statements: Statement I : Ovulation is caused by LH surge leading to rupture of Graafian follicles. Statement II: Graafian follicle remaining after ovulation transform into corpus luteum and secretes large amount of estrogen. In the light of the above statements, choose the most appropriate answer from the options given below: (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 175,
+"topic": "B-evolution/2",
+"text": "Given below are two statements : Statement I : Modern Homo sapiens arose in Australia and moved across continents. Statement II : Homo sapiens arose around 75000 to 10000 years ago. In the light of the above statements, choose the most appropriate answer from the options given below : (1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct (3) Both Statement I and Statement II are correct (4) Both Statement I and Statement II are incorrect"
+},
+{
+"n": 176,
+"topic": "B-ecosystem/1",
+"text": "Which of the following are primary consumers in a food chain? (1) Herbivores (2) Carnivores (3) Parasites (4) Predators"
+},
+{
+"n": 177,
+"topic": "B-evolution/0",
+"text": "Which of the following is not evidence for evolution? (1) Embryological support for evolution as proposed by Ernst Heckel (2) Divergent evolution of anatomical structures such as forelimbs (3) Convergent evolution of traits like wings of birds and butterflies (4) Paleontological evidence from fossil records"
+},
+{
+"n": 178,
+"topic": "B-animal-kingdom/0",
+"text": "Sponges exchange O2 with CO2 by __________. (1) tracheal tubes (2) gills (3) simple diffusion over their entire body surfaces (4) moist cuticle"
+},
+{
+"n": 179,
+"topic": "B-chemical-coordination-and-integration/0",
+"text": "Match List-I with List-II. List-I List-II (A) Excess growth hormone (I) Reabsorption of water and electrolytes in kidney (B) Luteinizing hormone (II) Contraction of uterus during child birth (C) Vasopressin (III) Acromegaly (D) Oxytocin (IV) Ovulation Choose the correct answer from the options given below: (1) A-II, B-IV, C-I, D-III (2) A-IV, B-III, C-I, D-II (3) A-III, B-IV, C-II, D-I (4) A-III, B-IV, C-I, D-II"
+},
+{
+"n": 180,
+"topic": "B-evolution/1",
+"text": "Natural selection can lead to _________. (a) stabilisation (b) genetic drift (c) directional change (d) disruption Choose the correct answer from the options given below : (1) (a), (b), (c) and (d) (2) (a) and (c) only (3) (a) only (4) (a), (c) and (d) only"
+}
+]
+}
+}

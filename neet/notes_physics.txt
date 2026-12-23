@@ -1,0 +1,135 @@
+# chapter id, then "topic number: note | note | note". Prefix ! marks a common trap.
+P-units-and-measurements
+0: Same dimensions: work, torque, energy \([ML^2T^{-2}]\); momentum and impulse \([MLT^{-1}]\); stress, pressure and energy density \([ML^{-1}T^{-2}]\) | Planck's constant and angular momentum share \([ML^2T^{-1}]\) | \(1/\sqrt{\mu_0\varepsilon_0}\) is a speed; \(L/R\) and \(RC\) are times | !Dimensions cannot give pure numbers such as ½ or 2π, and cannot separate torque from work
+1: For \(X=a^pb^q/c^r\): \(\frac{\Delta X}{X}=p\frac{\Delta a}{a}+q\frac{\Delta b}{b}+r\frac{\Delta c}{c}\). Errors always add | Multiply or divide: keep the fewest significant figures. Add or subtract: keep the fewest decimal places | !Leading zeros never count; trailing zeros count only after a decimal point
+2: Least count of a screw gauge = pitch ÷ circular divisions | Vernier least count = 1 main division − 1 vernier division | True reading = observed reading − zero error, with its sign | !A negative zero error is added to the reading
+P-motion-in-a-straight-line
+0: \(v=u+at\), \(s=ut+\tfrac12at^2\), \(v^2=u^2+2as\), only for constant acceleration | Distance in the nth second: \(u+\tfrac a2(2n-1)\) | Stopping distance \(=u^2/2a\): double the speed, four times the distance
+1: From rest: \(v=\sqrt{2gh}\), \(t=\sqrt{2h/g}\) | Distances in successive equal times from rest are in the ratio 1 : 3 : 5 : 7 | !At the highest point the velocity is zero but the acceleration is still g downwards
+2: \(v=dx/dt\), \(a=dv/dt=v\,dv/dx\) | Slope of x–t is velocity; slope of v–t is acceleration; area under v–t is displacement | !Set \(v=0\) first, then put that time into the acceleration
+3: Average speed = total distance ÷ total time. Equal halves of distance: \(\frac{2v_1v_2}{v_1+v_2}\) | Equal halves of time: \(\frac{v_1+v_2}{2}\) | Relative velocity: subtract for the same direction, add for opposite directions
+P-motion-in-a-plane
+0: \(R=\frac{u^2\sin2\theta}{g}\), \(H=\frac{u^2\sin^2\theta}{2g}\), \(T=\frac{2u\sin\theta}{g}\) | Range is the same for θ and 90° − θ, and largest at 45° | At the top only \(u\cos\theta\) is left | !Check whether the angle is given from the horizontal or the vertical
+1: \(|\vec A+\vec B|^2=A^2+B^2+2AB\cos\theta\) | Dot product zero means perpendicular; cross product zero means parallel | If \(|A+B|=|A-B|\), the vectors are at 90°
+2: \(a_c=v^2/r=\omega^2r\), towards the centre; \(\omega=2\pi/T\) | Total acceleration \(\sqrt{a_c^2+a_t^2}\) | !In uniform circular motion speed is constant but velocity and acceleration keep changing direction
+3: Shortest time across a river: head straight across, \(t=d/v\) | Shortest path: head upstream with \(\sin\theta=v_r/v\) | Umbrella angle from the vertical: \(\tan\theta=v_{man}/v_{rain}\)
+P-laws-of-motion
+0: Limiting friction \(f=\mu N\); static friction adjusts itself up to this | Angle of repose: \(\tan\theta=\mu\) | Sliding down a rough slope: \(a=g(\sin\theta-\mu\cos\theta)\) | !Test whether the pull beats limiting friction before finding the acceleration
+1: Two hanging masses: \(a=\frac{(m_1-m_2)g}{m_1+m_2}\), \(T=\frac{2m_1m_2g}{m_1+m_2}\) | Treat connected blocks as one mass to get a, then isolate one block to get the tension
+2: Impulse = change in momentum = area under F–t | Gun and shell: \(MV=mv\) | Variable mass: \(F=v\,dm/dt\) | !A ball bouncing back with the same speed changes momentum by 2mv, not 0
+3: Level road: \(v_{max}=\sqrt{\mu rg}\) | Smooth banked road: \(\tan\theta=v^2/rg\) | With friction: \(v_{max}=\sqrt{rg\frac{\mu+\tan\theta}{1-\mu\tan\theta}}\)
+4: Lift accelerating up: apparent weight \(m(g+a)\); down: \(m(g-a)\); free fall: 0 | At constant velocity the apparent weight is just mg | !Action and reaction act on different bodies, so they never cancel
+P-work-energy-and-power
+0: \(W=\vec F\cdot\vec s=Fs\cos\theta\); for a variable force it is the area under F–x | Net work = change in kinetic energy | \(K=p^2/2m\): with equal momentum the lighter body has more kinetic energy
+1: Momentum is conserved in every collision; kinetic energy only in elastic ones | Equal masses in a head-on elastic collision exchange velocities | Coefficient of restitution e = 1 elastic, 0 perfectly inelastic; height after a bounce \(=e^2h\)
+2: \(P=W/t=\vec F\cdot\vec v\) | Pump or turbine: \(P=\frac{mgh}{t}\times\) efficiency | At constant power from rest, \(v\propto t^{1/2}\) and \(s\propto t^{3/2}\)
+3: Spring energy \(\tfrac12kx^2\); double the stretch, four times the energy | \(F=-dU/dx\); stable equilibrium is at minimum U | Spring cut in n equal parts: each has constant nk | Vertical circle on a string: \(\sqrt{5gr}\) needed at the bottom, \(\sqrt{gr}\) at the top
+P-system-of-particles-and-rotational-motion
+0: Ring \(MR^2\), disc \(\tfrac12MR^2\), solid sphere \(\tfrac25MR^2\), hollow sphere \(\tfrac23MR^2\), rod about centre \(\tfrac1{12}ML^2\), about end \(\tfrac13ML^2\) | Parallel axis: \(I=I_{cm}+Md^2\) | Perpendicular axis theorem is only for flat bodies | Radius of gyration \(k=\sqrt{I/M}\)
+1: \(x_{cm}=\frac{\sum m_ix_i}{\sum m_i}\); two bodies: distances from it are inversely as the masses | With no external force the centre of mass keeps its velocity, even after an explosion | !The centre of mass can lie outside the body, as in a ring
+2: \(\vec\tau=\vec r\times\vec F\), \(L=I\omega\), \(\tau=dL/dt\) | No external torque means \(I\omega\) is constant: arms in, spin faster | Balanced rod: total clockwise moment = total anticlockwise moment | !Kinetic energy is not conserved when I changes
+3: Pure rolling: \(v=R\omega\) | \(K=\tfrac12mv^2(1+k^2/R^2)\) | Down a slope \(a=\frac{g\sin\theta}{1+k^2/R^2}\): solid sphere first, then disc, then ring | Mass and radius do not affect the order
+4: \(\omega=\omega_0+\alpha t\), \(\theta=\omega_0t+\tfrac12\alpha t^2\) | \(K_{rot}=\tfrac12I\omega^2=L^2/2I\) | rpm to rad/s: multiply by \(2\pi/60\) | Angular velocity and acceleration point along the axis
+P-gravitation
+0: \(g=GM/R^2\) | Height: \(g_h=g\left(\frac{R}{R+h}\right)^2\); depth: \(g_d=g(1-d/R)\) | g is zero at the centre and largest at the poles | !\(g(1-2h/R)\) is only for h much smaller than R
+1: Escape speed \(\sqrt{2gR}\approx11.2\) km/s; orbital speed \(\sqrt{GM/r}\); near the surface \(v_e=\sqrt2\,v_o\) | Satellite: \(K=\frac{GMm}{2r}\), \(U=-\frac{GMm}r\), \(E=-\frac{GMm}{2r}\) | !Escape speed does not depend on the mass of the body or the launch angle
+2: Orbits are ellipses with the Sun at a focus | Equal areas in equal times, from conservation of angular momentum | \(T^2\propto a^3\) | Fastest at perihelion, slowest at aphelion
+3: \(V=-GM/r\), \(U=-GMm/r\) | Work to raise a mass to height h: \(\frac{mgh}{1+h/R}\); to h = R it is \(\tfrac12mgR\) | Inside a hollow shell the field is zero but the potential is not
+P-mechanical-properties-of-solids
+0: \(Y=\frac{FL}{A\,\Delta L}\), so \(\Delta L\propto L/r^2\) for the same load and material | Bulk modulus \(B=-\frac{\Delta P}{\Delta V/V}\); compressibility = 1/B | Energy per volume = ½ × stress × strain | Steel is more elastic than rubber | !Stress in a hanging wire is W/A even though the support also pulls
+P-mechanical-properties-of-fluids
+0: Excess pressure: drop \(2T/r\), soap bubble \(4T/r\) | Work to blow a bubble \(=8\pi r^2T\) | Capillary rise \(h=\frac{2T\cos\theta}{r\rho g}\) | !A bubble has two surfaces, a drop has one
+1: Stokes: \(F=6\pi\eta rv\) | Terminal speed \(v=\frac{2r^2(\rho-\sigma)g}{9\eta}\propto r^2\) | At terminal speed the net force is zero
+2: \(A_1v_1=A_2v_2\) | \(P+\tfrac12\rho v^2+\rho gh\) = constant: faster flow, lower pressure | Speed from a hole at depth h: \(\sqrt{2gh}\)
+3: \(P=P_0+\rho gh\), independent of the vessel's shape | Pascal: \(F_1/A_1=F_2/A_2\) | Floating: fraction under the surface = ratio of densities | U-tube: heights are inversely as the densities
+P-thermal-properties-of-matter
+0: \(Q=mc\Delta T\), and \(Q=mL\) during melting or boiling | Heat lost = heat gained | !Temperature stays constant while the state changes
+1: \(\frac{dQ}{dt}=\frac{KA\Delta T}{L}\) | Slabs in series add \(L/KA\), like resistors | The rate depends on the temperature difference, not on the actual temperatures
+2: Stefan: \(P=\sigma AeT^4\) | Wien: \(\lambda_mT=b\); hotter bodies peak at shorter wavelengths | !Use kelvin before taking ratios
+3: \(\frac{T_1-T_2}{t}=K\left(\frac{T_1+T_2}2-T_0\right)\) | Valid for small excess temperature | Cooling slows as the body nears the surroundings
+4: \(\Delta L=L\alpha\Delta T\); \(\beta=2\alpha\), \(\gamma=3\alpha\) | Constant difference in rod lengths: \(L_1\alpha_1=L_2\alpha_2\) | Water is densest at 4 °C
+P-thermodynamics
+0: \(\Delta Q=\Delta U+W\) | Isothermal: ΔU = 0; adiabatic: Q = 0; isochoric: W = 0 | Adiabatic: \(PV^\gamma\), \(TV^{\gamma-1}\) constant | !An adiabatic expansion cools the gas
+1: Work = area under the P–V curve; a clockwise cycle gives positive work | Over a complete cycle ΔU = 0, so Q = W | An adiabat is γ times steeper than an isotherm
+2: \(\eta=1-Q_2/Q_1\); Carnot \(\eta=1-T_2/T_1\) | Refrigerator COP \(=\frac{T_2}{T_1-T_2}\) | No engine beats a Carnot engine between the same temperatures | !Temperatures in kelvin
+P-kinetic-theory
+0: \(PV=nRT\); density \(\rho=PM/RT\) | \(v_{rms}=\sqrt{3RT/M}\) | rms : average : most probable = \(\sqrt3:\sqrt{8/\pi}:\sqrt2\) | Mean kinetic energy per molecule \(\tfrac32kT\) depends only on T
+1: Energy per mole \(\tfrac f2RT\) | Monatomic f = 3, γ = 5/3; rigid diatomic f = 5, γ = 7/5 | \(C_P-C_V=R\), \(\gamma=1+2/f\)
+2: \(\lambda=\frac{1}{\sqrt2\,\pi d^2n}\) | It falls as density or molecular size rises
+P-oscillations
+0: \(x=A\sin(\omega t+\phi)\); \(v=\omega\sqrt{A^2-x^2}\); \(a=-\omega^2x\) | \(v_{max}=A\omega\), \(a_{max}=A\omega^2\) | Kinetic and potential energy vary at twice the frequency of x | Velocity leads displacement by 90°, acceleration by 180°
+1: \(T=2\pi\sqrt{m/k}\) | Springs in parallel: k adds; in series: 1/k adds | T does not depend on amplitude or on g
+2: \(T=2\pi\sqrt{l/g}\), independent of mass and small amplitude | In a lift going up with a, use g + a | In free fall it does not oscillate
+P-waves
+0: Open pipe: \(f=nv/2L\), all harmonics | Closed pipe: \(f=(2n-1)v/4L\), odd harmonics only | Same length: open fundamental is twice the closed one
+1: Beat frequency \(=|f_1-f_2|\) | Tightening a string raises its frequency; see whether beats rise or fall to pick the unknown | Doppler: \(f'=f\frac{v\pm v_o}{v\mp v_s}\); approaching raises the pitch
+2: \(v=\sqrt{T/\mu}\), \(f=\frac n{2L}\sqrt{T/\mu}\) | Fundamental = gap between neighbouring resonances of a string | Neighbouring nodes are λ/2 apart
+3: \(y=A\sin(\omega t-kx)\) moves towards +x; \(v=\omega/k=f\lambda\) | Speed of sound in a gas \(\sqrt{\gamma RT/M}\) | !Changing pressure alone does not change the speed of sound
+P-electric-charges-and-fields
+0: \(F=\frac{1}{4\pi\varepsilon_0}\frac{q_1q_2}{r^2}\); in a medium divide by K | \(q=ne\) | Touching identical spheres share charge equally
+1: Point charge \(kq/r^2\); long wire \(\frac{\lambda}{2\pi\varepsilon_0r}\); sheet \(\frac{\sigma}{2\varepsilon_0}\) | Inside a conductor or a charged shell E = 0 | Between parallel wires of opposite charge the fields add
+2: \(\phi=q_{in}/\varepsilon_0\) | Radius and shape of the closed surface do not matter | Zero flux means zero net charge inside, not zero field | Cube with a charge at the centre: \(q/6\varepsilon_0\) per face
+3: \(p=q\times2a\), from − to + | Axial field \(2kp/r^3\), equatorial \(kp/r^3\) | \(\tau=pE\sin\theta\), \(U=-pE\cos\theta\) | Uniform field: torque but no net force
+P-electrostatic-potential-and-capacitance
+0: \(C=\varepsilon_0A/d\) | Parallel: C adds; series: 1/C adds | Series: same charge; parallel: same voltage | Force between isolated plates \(Q^2/2A\varepsilon_0\) does not depend on d
+1: Dielectric filling the gap: C becomes KC | Battery connected: V fixed, Q rises. Battery removed: Q fixed, V falls | A thin metal sheet does not change C; polar molecules have a permanent dipole moment
+2: \(V=kq/r\), \(E=-dV/dr\) | Constant V in a region means E = 0 | n equal drops merging: \(V'=n^{2/3}V\) | No work is done along an equipotential, which is at 90° to E
+3: \(U=\tfrac12CV^2=Q^2/2C\); energy density \(\tfrac12\varepsilon_0E^2\) | Sharing charge between capacitors always loses some energy: \(\frac{C_1C_2}{2(C_1+C_2)}(V_1-V_2)^2\)
+P-current-electricity
+0: \(I=neAv_d\), \(R=\rho L/A\) | Wire stretched n times: resistance becomes \(n^2R\) | Metals: R rises with T; semiconductors and insulators: it falls | !Resistivity depends on the material, not on the length
+1: Junction rule = conservation of charge; loop rule = conservation of energy | n equal resistors: series nR, parallel R/n, ratio n² | Look for points at the same potential before calculating
+2: \(V=E-Ir\) while discharging, \(E+Ir\) while charging | Most power goes to the load when R = r | Parallel cells: \(E=\frac{E_1/r_1+E_2/r_2}{1/r_1+1/r_2}\)
+3: Balanced bridge: P/Q = R/S and no galvanometer current | Metre bridge: \(\frac{R}{S}=\frac{l}{100-l}\) | Swapping cell and galvanometer keeps the balance
+4: \(P=VI=I^2R=V^2/R\) | Rated resistance \(V^2/P\): the bulb with lower wattage has more resistance | In series the lower-wattage bulb is brighter; in parallel the higher
+P-moving-charges-and-magnetism
+0: Long wire \(\frac{\mu_0I}{2\pi r}\); centre of a loop \(\frac{\mu_0NI}{2R}\); solenoid \(\mu_0nI\) | Thick wire: B ∝ r inside, ∝ 1/r outside | One turn rewound into n turns: field at the centre becomes n²B
+1: \(\vec F=q(\vec E+\vec v\times\vec B)\); a magnetic force does no work | \(r=\frac{mv}{qB}=\frac{\sqrt{2mK}}{qB}\); \(f=\frac{qB}{2\pi m}\) does not depend on speed | Undeflected in crossed fields: v = E/B
+2: \(F=BIL\sin\theta\); net force on a closed loop in a uniform field is zero | \(\tau=NIAB\sin\theta\), \(M=NIA\) | Parallel currents attract, opposite currents repel
+3: Ammeter: small shunt in parallel, \(S=\frac{I_gG}{I-I_g}\) | Voltmeter: large series resistance \(R=\frac V{I_g}-G\) | G = current sensitivity ÷ voltage sensitivity
+P-magnetism-and-matter
+0: Diamagnetic: χ small and negative; paramagnetic: small and positive, ∝ 1/T; ferromagnetic: large | \(\mu_r=1+\chi\) | Soft iron: low coercivity, for electromagnets; steel: for permanent magnets
+1: \(M=m\times2l\), \(\tau=MB\sin\theta\), \(U=-MB\cos\theta\) | Work to turn from θ₁ to θ₂: \(MB(\cos\theta_1-\cos\theta_2)\) | A magnet bent changes M: use the straight distance between poles
+2: \(B_H=B\cos\delta\), \(\tan\delta=B_V/B_H\) | Dip is 0° at the magnetic equator and 90° at the poles | Apparent dips in two perpendicular planes: \(\cot^2\delta=\cot^2\delta_1+\cot^2\delta_2\)
+P-electromagnetic-induction
+0: \(e=-N\,d\phi/dt\), \(\phi=BA\cos\theta\) | Lenz: the induced current opposes the change, which is energy conservation | Charge flowed = Δφ/R, independent of time | Eddy currents: brakes and furnaces; laminations reduce them
+1: \(e=Blv\) for a rod moving across the field | Rod turning about one end: \(e=\tfrac12B\omega l^2\) | Force needed at constant speed: \(B^2l^2v/R\)
+2: \(e=-L\,di/dt\), energy \(\tfrac12LI^2\) | Solenoid \(L=\mu_0n^2Al\) | \(M=k\sqrt{L_1L_2}\) | A steady current gives no induced emf; long after switching on, L acts as a plain wire
+P-alternating-current
+0: \(Z=\sqrt{R^2+(X_L-X_C)^2}\), \(X_L=\omega L\), \(X_C=1/\omega C\) | Resonance \(\omega=1/\sqrt{LC}\): Z = R, current largest | \(Q=\frac1R\sqrt{L/C}\), high Q means sharp tuning | !Add \(V_L\), \(V_C\), \(V_R\) as phasors, not as numbers
+1: \(P=V_{rms}I_{rms}\cos\phi\), \(\cos\phi=R/Z\) | \(V_{rms}=V_0/\sqrt2\) | A pure L or C uses no average power
+2: \(\frac{V_s}{V_p}=\frac{N_s}{N_p}=\frac{I_p}{I_s}\) for an ideal transformer | Works only on AC | Efficiency = output power ÷ input power
+P-electromagnetic-waves
+0: \(c=E_0/B_0=1/\sqrt{\mu_0\varepsilon_0}\); in a medium \(v=c/\sqrt{\mu_r\varepsilon_r}\) | E, B and the direction of travel are mutually perpendicular; E and B are in phase | Pressure: I/c if absorbed, 2I/c if reflected
+1: Rising frequency: radio, micro, infrared, visible, UV, X-ray, gamma | Uses: microwave for radar, infrared for remotes, UV for water purifiers | Red has the longest visible wavelength
+2: \(I_d=\varepsilon_0\,d\phi_E/dt\) | Between the plates of a charging capacitor it equals the wire current | It produces a magnetic field just like a real current
+P-ray-optics-and-optical-instruments
+0: \(\frac1f=(\mu-1)\left(\frac1{R_1}-\frac1{R_2}\right)\), \(\frac1f=\frac1v-\frac1u\) | In contact: powers add, \(P=P_1+P_2\) | Cut along the axis: f unchanged; cut perpendicular to it: f doubles | In a liquid of the same μ a lens disappears
+1: \(\delta=i+e-A\); at minimum deviation i = e, r = A/2 | \(\mu=\frac{\sin\frac{A+\delta_m}2}{\sin\frac A2}\); thin prism \(\delta=(\mu-1)A\) | Violet bends most
+2: \(\mu_1\sin i=\mu_2\sin r\) | Total internal reflection: from denser to rarer and i > C, with \(\sin C=1/\mu\) | Real depth ÷ apparent depth = μ | Frequency never changes on refraction
+3: Telescope: \(m=f_o/f_e\), length \(f_o+f_e\) | Microscope: \(m\approx\frac L{f_o}\cdot\frac D{f_e}\) | A big objective gives more light and better resolution
+4: \(\frac1f=\frac1v+\frac1u\), \(f=R/2\), \(m=-v/u\) | Convex mirrors always give a virtual, small, upright image | A mirror's focal length does not change in water
+5: Short sight: concave lens, P = −1/far point (m) | Long sight: convex lens | Near point 25 cm for a normal eye
+P-wave-optics
+0: Fringe width \(\beta=\lambda D/d\) | In a medium β becomes β/μ | \(\frac{I_{max}}{I_{min}}=\left(\frac{\sqrt{I_1}+\sqrt{I_2}}{\sqrt{I_1}-\sqrt{I_2}}\right)^2\) | Same screen width: \(n_1\lambda_1=n_2\lambda_2\)
+1: Single slit minima: \(a\sin\theta=n\lambda\) | Central maximum has angular width \(2\lambda/a\), twice the others | Resolving limit of a telescope \(1.22\lambda/D\)
+2: Malus: \(I=I_0\cos^2\theta\); unpolarised light through one polaroid is halved | Brewster: \(\tan i_B=\mu\), reflected and refracted rays at 90° | \(i_B\) lies between 45° and 90° going into a denser medium
+3: Each point on a wavefront sends out secondary wavelets | Point source: spherical; far source: plane; slit source: cylindrical | Coherent sources keep a constant phase difference
+P-dual-nature-of-radiation-and-matter
+0: \(K_{max}=h\nu-\phi=eV_0\) | Intensity changes the photocurrent, not the stopping potential | Slope of V₀–ν is h/e for every metal | !No emission below the threshold frequency, however bright the light
+1: \(\lambda=\frac hp=\frac h{\sqrt{2mK}}\) | Electron through V volts: \(\lambda=\frac{12.27}{\sqrt V}\) Å | Same λ means same momentum; same K means the lighter particle has the longer λ
+2: \(E=h\nu=\frac{1240\text{ eV nm}}{\lambda}\), \(p=h/\lambda\) | Photons per second = P/hν | X-ray cut-off \(\lambda_{min}=hc/eV\)
+P-atoms
+0: \(E_n=-13.6\frac{Z^2}{n^2}\) eV, \(r_n=0.53\frac{n^2}Z\) Å, \(v\propto Z/n\) | \(K=-E\), \(U=2E\) | \(L=nh/2\pi\) | First excited state means n = 2
+1: \(\frac1\lambda=RZ^2\left(\frac1{n_1^2}-\frac1{n_2^2}\right)\) | Lyman (to 1) ultraviolet, Balmer (to 2) visible, Paschen (to 3) infrared | Lines from level n: \(n(n-1)/2\)
+2: Most α-particles pass straight through: the atom is mostly empty | Closest approach \(r_0=\frac{1}{4\pi\varepsilon_0}\frac{2Ze^2}{K}\) | Backward scattering shows a tiny, heavy, positive nucleus
+P-nuclei
+0: \(N=N_0\left(\tfrac12\right)^{t/T}\), \(T=0.693/\lambda\), mean life 1/λ | α: A − 4, Z − 2; β⁻: Z + 1; γ: no change | 1/16 left means four half-lives
+1: \(E=\Delta m\,c^2\), 1 u = 931 MeV | Binding energy per nucleon peaks near iron (about 8.8 MeV) | Fission and fusion both move towards higher binding energy per nucleon
+2: \(R=R_0A^{1/3}\), \(R_0=1.2\) fm | Density is the same for all nuclei | Volume ∝ A
+P-semiconductor-electronics
+0: Forward bias narrows the depletion layer, reverse bias widens it | Barrier about 0.7 V in Si, 0.3 V in Ge | Drift and diffusion currents balance when there is no bias | Ideal diode: a closed switch one way, open the other
+1: NAND and NOR are universal | NOT after OR = NOR; NOT after AND = NAND | De Morgan: \(\overline{A+B}=\bar A\cdot\bar B\), \(\overline{A\cdot B}=\bar A+\bar B\)
+2: n-type: pentavalent dopant (P, As, Sb), electrons are majority; p-type: trivalent (B, Al, In) | \(n_en_h=n_i^2\) | !Doped crystals are still electrically neutral
+3: Zener: reverse breakdown, used as a voltage regulator | Photodiode: reverse bias; LED: forward bias; solar cell: no bias | A photodiode detects light only if hν > band gap
+4: Half wave: output frequency = f; full wave: 2f | The capacitor filter removes the ripple | Centre-tapped rectifier uses two diodes, a bridge uses four
+5: Not in the current NCERT book, but asked in older papers | \(I_E=I_B+I_C\), \(\beta=I_C/I_B\) | Common-emitter voltage gain \(\beta R_C/R_B\), output 180° out of phase | As a switch it works in cut-off and saturation

@@ -1,0 +1,81 @@
+# Section of the current NCERT book that teaches each topic, assigned by reading the headings.
+# chapter-id: one entry per topic in taxonomy order. "-" = the current books do not cover it.
+B-the-living-world: 1.1
+B-biological-classification: 2.1 2.2 2.3 2.6
+B-plant-kingdom: 3.1 3.2 3.3 3.4 3.1
+B-animal-kingdom: 4.2 4.2.11
+B-morphology-of-flowering-plants: 5.3 5.5 5.6 5.9
+B-anatomy-of-flowering-plants: 6.1 6.2 -
+B-structural-organisation-in-animals: - - 7.2 -
+B-cell-the-unit-of-life: 8.5.3 8.5.4 8.5.10 8.4 8.5.7
+B-biomolecules: 9.4 9.5 9.8 9.2
+B-cell-cycle-and-cell-division: 10.4 10.2 10.1
+B-photosynthesis-in-higher-plants: 11.6 11.7.2 11.10
+B-respiration-in-plants: 12.2 12.4.1 12.4.2
+B-plant-growth-and-development: 13.4 - 13.1.3
+B-breathing-and-exchange-of-gases: 14.2 14.3 14.6
+B-body-fluids-and-circulation: 15.1 15.3.1 15.6
+B-excretory-products-and-their-elimination: 16.2 16.5
+B-locomotion-and-movement: 17.2.2 17.3 17.5
+B-neural-control-and-coordination: 18.3 18.4 -
+B-chemical-coordination-and-integration: 19.2 19.2.2 19.4
+B-sexual-reproduction-in-flowering-plants: 1.2.1 1.2.2 1.2.3 1.3
+B-human-reproduction: 2.3 2.4 2.5 2.1
+B-reproductive-health: 3.2 3.5 3.3
+B-principles-of-inheritance-and-variation: 4.2 4.3.3 4.8
+B-molecular-basis-of-inheritance: 5.1 5.2 5.5 5.7 5.8.1 5.9
+B-evolution: 6.3 6.7 6.9
+B-human-health-and-disease: 7.1 7.2 7.3 7.5
+B-microbes-in-human-welfare: 8.2 8.3
+B-biotechnology-principles-and-processes: 9.2.1 9.3 9.3.5
+B-biotechnology-and-its-applications: 10.1 10.2 10.4
+B-organisms-and-populations: 11.1.1 11.1.4 11.1.3
+B-ecosystem: 12.2 12.4 -
+B-biodiversity-and-conservation: 13.1.2 13.1.4 13.2.2
+C-some-basic-concepts-of-chemistry: 1.8 1.10 1.10.2 1.9.1
+C-structure-of-atom: 2.6.1 2.4 2.5 2.6.5
+C-classification-of-elements-and-periodicity: 3.7.1 3.7.1 3.7
+C-chemical-bonding-and-molecular-structure: 4.4 4.6 4.7 4.3.6 4.3.5
+C-chemical-thermodynamics: 5.4 5.6 5.2.1
+C-equilibrium: 6.3 6.8 6.11.2 6.12 6.13.1 6.10
+C-redox-reactions: 7.3 7.3.2
+C-organic-chemistry-basic-principles: 8.7 8.6 8.5 8.8
+C-hydrocarbons: 9.2.4 9.3 9.4 9.5
+C-solutions: 1.4.2 1.6 1.3.2
+C-electrochemistry: 2.3 2.4 2.5 2.6
+C-chemical-kinetics: 3.2 3.3.2 3.4
+C-d-and-f-block-elements: 4.3 4.5 4.4
+C-coordination-compounds: 5.5.4 5.4 5.3 5.6
+C-haloalkanes-and-haloarenes: 6.7.1 6.4
+C-alcohols-phenols-and-ethers: 7.4.4 7.4.1 7.6
+C-aldehydes-ketones-and-carboxylic-acids: 8.2.2 8.4 8.6
+C-amines: 9.4 9.7
+C-biomolecules-chemistry: 10.1 10.2 10.4
+P-units-and-measurements: 1.6 1.3 -
+P-motion-in-a-straight-line: 2.4 2.4 2.2 2.2
+P-motion-in-a-plane: 3.9 3.2 3.10 3.4
+P-laws-of-motion: 4.9.1 4.11 4.7 4.10 4.5
+P-work-energy-and-power: 5.3 5.11 5.10 5.9
+P-system-of-particles-and-rotational-motion: 6.9 6.2 6.7 - 6.10
+P-gravitation: 7.5 7.8 7.2 7.6
+P-mechanical-properties-of-solids: 8.5
+P-mechanical-properties-of-fluids: 9.6 9.5 9.4 9.2
+P-thermal-properties-of-matter: 10.7 10.9.1 10.9.4 10.10 10.5
+P-thermodynamics: 11.5 11.8 11.9
+P-kinetic-theory: 12.4 12.5 12.7
+P-oscillations: 13.3 13.6 13.8
+P-waves: 14.6.1 14.7 14.6.1 14.3
+P-electric-charges-and-fields: 1.5 1.7 1.13 1.10
+P-electrostatic-potential-and-capacitance: 2.14 2.13 2.2 2.15
+P-current-electricity: 3.5 3.12 3.10 3.13 3.9
+P-moving-charges-and-magnetism: 4.4 4.3 4.9 4.10
+P-magnetism-and-matter: 5.5 5.2 -
+P-electromagnetic-induction: 6.4 6.6 6.7
+P-alternating-current: 7.6 7.7 7.8
+P-electromagnetic-waves: 8.3.2 8.4 8.2
+P-ray-optics-and-optical-instruments: 9.5.2 9.6 9.4 9.7 9.2 -
+P-wave-optics: 10.5 10.6 10.7 10.2
+P-dual-nature-of-radiation-and-matter: 11.4 11.8 11.7
+P-atoms: 12.4 12.5 12.2
+P-nuclei: 13.6 13.4.2 13.3
+P-semiconductor-electronics: 14.5 - 14.2 - 14.7 -

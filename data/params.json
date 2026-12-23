@@ -1,0 +1,12 @@
+{
+ "params": {
+  "half_life": 5.0,
+  "topic_prior": 10.0,
+  "chapter_prior": 2.5
+ },
+ "objective": -0.7219,
+ "tuned_on": [
+  2015,
+  2024
+ ]
+}

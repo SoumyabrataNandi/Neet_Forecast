@@ -1,0 +1,396 @@
+# subject|class|chapter|in NTA syllabus from 2024 (1/0)
+# topic: signature terms (prefix-matched, lower case)
+P|11|Units and Measurements|1
+Dimensional analysis: dimension; dimensional formula; dimensions of; fundamental constants
+Significant figures and errors: significant figure; percentage error; relative error; maximum error; error in the measurement; mean absolute; parallax
+Measuring instruments: vernier; screw gauge; least count; main scale; circular scale; pitch; zero error
+P|11|Motion in a Straight Line|1
+Kinematic equations: uniform acceleration; starts from rest; retardation; distance travelled; constant acceleration; displacement
+Free fall: dropped from; freely falling; thrown vertically; height of tower; vertically upward; reaches the ground
+Calculus and graphs of motion: velocity-time; displacement-time; position x; x-t graph; v-t graph; instantaneous velocity; coordinate of
+Average and relative velocity: average speed; average velocity; escalator; relative velocity; two trains; two cars
+P|11|Motion in a Plane|1
+Projectile motion: projectile; horizontal range; angle of projection; maximum height; bullet is fired
+Vectors: vector; magnitude of sum; cross product; scalar product; unit vector; perpendicular vectors
+Uniform circular motion: circular path; centripetal acceleration; angular speed; tangential acceleration; revolutions per minute
+River and rain problems: river; swimmer; rain; umbrella; relative to
+P|11|Laws of Motion|1
+Friction: friction; rough; coefficient of static; coefficient of kinetic; slides down; conveyor belt
+Connected bodies and pulleys: pulley; tension; string connected; in contact; block of mass; masses connected
+Momentum and impulse: impulse; momentum; recoil; explod; force-time; rocket
+Banking and circular dynamics: banked; banking; car turning; level road; conical; vertical circle
+Newton's laws and lift: newton's; lift; apparent weight; inertia; wedge; equilibrium of forces
+P|11|Work, Energy and Power|1
+Work done by force: work done by; variable force; force-displacement; work-energy theorem; kinetic energy
+Collisions: collision; collide; coefficient of restitution; elastic collision; rebounds
+Power: power delivered; power of; turbine; engine; pumping; horse power
+Potential energy and springs: spring constant; potential energy; conservation of mechanical energy; compressed; stable equilibrium; spring is stretched
+P|11|System of Particles and Rotational Motion|1
+Moment of inertia: moment of inertia; radius of gyration; parallel axis; perpendicular axis
+Centre of mass: centre of mass; center of mass
+Torque and angular momentum: torque; angular momentum; moment of the force; couple; door
+Rolling motion: rolls; rolling; without slipping; inclined plane solid; rolls down
+Rotational kinematics and energy: angular acceleration; rotational kinetic; flywheel; rotating disc; rpm; ice skater
+P|11|Gravitation|1
+Acceleration due to gravity: acceleration due to gravity; weight of a body; depth; surface of earth; value of g; above the surface
+Satellites and escape speed: escape velocity; escape speed; satellite; orbit; geostationary; orbital
+Kepler's laws: kepler; planet; elliptical; perihelion; aphelion; areal
+Gravitational potential and field: gravitational potential; gravitational field; gravitational force; gravitational constant; black hole
+P|11|Mechanical Properties of Solids|1
+Stress, strain and moduli: young's modulus; stress; strain; elastic; bulk modulus; shear modulus; elongation; hooke; wire of length; ductile
+P|11|Mechanical Properties of Fluids|1
+Surface tension: surface tension; capillary; soap bubble; excess pressure; angle of contact; meniscus; surface energy; soap film
+Viscosity and terminal velocity: viscosity; viscous; terminal velocity; stokes; streamline; reynolds
+Bernoulli and flow: bernoulli; venturi; wind blows; water flows; hole; equation of continuity; siphon
+Pressure and buoyancy: floats; density of liquid; barometer; hydraulic; u tube; pascal; buoyan; immersed
+P|11|Thermal Properties of Matter|1
+Calorimetry: specific heat; latent heat; calorimet; steam; ice; heat required; water equivalent
+Thermal conduction: thermal conductivity; heat current; rate of heat flow; conduct; two rods; metal rod
+Radiation laws: black body; stefan; wien; radiation; emissivity; radiant; radiates; surface temperature of sun
+Newton's law of cooling: cools from; newton's law of cooling; surrounding temperature; room temperature; cup of coffee
+Thermal expansion: linear expansion; volume expansion; coefficient of expansion; brass rod; thermal expansion; temperature scale
+P|11|Thermodynamics|1
+First law and processes: first law; adiabatic; isothermal; isobaric; isochoric; internal energy; work done by the gas; thermally insulated
+P-V diagrams and cyclic process: p-v; cyclic process; cycle; path abc; indicator diagram
+Heat engines and refrigerators: carnot; efficiency; refrigerator; coefficient of performance; sink; source temperature
+P|11|Kinetic Theory|1
+Ideal gas and rms speed: root mean square; rms; ideal gas; pressure of gas; gas molecules; boltzmann; oxygen cylinder; universal gas constant
+Degrees of freedom and specific heats: degrees of freedom; monoatomic; diatomic; molar specific; cp/cv; ratio of specific heats; equipartition
+Mean free path: mean free path; molecular diameter
+P|11|Oscillations|1
+SHM equations: simple harmonic; shm; amplitude; phase difference; displacement of a particle; maximum velocity; oscillat; periodic motion
+Spring-mass systems: spring; force constant; mass attached; suspended from spring
+Simple pendulum: pendulum; bob; seconds pendulum
+P|11|Waves|1
+Organ pipes and resonance: organ pipe; resonance tube; open pipe; closed pipe; air column; tuning fork; resonance column; closed organ
+Beats and Doppler effect: beats; doppler; siren; apparent frequency; beat frequency
+Strings and stationary waves: stationary wave; stretched string; fundamental frequency; sonometer; standing wave; guitar; harmonic; segments
+Wave equation and speed: travelling wave; wave equation; speed of sound; transverse wave; longitudinal; wave travelling; sound wave
+P|12|Electric Charges and Fields|1
+Coulomb's law: coulomb; two charges; charged spheres; equal charges; point charges; electrostatic force; repel
+Electric field: electric field at; field intensity; electric field due; charged particle in electric field; field lines; uniform electric field; charged conducting sphere
+Gauss's law and flux: gauss; electric flux; flux through; closed surface; surface charge densit
+Electric dipole: electric dipole; dipole moment; dipole is placed
+P|12|Electrostatic Potential and Capacitance|1
+Capacitors and combinations: capacitor; capacitance; parallel plate; plates; equivalent capacitance; farad
+Dielectrics: dielectric; dielectric constant; slab
+Potential and potential energy: electric potential; potential at; equipotential; hollow metal sphere; potential difference between points; potential due to; volt
+Energy stored: energy stored in; electrostatic energy; charged by battery; battery is disconnected
+P|12|Current Electricity|1
+Drift and resistivity: drift velocity; resistivity; mobility; ohm's law; resistance of wire; current density; relaxation time; colour code; color code; temperature coefficient; carbon resistor
+Circuits and Kirchhoff's laws: kirchhoff; circuit shown; equivalent resistance; loop; current through; resistors; resistances
+Cells and internal resistance: internal resistance; emf; cells; battery; terminal voltage
+Bridge and potentiometer: wheatstone; potentiometer; metre bridge; meter bridge; galvanometer deflection; balancing length; null point; balance point
+Electrical power: electric bulb; heater; power dissipated; watt; joule heating; fuse; bulbs
+P|12|Moving Charges and Magnetism|1
+Field due to currents: biot; ampere; magnetic field at the centre; solenoid; straight wire; circular coil; current carrying wire; long straight; magnetic induction; toroid; circular loop
+Lorentz force and circular motion: lorentz; magnetic field perpendicular; cyclotron; proton and alpha; electron moving; charged particle; velocity selector; enters a uniform magnetic; helical
+Force and torque on current loops: torque on; square loop; force per unit length; current loop; parallel conductors; rectangular coil
+Galvanometer conversion: galvanometer; ammeter; voltmeter; shunt; current sensitivity; voltage sensitivity
+P|12|Magnetism and Matter|1
+Magnetic materials: diamagnetic; paramagnetic; ferromagnetic; susceptibility; permeability; hysteresis; curie; magnetisation; magnetization; relative permeability
+Bar magnet and dipole: bar magnet; magnetic needle; magnetic moment of magnet; magnetic dipole; pole strength; magnetic potential
+Earth's magnetism: angle of dip; earth's magnetic; declination; horizontal component; magnetic meridian; dip circle
+P|12|Electromagnetic Induction|1
+Faraday's and Lenz's laws: magnetic flux; induced emf; lenz; faraday; induced current; coil is; eddy current; flux linked
+Motional emf: motional; conducting rod; rod moving; wheel with spokes; rotating rod; conductor moving; metallic rod; rails
+Inductance and energy: self inductance; mutual inductance; inductor; henry; magnetic energy; coefficient of mutual; inductance
+P|12|Alternating Current|1
+LCR circuits and resonance: lcr; resonan; impedance; reactance; ac source; ac circuit; series combination of resistor; inductive; capacitive; quality factor
+Power in AC circuits: power factor; average power; wattless; power dissipated; rms value; peak voltage; rms current
+Transformer: transformer; primary; secondary coil; turns; step up; step down
+P|12|Electromagnetic Waves|1
+EM wave properties: electromagnetic wave; em wave; magnetic field amplitude; electric field amplitude; energy density; radiation pressure; intensity; e/b; poynting; e0; propagating
+EM spectrum: x-rays; microwave; infrared; ultraviolet; gamma ray; wavelength order; radio wave; spectrum
+Displacement current: displacement current; maxwell; conduction current; charging capacitor
+P|12|Ray Optics and Optical Instruments|1
+Lenses: convex lens; focal length; lens maker; plano; combination of lenses; biconvex; power of lens; concave lens; thin lens; equiconvex; dioptre
+Prism and dispersion: prism; minimum deviation; dispersion; angle of prism; refracting angle; rainbow; emergent ray
+Total internal reflection and refraction: total internal; critical angle; refractive index; optical fibre; snell; apparent depth; air bubble; refract; glass slab
+Optical instruments: telescope; microscope; magnifying power; eyepiece; objective; resolving power; angular magnification
+Mirrors: concave mirror; convex mirror; plane mirror; mirror; radius of curvature
+Eye defects: myopi; hypermetropi; short sighted; far point; near point
+P|12|Wave Optics|1
+Young's double slit: double slit; fringe; interference; coherent; slits; path difference; screen; maxima and minima
+Diffraction: diffraction; single slit; central maximum; first minimum; angular width
+Polarisation: polaris; polariz; polaroid; brewster; malus; unpolarised; angle of polar
+Huygens principle: huygens; wavefront; wave front
+P|12|Dual Nature of Radiation and Matter|1
+Photoelectric effect: photoelectric; work function; stopping potential; threshold; photoelectron; cut-off; photosensitive; cutoff; photocurrent; photo electric
+de Broglie waves: de-broglie; de broglie; matter wave; davisson; wavelength of an electron; accelerated through potential
+Photons: photon; photons emitted; monochromatic light; number of photons; power of source; energy of photon
+P|12|Atoms|1
+Bohr model and energy levels: bohr; ground state; ionisation energy of hydrogen; hydrogen atom; excited state; orbit radius; energy level; principal quantum; hydrogen like; total energy of an electron
+Spectral series: balmer; lyman; spectral line; rydberg; series limit; wavelengths of last line; paschen
+Rutherford scattering: rutherford; alpha particle scattering; closest approach; impact parameter; gold foil
+P|12|Nuclei|1
+Radioactive decay: half-life; half life; radioactiv; decay; beta particle; activity; disintegrat; nucleus emits; alpha emission; decay constant
+Binding energy and mass defect: binding energy; mass defect; nucleon; fission; fusion; mev; energy equivalent; energy released; e = mc
+Nuclear size: nuclear radius; radius of nucleus; mass number; nuclear density; radius of germanium
+P|12|Semiconductor Electronics|1
+p-n junction diode: p-n junction; diode; forward bias; reverse bias; depletion; barrier potential; pn junction; junction
+Logic gates: logic gate; nand; nor gate; truth table; boolean; and gate; or gate; output y; gates
+Semiconductor materials: semiconductor; intrinsic; extrinsic; doped; doping; n-type; p-type; holes; energy band; forbidden; donor; valence band; silicon
+Zener, LED and photodiode: zener; led; photodiode; light emitting; solar cell; voltage regulator
+Rectifiers: rectifier; half wave; full wave; ripple
+Transistors: transistor; common emitter; base current; collector; amplifier; voltage gain; npn
+C|11|Some Basic Concepts of Chemistry|1
+Mole concept: number of atoms; number of molecules; mole of; avogadro; maximum number of; stp; molar mass
+Stoichiometry and limiting reagent: limiting; reacts with excess; decomposition of; percent purity; grams of; mass of; stoichiometr; calcium carbonate; combustion
+Concentration terms: molarity; molality; mole fraction; normality; density of solution; concentrated
+Empirical formula: empirical formula; molecular formula; percentage composition
+C|11|Structure of Atom|1
+Quantum numbers and orbitals: quantum number; orbital; node; azimuthal; spin quantum; angular node; radial; magnetic quantum; subshell
+Bohr model and spectra: bohr; hydrogen atom; he+; li2+; energy of an electron; radius of; spectral; wavelength; planck; frequency; photon
+de Broglie and uncertainty: de broglie; de-broglie; uncertainty; heisenberg; position and momentum
+Electronic configuration: electronic configuration; pauli; hund; aufbau; unpaired; isoelectronic
+C|11|Classification of Elements and Periodicity|1
+Atomic and ionic radii: atomic radi; ionic radi; ionic size; size of; radii
+Ionisation enthalpy and electron affinity: ionisation enthalp; ionization enthalp; electron gain enthalp; first ionisation; ionization potential; electron affinity
+Electronegativity and trends: electronegativ; periodic table; metallic character; group and period; iupac official name; amphoteric oxide; atomic number; periodic
+C|11|Chemical Bonding and Molecular Structure|1
+VSEPR and shapes: shape; vsepr; geometry; lone pair; bond angle; square planar; trigonal; pyramidal; isostructural; tetrahedral
+Hybridisation: hybridis; hybridiz; sp3d; sp3; sp2
+Molecular orbital theory: bond order; molecular orbital; antibonding; paramagnetic; o2-; bond length; diamagnetic
+Dipole moment and polarity: dipole moment; polar; hydrogen bond; fajan; covalent character; ionic bond; intermolecular
+Resonance and sigma-pi bonds: sigma; pi bonds; resonance; octet; formal charge; electron deficient
+C|11|Chemical Thermodynamics|1
+Enthalpy and Hess's law: enthalpy; hess; bond energy; bond enthalp; heat of formation; heat of combustion; enthalpy change; dissociation energ; neutralis
+Entropy and spontaneity: entropy; spontaneous; gibbs; free energy; feasible; spontaneity
+Work and internal energy: internal energy; isothermal expansion; reversible; work done; external pressure; expansion of; adiabatic; state function; intensive; extensive
+C|11|Equilibrium|1
+Chemical equilibrium constants: equilibrium constant; kp; kc; reaction quotient; equilibrium concentration; degree of dissociation; backward reaction
+Le Chatelier's principle: le chatelier; favour; shift; high pressure; forward direction; inert gas
+pH and ionic equilibrium: ph of; ionisation constant; weak acid; ka; hydrolysis; naoh; h3o; weak base; dissociation constant
+Buffer solutions: buffer; henderson; sodium acetate; ammonium chloride
+Solubility product: solubility product; ksp; precipitat; sparingly; common ion; solubility of
+Acid-base concepts: lewis acid; conjugate; bronsted; lewis base; conjugate base; conjugate acid
+C|11|Redox Reactions|1
+Oxidation numbers: oxidation state; oxidation number; peroxide
+Balancing and disproportionation: disproportionation; redox; balanced; oxidising agent; reducing agent; mno4; kmno4; cr2o7; oxidised; coefficients
+C|11|p-Block Elements|1
+Group 13 and 14: boron; diborane; aluminium; borax; silicon; silicate; graphite; carbon monoxide; b2h6; boric; alcl3; lead; thallium; zeolite; inert pair; silicone; gallium; tin; group 13; group 14; boric acid
+Group 15: nitrogen; ammonia; phosphorus; nitric acid; hno3; phosphine; pcl5; oxoacid; nitrous; group 15; no2; n2o; h3po
+Group 16: sulphur; sulfur; ozone; h2so4; so2; oxyacid; group 16; s2o; peroxodisulphuric; hydrides
+Halogens: chlorine; fluorine; interhalogen; halogen; hclo; hydrogen halide; hf; hypochlor; iodine; brf; bleaching
+Noble gases: xenon; xef; noble gas; helium; xeo; neon; argon
+C|11|Organic Chemistry: Basic Principles|1
+Electronic effects and intermediates: carbocation; carbanion; inductive; hyperconjugation; electron withdrawing; free radical; stability of; nucleophile; electrophil; resonance effect; +r; +i effect; mesomeric; electromeric
+Isomerism: isomer; tautomer; enantiomer; optical; conformation; metamer; stereo; chiral
+IUPAC nomenclature: iupac name; correct iupac; correct structure; iupac
+Purification and analysis: chromatography; kjeldahl; dumas; distillation; lassaigne; steam distillation; carius; estimation of nitrogen; rf value; sublimation; crystallis; qualitative
+C|11|Hydrocarbons|1
+Alkanes and conformations: alkane; ethane; wurtz; eclipsed; staggered; methane; decarboxylation; cracking; octane; soda lime; bromination of
+Alkenes: alkene; markovnikov; ozonolysis; propene; hbr; peroxide effect; butene; ethene; cis-; propan; trans
+Alkynes: alkyne; acetylene; ethyne; lindlar; propyne; butyne; acidic hydrogen; sodamide; nanh2
+Aromatic hydrocarbons: benzene; aromatic; friedel; huckel; electrophilic substitution; nitration; toluene; ring; antiaromatic
+C|12|Solutions|1
+Raoult's law and ideality: raoult; vapour pressure; ideal solution; azeotrop; vapor pressure; positive deviation; volatile
+Colligative properties: freezing point; boiling point; osmotic; van't hoff; depression; elevation; colligative; isotonic; molal; cryoscopic
+Henry's law and concentration: henry; solubility of gas; molality; mole fraction; ppm; dissolved in; percent by
+C|12|Electrochemistry|1
+Nernst equation and cell EMF: nernst; emf; electrode potential; galvanic; cell reaction; standard electrode; half cell; daniell; reduction potential; hydrogen electrode
+Conductance and Kohlrausch's law: conductivity; molar conduct; kohlrausch; limiting molar; conductance; cell constant; equivalent conductance; infinite dilution; ohm-1
+Electrolysis and Faraday's law: electrolysis; faraday; deposited; molten; current of; cathode; anode; electrolyt; quantity of electricity
+Batteries and corrosion: fuel cell; battery; corrosion; lead storage; rust; dry cell; mercury cell
+C|12|Chemical Kinetics|1
+Rate law and order: order of; rate law; rate of reaction; rate constant; rate of disappearance; initial rate; doubled; units of rate; molecularity; rate expression
+First-order and half-life: first order; half-life; half life; zero order; 99%; t1/2; completion
+Arrhenius equation: activation energ; arrhenius; catalyst; temperature coefficient; threshold energy; ln k; collision; pre-exponential
+C|12|d- and f-Block Elements|1
+Transition metal properties: transition element; transition metal; magnetic moment; bm; colour; d-block; catalytic; copper; mn; oxidation states of; interstitial; alloy; zn; cu2+; variable
+Lanthanoids and actinoids: lanthan; actin; gadolinium; ce; eu; lanthanoid contraction; europium; mischmetal; terbium; lanthanide
+KMnO4 and K2Cr2O7: permanganate; dichromate; kmno4; k2cr2o7; chromate; manganate
+C|12|Coordination Compounds|1
+Crystal field theory: crystal field; cfse; high spin; low spin; t2g; octahedral complex; eg; splitting; absorb; spin only; d-orbital; strong field; weak field; paramagnetic; outer orbital
+Isomerism in complexes: geometrical isomer; optical isomer; linkage; ionisation isomer; ionization isomer; isomerism; stereoisomer; coordination isomer
+Nomenclature and Werner's theory: iupac name of; complex; werner; ligand; ambidentate; agno3; coordination number; edta; chelat; coordination compound; homoleptic; heteroleptic; stability constant; co(nh3); chelate; denticity
+Metal carbonyls and organometallics: carbonyl; co)5; co)4; co)6; organometallic; ferrocene; fe(co); ni(co); synergic; back bond; zeise
+C|12|Haloalkanes and Haloarenes|1
+SN1 and SN2 reactions: sn1; sn2; nucleophilic substitution; racem; inversion; walden; reactivity towards
+Preparation and reactions of halides: grignard; elimination; alkyl halide; chlorobenzene; wurtz; finkelstein; ethyl bromide; saytzeff; zaitsev; sandmeyer; haloarene; allylic; vinyl; chloroform; swarts; aryl halide; chlorination; alc. koh; alcoholic koh; ddt; dehydrohalogen
+C|12|Alcohols, Phenols and Ethers|1
+Phenols: phenol; reimer; kolbe; salicyl; cresol; picric; cumene; anisole; nitrophenol
+Alcohols: alcohol; lucas; dehydration; primary alcohol; tertiary; methanol; ethanol; glycerol; propanol; victor meyer; hydroboration
+Ethers: ether; williamson; hi; methoxy; epoxide; dimethyl ether; alkoxide
+C|12|Aldehydes, Ketones and Carboxylic Acids|1
+Named reactions of carbonyls: aldol; cannizzaro; clemmensen; wolff; rosenmund; stephen; etard; gattermann; hvz; hell; claisen; fehling; tollens; iodoform; haloform; baeyer
+Carbonyl addition and derivatives: aldehyde; ketone; acetone; acetaldehyde; benzaldehyde; carbonyl; oxime; hydrazone; schiff; nucleophilic addition; cyanohydrin; acetophenone; hcn; dnp; hemiacetal; semicarbazide; imine; dibal
+Carboxylic acids: carboxylic; acidic strength; benzoic; acetic acid; acid strength; anhydride; ester; formic; amide; phthal; dicarboxylic
+C|12|Amines|1
+Basicity and preparation: amine; aniline; basic strength; gabriel; hoffmann; carbylamine; primary amine; methylamine; nitrobenzene; hinsberg; bromamide; nitro; acetanilide; sulphanilic; isocyanide
+Diazonium salts: diazonium; diazo; azo dye; sandmeyer; coupling; n2+cl; nano2
+C|12|Biomolecules (Chemistry)|1
+Carbohydrates: glucose; sucrose; carbohydrate; glycosidic; amylose; maltose; cellulose; lactose; reducing sugar; starch; amylopectin; fructose; glycogen; saccharide; invert sugar
+Amino acids and proteins: amino acid; protein; peptide; zwitterion; lysine; essential amino; denatur; alanine; glycine; enzyme; helix
+Nucleic acids, vitamins and hormones: dna; rna; vitamin; nucleotide; thymine; nucleoside; deoxyribose; thyroxine; deficiency; insulin; hormone
+C|12|Practical Chemistry|1
+Qualitative salt analysis: salt analysis; group reagent; cation; radical; brown ring; flame test; borax bead; nessler; group iv; group iii; group ii; dimethylglyoxime; precipitate with; zero group; prussian blue; lassaigne
+Volumetric analysis: titration; indicator; phenolphthalein; methyl orange; oxalic acid; end point; mohr; titrated
+C|11|States of Matter|0
+Gas laws and real gases: van der waals; compressibility; ideal gas; rate of diffusion; effus; critical temperature; partial pressure; liquef; boyle; rms; real gas; dalton
+C|12|Solid State|0
+Unit cells and defects: unit cell; fcc; bcc; lattice; body centred; face centred; packing; crystal; edge length; schottky; frenkel; octahedral voids; cubic; tetrahedral voids
+C|12|Surface Chemistry|0
+Colloids and adsorption: colloid; adsorption; freundlich; coagulat; emulsion; micelle; tyndall; langmuir; sol; gold number; zeta; protective; soaps
+C|12|Metallurgy|0
+Extraction of metals: ore; extraction; metallurg; ellingham; froth; roasting; refining; bauxite; smelting; calcination; haematite; malachite; zone refining; mond; leaching; cyanide process; blast furnace; reverberatory
+C|12|Polymers|0
+Polymers: polymer; nylon; rubber; terylene; teflon; bakelite; monomer; buna; dacron; polythene; biodegradable; neoprene; caprolact; condensation polymer; vulcan
+C|12|Chemistry in Everyday Life|0
+Drugs and detergents: antiseptic; tranquil; detergent; antibiotic; analgesic; drug; artificial sweet; antihistamine; aspirin; dettol; antacid; barbitu; disinfectant; chloramphenicol; broad spectrum
+C|11|Environmental Chemistry|0
+Pollution: smog; pollutant; greenhouse; bod; ozone depletion; troposphere; stratosphere; acid rain; eutroph; photochemical
+C|11|Hydrogen|0
+Hydrogen and water: hard water; hydrogen peroxide; h2o2; heavy water; hydride; hydrogen isotopes; permanent hardness; calgon; water gas; protium; temporary hardness; tritium; syn gas
+C|11|s-Block Elements|0
+Alkali and alkaline earth metals: alkali metal; alkaline earth; lithium; sodium; calcium; magnesium; beryllium; beo; solvay; plaster of paris; naoh; li; crown; gypsum; potassium; caesium; superoxide; thermal stability; baso4; mg; washing soda; lattice energ; baking soda
+B|11|The Living World|1
+Taxonomy and nomenclature: taxonom; binomial; nomenclature; species; genus; family; taxon; category; systematics; herbarium; musca; scientific name; botanical garden; taxonomical aid; hierarch; museum; type specimen
+B|11|Biological Classification|1
+Monera and archaebacteria: archaebacteria; methanogen; eubacteria; bacteria; mycoplasma; cyanobacteria; monera; halophil; heterocyst; five kingdom; anabaena; nostoc; blue-green; chemosynthetic
+Protista: protist; diatom; dinoflagell; euglen; slime mould; chrysophyt; protozoa; gonyaulax; red tide; pellicle; amoeba; trypanosoma
+Fungi: fungi; ascomycet; basidiomycet; phycomycet; deuteromycet; agaricus; mycelium; hyphae; claviceps; neurospora; ustilago; rust; puccinia; yeast; ascospore; mushroom; conidia; dikaryo; rhizopus; albugo; alternaria; chitin; fungus; smut; morel
+Viruses, viroids, lichens and prions: virus; viroid; lichen; capsid; prion; tmv; ivanowsky; stanley; tobacco mosaic; mycorrhiz; bacteriophage
+B|11|Plant Kingdom|1
+Algae: algae; alga; chlorophyceae; phaeophyceae; rhodophyceae; ulothrix; spirogyra; volvox; ectocarpus; fucus; mannitol; agar; floridean; kelp; laminaria; chlamydomonas; polysiphonia; gelidium; isogam; anisogam; oogam; chara; phycoerythrin; pigment; sargassum
+Bryophytes: bryophyt; moss; liverwort; marchantia; funaria; sphagnum; protonema; gemma; antheridi; peat; riccia
+Pteridophytes: pteridophyt; selaginella; fern; prothall; salvinia; equisetum; heterospor; strobil; lycopod; azolla; horsetail; psilotum
+Gymnosperms: gymnosperm; cycas; pinus; naked; archegoni; sequoia; ginkgo; conifer; coralloid; cedrus
+Alternation of generations: haplontic; diplontic; haplo-diplontic; gametophyte; sporophyte; alternation; life cycle
+B|11|Animal Kingdom|1
+Non-chordate phyla: annelid; arthropod; mollusc; echinoderm; porifera; cnidaria; platyhelminth; aschelminth; coelenterat; ctenophor; hemichord; sponge; radial symmetry; flame cell; pila; metamer; nereis; water vascular; choanocyt; hydra; radula; limulus; canal system; comb plates; cnidoblast; pseudocoel; coelom; tapeworm; ascaris; sycon; phylum; cnido; taenia; adamsia; metagenesis; bombyx
+Chordates and classes: chordat; vertebra; cyclostom; chondrichth; osteichth; amphibia; reptil; aves; mammal; notochord; lamprey; petromyzon; urochord; cephalochord; branchiostoma; shark; air bladder; placoid; crocodil; platypus; pneumatic; poikilotherm; scoliodon; whale; homoiotherm; bony fish; tunicat; pteropus; ichthyophis; balaenoptera; oviparous; swim bladder; gills; snake
+B|11|Morphology of Flowering Plants|1
+Root, stem and leaf modifications: root; tendril; phylloclade; pneumatophore; thorn; stilt; modified stem; rhizome; tuber; prop root; bulb; stolon; offset; phyllotaxy; venation; compound leaf; adventitious; petiole; phyllode; leaflet; spines; pulvinus; leaves
+Inflorescence and flower: flower; aestivation; placentation; stamen; ovary; gynoecium; carpel; perianth; epipetalous; corolla; petal; calyx; sepal; zygomorphic; hypogynous; epigynous; inflorescence; androecium; syncarpous; perigynous; actinomorphic; racemose; cymose; diadelphous; standard; vexill; imbricate; twisted; monoadelphous; whorl; keel
+Fruit and seed: fruit; drupe; endosperm; cotyledon; seed; aleurone; scutellum; mesocarp; pericarp; berry; coconut; coleoptile; coleorhiza; mango; groundnut; parthenocarp
+Families: fabaceae; solanaceae; liliaceae; floral formula; brassicaceae; family; malvaceae; poaceae; leguminosae; solanum; petunia; tulip; indigofera; belladonna; colchicum
+B|11|Anatomy of Flowering Plants|1
+Tissues: collenchyma; sclerenchyma; parenchyma; meristem; xylem; phloem; companion cell; sieve tube; trachei; vessels; guard cell; stomata; epiderm; bulliform; trichome; sclereid; phloem fibre; subsidiary; intercalary
+Root, stem and leaf anatomy: vascular bundle; endodermis; casparian; monocot; dicot; mesophyll; pericycle; palisade; kranz; conjoint; pith; dicotyledonous; bundle sheath; starch sheath; exarch; endarch; protoxylem; grass leaves
+Secondary growth: secondary growth; cambium; heartwood; annual ring; cork; lenticel; periderm; phellogen; sapwood; spring wood; phellem; bark; phelloderm; autumn wood; plugged; early wood
+B|11|Structural Organisation in Animals|1
+Animal tissues: epitheli; connective tissue; cartilage; tight junction; gap junction; goblet; areolar; adipose; mast cell; squamous; ciliated; smooth muscle; tendon; ligament; cuboidal; muscle tissue; columnar; exocrine; fibroblast; matrix; neuroglia; muscle fibre; dense regular; tissue
+Cockroach: cockroach; periplaneta; mosaic vision; ommatid; malpighian tubule; hepatic caeca; gizzard; spermatheca; tegmina; phallomere; crop; anal cerci; sclerite; collaterial; mushroom gland; ootheca; mandible; tergum
+Frog: frog; rana; tadpole; bidder; tympanum; cloaca; nictitating; hepatic portal; croak
+Earthworm: earthworm; clitell; nephridi; pheretima; setae; typhlosole
+B|11|Cell: The Unit of Life|1
+Endomembrane system and organelles: golgi; endoplasmic; lysosome; vacuole; peroxisome; endomembrane; rer; ser; tonoplast; glycosylat; glyoxysome; steroidal
+Mitochondria, plastids and ribosomes: mitochondri; chloroplast; ribosome; plastid; thylakoid; cristae; 70s; 80s; amyloplast; polysome; leucoplast; stroma; aleuroplast; elaioplast; chromoplast; svedberg; semi-autonomous
+Nucleus and chromosomes: nucleol; chromosome; centromere; satellite; metacentric; nucleus; kinetochore; chromatin; nuclear envelope; telocentric; acrocentric; submetacentric; nuclear membrane; nuclear pore
+Prokaryotic cell and membranes: prokaryot; mesosome; plasma membrane; fluid mosaic; pili; glycocalyx; cell wall; plasmid; inclusion bodies; gas vacuole; fimbriae; singer; cell theory; lipid bilayer; schleiden; bacterial cell; middle lamella; virchow; eukaryotic cell; na+-k+
+Cytoskeleton, cilia and centrioles: centriole; cilia; microtubule; axoneme; cytoskelet; flagell; 9+2; cartwheel; centrosome; basal body; tubulin
+B|11|Biomolecules|1
+Proteins and amino acids: amino acid; protein; collagen; rubisco; peptide; tertiary structure; quaternary; primary structure; glut-4; abundant protein; haemoglobin structure; glycine; lysine; serine; zwitter
+Carbohydrates and lipids: polysaccharide; cellulose; chitin; inulin; lipid; phospholipid; fatty acid; glycogen; lecithin; starch; glycosidic; triglyceride; monosaccharide; glycerol; palmitic; arachidonic; sucrose; homopolymer; heteropolymer
+Enzymes: enzyme; active site; competitive; km; inhibitor; cofactor; coenzyme; prosthetic; activation energy; substrate; apoenzyme; malonate; hydrolase; ligase; lyase; transferase; holoenzyme; isomerase; oxidoreductase; nadp; succinic dehydrogenase; vmax; non-proteinaceous
+Metabolites and nucleic acids: secondary metabolite; alkaloid; ricin; morphine; adenylic; nucleoside; nucleotide; concanavalin; curcumin; vinblastin; lectin; abrin; gum; terpenoid; acid soluble; acid insoluble; adenosine; codeine; essential oil; toxin; uridine; dry weight; micromolecule; drug
+B|11|Cell Cycle and Cell Division|1
+Meiosis: meiosis; prophase i; pachytene; diplotene; chiasma; synaptonemal; crossing over; leptotene; zygotene; diakinesis; bivalent; anaphase i; synapsis; tetrad; recombinase; recombination nodule; homologous; terminalis; dictyotene; meiotic; meiocyte; interkinesis
+Mitosis: mitosis; metaphase; anaphase; telophase; spindle; cytokinesis; cell plate; prophase; equatorial; phragmoplast; mitotic; karyokinesis; sister chromatid
+Cell cycle and interphase: interphase; s phase; g1; g2; cell cycle; go phase; quiescent; g0; anaphase promoting; dna replication; m phase; 4c; amount of dna; 2n; checkpoint
+B|11|Photosynthesis in Higher Plants|1
+Light reactions: photosystem; ps ii; ps i; photolysis; p680; p700; noncyclic; cyclic photophosphorylation; z scheme; chlorophyll; atp synthase; emerson; light reaction; absorption spectrum; proton gradient; action spectrum; photophosphorylation; red drop; cytochrome b6f; oxygen evolv; engelmann; carotenoid; plastocyanin; hill
+Calvin cycle and C4 pathway: calvin; c4; c3; pep; rubisco; rubp; photorespiration; bundle sheath; oxaloacetic; cam; malic; hatch; pga; phosphoglycolate; regeneration; sorghum; carboxylation; maize; co2 fixation; dark reaction; carbon dioxide acceptor; oaa
+Factors affecting photosynthesis: limiting factor; blackman; light saturation; co2 concentration; compensation; co2 fertilis; saturation; photosynthetic rate; light intensity
+B|11|Respiration in Plants|1
+Glycolysis and fermentation: glycolysis; ferment; pyruv; phosphofructokinase; anaerobic; lactic acid; hexokinase; emp pathway; phosphorylation of glucose; ethanol; aldolase; pfk; triose
+Krebs cycle: krebs; citric acid; tricarboxylic; acetyl coa; succin; fadh; citrate; tca; alpha-ketoglut; ketoglutaric; malate; acetyl co-a; fumar; fad+; substrate level; fad
+Electron transport and RQ: electron transport; oxidative phosphorylation; respiratory quotient; rq; complex iv; cytochrome c; ubiquinone; f0; f1; tripalmitin; amphibolic; oxygen as final; chemiosmotic; respiratory substrate; complex v; cytochrome; electron carrier
+B|11|Plant Growth and Development|1
+Plant hormones: auxin; gibberell; cytokinin; ethylene; abscisic; aba; ethephon; bolting; apical dominance; 2,4-d; kinetin; ripening; sugarcane; growth regulator; foolish; bakanae; climacteric; naa; iaa; parthenocarpy; ga3; skoog; avena; malt; zeatin; hormone; stress; weed; stomatal closure; phytohormone; pgr
+Photoperiodism and vernalisation: photoperiod; vernalis; vernaliz; short day; long day; phytochrome; flowering; critical; day length; light period; florigen
+Growth phases and plasticity: growth rate; arithmetic; geometric; sigmoid; dediffer; redifferent; plasticity; heterophylly; dormancy; differentiation; exponential phase; growth curve; seed dormancy; germination; lag phase; crescograph; larkspur; senescence
+B|11|Breathing and Exchange of Gases|1
+Lung volumes and mechanism: tidal volume; residual volume; vital capacity; inspiratory; expiratory; spirometer; diaphragm; lungs; functional residual; inspiration; intercostal; pleural; alveoli; larynx; epiglottis; expiration; lung capacity; trachea; intrapulmonary; total lung
+Gas exchange and transport: partial pressure; oxyhaemoglobin; oxygen dissociation; pco2; po2; bicarbonate; carbonic anhydrase; haemoglobin; carbamino; transport of co2; diffusion membrane; bohr effect; oxygen transport; diffusion of gases; respiratory centre; pneumotaxic; mm hg
+Respiratory disorders: asthma; emphysema; silicosis; occupational; cigarette; bronchi; pneumonia; fibrosis
+B|11|Body Fluids and Circulation|1
+Blood and coagulation: blood group; rbc; erythro; leuco; platelet; clot; thrombin; plasma; fibrin; rh; neutrophil; wbc; lymph; erythroblastosis; basophil; globulin; albumin; thrombocyte; eosinophil; serum; abo; monocyt; blood cell; agglutinat; anticoagul; spleen; prothrombin
+Heart and cardiac cycle: cardiac; heart; ecg; stroke volume; sa node; purkinje; valve; ventric; atri; pacemaker; sinoatrial; systole; diastol; t-wave; qrs; electrocardiogra; lub; nodal; av node; papillary; p-wave; bundle of his; dub; pulmonary
+Circulatory disorders: hypertension; coronary; artery disease; angina; blood pressure; heart failure; atheroscl; blood vessels; cad; artery; arteries; capillar; vein
+B|11|Excretory Products and Their Elimination|1
+Urine formation and nephron: nephron; henle; glomerul; bowman; collecting duct; proximal; distal; counter current; filtrat; urine; vasa recta; podocyte; reabsor; gfr; kidney; convoluted; jg cells; countercurrent; micturition; renal; tubul; medulla; cortical; urea
+Regulation and disorders: adh; aldosterone; renin; angiotensin; uremia; dialysis; kidney stone; renal calculi; anf; ureotelic; uricotelic; ammonotelic; natriuretic; vasopressin; dehydrat; glycosuria; uraemia; glomerulonephritis; ketonuria; uric acid; osmoregul; ammonia; excret; diuretic; hemodialysis
+B|11|Locomotion and Movement|1
+Muscle contraction: actin; myosin; sarcomere; muscle; z line; sarcoplasmic; troponin; calcium ions; tropomyosin; a-band; i-band; cross bridge; sliding filament; fibres; h-zone; contraction; atpase; sarcolemma; red fibre; motor unit; acetylcholine; meromyosin; myofibril; lactic acid
+Skeletal system and joints: rib; joint; vertebra; pectoral; skull; pivot; synovial; sternum; bone; skeleton; axial; appendicular; coxal; scapula; hinge; humerus; ball and socket; occipital; acetabulum; clavicle; glenoid; atlas; ulna; radius; saddle; girdle; cervical; femur; phalanges; metacarpal; cranial; pubic symphysis; dicondylic; patella
+Muscular and skeletal disorders: osteoporosis; gout; myasthenia; tetany; arthritis; dystrophy; muscular; uric acid crystals
+B|11|Neural Control and Coordination|1
+Neuron and nerve impulse: neuron; axon; synap; action potential; resting; sodium; myelin; neurotransmitter; polaris; schwann; nerve impulse; neuromuscular; dendrite; depolaris; nissl; ranvier; nerve fibre; impulse; unipolar
+Brain and reflex: brain; cerebr; hypothalamus; hindbrain; medulla; reflex; limbic; corpus; cerebellum; midbrain; pons; thermoregul; hippocamp; thalamus; amygdala; association area; grey matter; central nervous; meninges; spinal cord
+Eye and ear: eye; retina; rod cell; cones; cochlea; cornea; ear; rhodopsin; lens; organ of corti; iris; pupil; semicircular; ciliary; optic; blind spot; photopigment; eustachian; rods; photoreceptor; sclera; fovea; otolith; labyrinth; crista; ossicle; receptor; malleus
+B|11|Chemical Coordination and Integration|1
+Glands and hormones: hormone; pituitary; thyroid; insulin; adrenal; pancrea; glucagon; thymus; pineal; cortisol; melatonin; fsh; lh; oxytocin; parathyroid; glucocorticoid; epinephrine; growth hormone; endocrine; pth; calcitonin; prolactin; catecholamine; hypothalamic; adrenalin; gland; thymosin; corticoid; gnrh; msh; tct; somatostatin; islets; erythropoietin; testosterone; leydig
+Hormonal disorders: diabetes; addison; cushing; grave; cretin; goitre; acromegaly; exophthalm; hypothyroid; hyperthyroid; insipidus; gigantism; hyperglyc; deficiency; hyposecretion; dwarfism; pheochrom; mellitus; hypersecretion; hypoparathyroid
+Mechanism of hormone action: second messenger; steroid hormone; receptor; camp; intracellular receptor; membrane-bound; ip3; peptide hormone; cyclic amp; mechanism of action; iodothyronine
+B|11|Digestion and Absorption|0
+Digestive system and enzymes: digest; stomach; pepsin; bile; trypsin; saliva; chylomicron; intestin; kupffer; brunner; gastr; hcl; absorption of; parietal; duct; enterokinase; liver; lipase; oxyntic; enteropeptidase; jaundice; vitamin; kwashiorkor; dental; peristal; crypts; lieberkuhn; marasmus; teeth; oddi; amylase; rennin; intrinsic factor; carboxypeptid; vomit; micelle; appendix; paneth; anorexia; maltase
+B|11|Transport in Plants|0
+Water and solute transport: transpir; water potential; root pressure; osmosis; guttation; plasmolys; turgor; pressure flow; phloem sap; symport; antiport; diffusion; active transport; stomat; imbib; solute potential; ascent; facilitated; casparian; apoplast; translocation; uniport; cohesion; transloc; semi-permeable; phloem transport
+B|11|Mineral Nutrition|0
+Minerals and nitrogen fixation: nitrogen fix; nitrogenase; leghaemoglobin; leghemoglobin; deficiency; manganese; micronutrient; macronutrient; molybdenum; hydroponic; chlorosis; root nodule; nitrif; element; nitrosomonas; rhizobium; ferric; mineral; iron; zinc; boron; nitrobacter; magnesium; ammonif; denitrif; frankia; trace element; pseudomonas; essential element; toxicity; necrosis
+B|12|Sexual Reproduction in Flowering Plants|1
+Pollen and microsporogenesis: pollen; tapetum; sporopollenin; anther; exine; microspor; generative cell; male gamete; microspore tetrad; endothecium; intine; vegetative cell; germ pore; cryopreserv
+Ovule and embryo sac: ovule; embryo sac; megaspor; synergid; micropyle; nucellus; integument; antipodal; filiform; egg apparatus; funicle; hilum; polar nuclei; chalaza; egg cell; anatropous; helobial; central cell; 7-celled
+Pollination: pollinat; geitonogam; xenogam; autogam; cleistogam; chasmogam; self-incompat; yucca; vallisneria; emascul; bagging; dioecious; wind; dichogamy; water hyacinth; monoecious; insect; zostera; artificial hybrid; outbreeding; inbreeding depress; herkogamy; nectar; amorphophallus; water lily; cross-pollinat; self incompat
+Fertilisation, embryo and apomixis: double fertilis; double fertiliz; triple fusion; apomixis; polyembryony; perisperm; endosperm; pea; zygote; albuminous; syngamy; embryo; scutell; residual persistent; epiblast; false fruit; cotyledon; seed; nucellar; pen; apomictic; coconut water; hypocotyl; epicotyl; thalamus; triploid
+B|12|Human Reproduction|1
+Gametogenesis: spermatogenesis; oogenesis; sperm; oocyte; spermiogenesis; polar body; spermat; acrosome; primary follicle; sertoli; meiotic division; oogon; spermiation; gametogenesis; graafian; leydig; first polar; secondary oocyte; tertiary follicle; zona
+Menstrual cycle: menstrua; lh surge; ovulat; corpus luteum; follicular; proliferative; luteal; progesterone; estrogen; menses; endometri; oestrogen; menopause; menarche; secretory phase
+Fertilisation, pregnancy and parturition: implant; blastocyst; placenta; parturition; hcg; colostrum; trophoblast; foetal; pregnan; inner cell mass; foetus; embryo; morula; amniotic; lactation; cleavage; relaxin; milk; gestation; trimester; oxytocin; ampullary; fertilisation; gastrula; chorionic; umbilical; hpl; ectoderm; ejection
+Male and female reproductive system: seminiferous; testis; epididym; vas deferens; prostate; fallopian; infundibulum; mammary; ejaculatory; seminal; bulbourethral; cervix; scrotum; vasa efferentia; rete testis; uterus; vagina; fimbriae; hymen; seminal plasma; ampulla; inguinal; urethra; accessory; penis; myometrium; ovary
+B|12|Reproductive Health|1
+Contraception: contracept; iud; copper; condom; vasectomy; tubectomy; pill; saheli; progestasert; coitus interruptus; steril; lng; lactational; rhythm; multiload; barrier; amenorrh; diaphragms; vault; emergency; periodic abstinence; surgical; intra uterine; implants; birth control
+Infertility and ART: zift; gift; ivf; test tube; icsi; assisted reproductive; artificial insemin; infertil; surrogate; art; intra-uterine transfer; iut; iui; sperm count; childless; in vitro fertil
+STIs, MTP and population: sexually transmitted; amniocentesis; mtp; medical termination; gonorrh; syphilis; chlamyd; genital herpes; population explosion; hepatitis-b; trichomon; std; foetal sex; venereal; cdri; reproductive health; genital warts; mmr; imr; rch; legal; growth rate; medical terminat; marriageable
+B|12|Principles of Inheritance and Variation|1
+Mendelian genetics and crosses: mendel; dihybrid; monohybrid; test cross; dominan; phenotyp; genotyp; allele; heterozyg; pea; recessive; homozyg; punnett; hybrid; 9 : 3; f2; f1; codominan; pleiotrop; polygenic; incomplete dominance; multiple allel; snapdragon; co-dominance; true breeding; tt; antirrhinum; blood group; skin colour; law of segregat; independent assortment
+Linkage, mapping and sex determination: linkage; sturtevant; map; sex determination; male heterogam; morgan; drosophila; recombinat; zw; xo; chromosomal theory; sutton; crossing over; honey bee; haplodiploid; heterogamety; map unit; boveri; centimorgan; linked genes; honeybee; grasshopper; henking; genetic map; frequency of; distance between genes
+Genetic disorders and pedigree: colour blind; haemophil; hemophil; thalass; down's; klinefelter; turner; sickle; phenylketon; pedigree; trisomy; aneuploid; x-linked; autosomal; mutation; myotonic; carrier; polyploid; 45; 44 autosomes; barr body; monosomy; point mutation; color blind; genetic disorder; down syndrome; frame shift; frameshift; nondisjunction; non-disjunction; cri-du-chat
+B|12|Molecular Basis of Inheritance|1
+DNA structure and packaging: double helix; nucleosome; histone; chargaff; base pair; phosphodiester; watson; h1; euchromatin; heterochromatin; length of dna; purine; 0.34; adenine; hydrogen bond; helix; negatively charged; 5-methyl; uracil; pitch; glycosidic; guanine; polynucleotide; thymine; nitrogenous
+Search for genetic material and replication: hershey; griffith; avery; okazaki; meselson; semiconservative; replication; dna polymerase; helicase; transform; taylor; dna ligase; 15n; replication fork; primer; radioactive; genetic material; leading strand; lagging; s35; 35s; vicia faba; heavy; discontinuous; ori; pneumoniae
+Transcription and genetic code: transcription; rna polymerase; promoter; codon; splicing; intron; exon; capping; tail; genetic code; trna; mrna; coding strand; aug; template strand; hnrna; reverse transcript; structural gene; polyaden; untranslated; terminator; anticodon; cistron; sigma; rho; snrna; uga; central dogma; khorana; adapter; degenerate; 5'; polycistronic; rrna; stop codon; uaa; ambiguous; methylguanosine; transcript
+Translation: translation; ribosome; peptide bond; charging; aminoacyl; ribozyme; aminoacylation; protein synthesis; 23s; polypeptide; utr; start codon
+Lac operon and regulation: operon; lactose; repressor; inducer; lac; operator; i gene; galactosidase; permease; z gene; regulat; transacetyl; jacob; allolactose; gene expression; beta-galactosidase; monod
+Human genome project and fingerprinting: genome project; vntr; fingerprint; satellite dna; est; expressed sequence; snp; polymorphism; hgp; bac; yac; repetitive; jeffreys; sequence annotation; human genome; chromosome 1; sts; dystrophin; probe
+B|12|Evolution|1
+Evidence for evolution: homolog; analog; convergent; divergent; adaptive radiation; fossil; darwin's finch; industrial melanism; vestigial; marsupial; flippers; embryological; peppered; bat; forelimb; evidence; melanised; biogeograph; thorns; australian; placental; homology; finches; comparative anatomy; moth; bougainvillea; potato and sweet; analogy
+Hardy-Weinberg and natural selection: hardy; gene pool; genetic drift; founder; stabilis; stabiliz; directional; disruptive; natural selection; gene flow; allele frequenc; mutation; de vries; saltation; bottleneck; speciation; equilibrium; random mating; p2; lamarck; darwin; wallace; variation; mean value; peripheral; genetic equilibrium; malthus; anthropogenic; dde; fitness
+Human evolution and origin of life: homo; australopith; ramapith; neander; miller; dryopith; cranial capacity; oparin; urey; habilis; origin of life; ape; primitive; chemical evolution; cro-magnon; reptiles; mya; first cellular; erectus; brain capacity; brain size; abiogen; panspermia; ch4; big bang; human evolution; spontaneous generation; jurassic; geological; ancestor; sapiens; haldane; period; era
+B|12|Human Health and Disease|1
+Diseases and pathogens: malaria; plasmodium; typhoid; widal; pneumonia; filaria; amoebi; ringworm; ascaria; dengue; elephantiasis; common cold; rhinovirus; haemozoin; pathogen; salmonella; wuchereria; anopheles; aedes; disease; sporozoite; haemophilus; entamoeba; microsporum; infection; streptococcus; dysentery; chikungunya; vivax; falciparum; diphtheria; gametocyt; trypanosom; epidermophyton
+Immunity: immun; antibod; interferon; vaccin; allerg; ige; iga; thymus; lymphoid; colostrum; b-lymph; t-lymph; autoimmune; graft; antigen; igg; mast cell; lymphocyt; barrier; transplant; cell-mediated; histamine; bone marrow; rheumatoid; antihistamine; igm; peyer; spleen; payer; lymph node; active; malt; inflammat; cell mediated; hypersensitiv; antiserum; tonsil; tetanus; snake bite; antitoxin
+AIDS and cancer: aids; hiv; cancer; tumor; tumour; elisa; metasta; carcinogen; oncogen; helper t; malignant; contact inhibition; macrophage; proto; sarcoma; retrovirus; leukem; reverse transcriptase; biopsy; benign; radiotherapy; neoplas; mri
+Drugs and alcohol abuse: cocaine; heroin; cannab; morphine; opioid; drug; smack; alcohol; tobacco; nicotine; addiction; marijuana; charas; hallucin; coca; papaver; barbitur; dopamine; adolescen; opiate; steroid; diacetylmorphine; sedative; withdrawal; hashish; poppy; erythroxylum; amphetamine; lsd; depressant; sports; crack; ganja
+B|12|Microbes in Human Welfare|1
+Industrial products of microbes: citric acid; aspergillus; statin; monascus; cyclosporin; trichoderma; streptokinase; lactobacillus; curd; penicillin; yeast; saccharomyces; swiss cheese; butyric; propionibacterium; acetobacter; lactic acid bacteria; antibiotic; roquefort; toddy; microbe; clostridium; bread; butylicum; fleming; immunosuppress; ethanol; whisky; distill; penicillium; clot buster; acetic acid; cheese; fermented; brewer; dosa; cholesterol lowering; lab; baker; bioactive; chain; florey
+Sewage, biogas and biofertilisers: sewage; bod; biogas; methanogen; flocs; biofertili; mycorrhiza; glomus; anaerobic sludge; activated sludge; primary treatment; secondary treatment; methanobacterium; nucleopolyhedro; biocontrol; baculovirus; azotobacter; ladybird; azospirillum; effluent; anabaena; trichoderma; biological oxygen; gobar; rhizobium; cyanobacter; bio-control; biological control; sludge; dragonfl; organic farming; ganga action; aeration; bacillus thuringiensis; paddy; biopesticid; septic; rumen; phosphorus; aphid; ipm
+B|12|Biotechnology: Principles and Processes|1
+Restriction enzymes and vectors: restriction; ecori; palindrom; sticky; plasmid; vector; pbr322; selectable marker; cloning; origin of replication; hind ii; endonuclease; insertional inactivation; ti plasmid; ampicillin; recognition; ligase; ori; recombinant dna; tetracycline; retrovirus; bamh; molecular scissors; exonuclease; copy number; rop; agrobacterium; hindii; cohen; pst; cloning site; tumefaciens; alkaline phosphat; antibiotic resist; vectorless; blunt; eco ri; x-gal; galactosidase; blue; bam; boyer; sal i; pvu; restriction site; escherichia; coding sequence of enzyme; foreign dna
+Electrophoresis, PCR and gene transfer: electrophoresis; pcr; taq; polymerase chain; gene gun; agarose; ethidium; microinjection; biolistic; southern; elution; denaturation; annealing; primers; thermostable; heat shock; micro-injection; chilled ethanol; microparticle; thermus; dna fragments; competent; gel; extension; spooling; uv; disarmed; polymerase; amplif; bombardment; calcium; divalent; isolation of dna; cellulase; chitinase; spool; lysozyme; thermal cycl; hybridis; autoradiog; genetic engineering; negatively
+Bioreactors and downstream processing: bioreactor; downstream; stirred; recombinant protein; sparged; foam; continuous culture; agitator; formulation; quality control; purif; culture; stirring; fermentor; large scale
+B|12|Biotechnology and its Applications|1
+Transgenic plants and Bt crops: bt cotton; bt toxin; cry; rnai; rna interference; bollworm; golden rice; meloidogyne; thuringiensis; gm; nematode; genetically modified; pest resist; dsrna; flavr; corn borer; silencing; transgenic crop; insecticidal; protoxin; alkaline ph; bacillus; ds rna; bt; tobacco; sense and anti; transgenic plant; inactive toxin
+Medical applications: ada deficiency; insulin; gene therapy; adenosine deaminase; humulin; eli lilly; c-peptide; molecular diagnosis; proinsulin; transgenic; rosie; elisa; antitrypsin; scid; lactalbumin; alpha-1; polio; emphysema; severe combined; a and b chain; early detection; retroviral; c peptide; therapeutic; chain a; human protein; diagnos; transgenic animal; probe; polyethylene glycol; enzyme replacement; mice
+Biopiracy and ethics: biopiracy; patent; basmati; geac; turmeric; neem; ethical; bio-resource; genetic engineering approval; traditional knowledge; bioresource; bioethics; biopatent; texmati; multinational; organisation; unauthorised; bioprospect
+B|12|Organisms and Populations|1
+Population growth and attributes: population; logistic; natality; carrying capacity; exponential growth; age pyramid; verhulst; dn/dt; mortality; birth rate; death rate; immigrat; emigrat; density; age structure; per capita; growth curve; pre-reproductive; age distribut; census; asymptote; sex ratio; reproductive; growing; expanding; k-n; intrinsic rate; niche; j-shape; urn-shaped; population size; semelpar; life history; iteropar; pacific salmon; breeds only once
+Population interactions: mutualism; commensal; parasit; predat; competition; amensal; gause; symbio; resource partitioning; brood; competitive exclusion; ophrys; orchid; cuckoo; barnacle; fig; pisaster; camouflag; cuscuta; mycorrhiza; sea anemone; warbler; connell; clown; epiphyt; macarthur; calotropis; prickly pear; interspecific; lichen; lice; cattle egret; interaction; starfish; host; monarch; bumblebee; pseudocopul; ectoparasite; competitive release; abingdon; tortoise; cactus
+Adaptations and environment: adaptation; stenotherm; eurytherm; hibernat; allen's rule; xerophyt; diapause; aestivat; kangaroo rat; desert; altitude sickness; opuntia; osmoregul; conformer; regulate; snow; migrat; halophyt; homeostasis; mammals from colder; hydrophyt; thermoregul; eurythermal; tropical; abiotic; biome; soil; archaebact; temperature; ecotype; euryhaline; stenohaline; physiological; organisms
+B|12|Ecosystem|1
+Productivity and decomposition: productivity; gpp; npp; decomposit; detritus; humif; fragmentation; mineralis; standing crop; net primary; detritiv; gross primary; humus; par; leaching; catabol; earthworm; kcal; secondary productiv; litter; biomass production; photosynthetically active; lignin; m-2; biosphere
+Food chain, energy flow and pyramids: food chain; trophic; pyramid; food web; energy flow; 10%; producer; consumer; lindeman; standing state; carnivore; herbivore; inverted; pyramid of; stratification; 10 percent; joules; ecosystem; primary consumer; pond ecosystem; grazing; vertical distribution; functional unit; dfc; gfc; zooplankton; phytoplankton; grasshopper; tertiary; secondary consumer; pyramids
+Succession and nutrient cycling: succession; climax; pioneer; hydrarch; xerarch; carbon cycle; phosphorus cycle; nutrient cycl; sere; biogeochemical; sedimentary; seral; phosphorus; carbon; ecological service; ecosystem service; constanza; rock; bare; robert; reservoir; hydrosere; pollinat; gaseous
+B|12|Biodiversity and Conservation|1
+Biodiversity patterns and species-area: species richness; species-area; latitudinal; rivet; paul ehrlich; edward wilson; humboldt; global species; tilman; biodiversity; diversity; genetic diversity; robert may; slope; amazon; log s; z value; rectangular hyperbola; rauwolfia; vertebrate; invertebrate; tropic; ecological diversity; reserpine; species-area relation; number of species; insects; endemic
+Loss of biodiversity: alien species; evil quartet; extinct; habitat loss; nile perch; co-extinction; over-exploit; dodo; invasion; thylacine; red list; sixth; iucn; steller; parthenium; endangered; exotic; clarias; quagga; lantana; hyacinth; passenger pigeon; coextinction; threatened; victoria; sea cow; african catfish; vulnerable; overexploit; endanger; critically
+Conservation strategies: in-situ; ex-situ; hotspot; hot spot; sacred grove; national park; biosphere reserve; seed bank; sanctuar; cryopreserv; ramsar; zoological park; wildlife safari; earth summit; rio; conservation; botanical garden; johannesburg; in situ; ex situ; world summit; buffer zone; zoo; bioprospecting; khasi; protected; convention; core zone; safari; transition; tiger; reserve; captive; johannesberg; jim corbett; western ghats
+B|12|Reproduction in Organisms|0
+Asexual and vegetative reproduction: asexual; vegetative propag; offset; gemmule; zoospore; clone; budding; binary fission; oestrus; estrus; juvenile phase; bryophyllum; eyes of potato; bamboo; monocarpic; external fertil; perennial; strobilanthes; life span; runner; internal bud; sucker; conidia; ginger; parthenogen; vegetative reprod; gametes; chromosomes in; annual
+B|12|Strategies for Enhancement in Food Production|0
+Plant and animal breeding: breeding; inbreed; tissue culture; somaclon; somatic hybrid; micropropag; biofortif; hisardale; outcross; moet; hybrid vigour; single cell protein; explant; pomato; protoplast; semi-dwarf; green revolution; heterosis; interspecific hybrid; virus-free; totipoten; poultry; dairy; bee; fish; aquacultur; livestock; superovulat; mutation breeding; variety; crop; atlas 66; sonalika; meristem; wheat; triticale; cattle; mule; spirulina; honey; pisciculture; apicultur; resistance; ir-8; sugar cane; cross-breeding; germplasm; jaya; moong; superior
+B|12|Environmental Issues|0
+Pollution and global warming: pollut; greenhouse; ozone; global warming; eutrophic; biomagnif; montreal; ultraviolet; electrostatic precip; catalytic converter; algal bloom; ddt; chipko; kyoto; cfc; dobson; deforest; joint forest; smog; bod; snow blind; noise; cng; polyblend; e-waste; snow-blind; radioactive waste; montreal protocol; particulate; jhum; kulu; scrubber; plastic; euro; sewage; heavy metal; thermal pollution; electronic waste; stratospher; bishnoi; remodel; landfill; incinerat; lead; petrol; automobile; acid rain; forest; ahmed khan; methane; unleaded; vehicles; amrita devi; soil erosion; slash; reforest; organic waste; global

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="berry" data-mode="light" data-scale="md">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#be185d" id="meta-theme-color">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/assets/bricolage-grotesque-CSj8YlpE.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/theme.js"></script>
+<title>Site overview · NEET Forecast</title>
+<meta name="description" content="Accounts and site speed, for the site's owner.">
+<meta name="robots" content="noindex">
+  <script type="module" crossorigin src="/assets/admin-DNDcfLMZ.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/prefs-BiF8eX63.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-DoAOS6C9.js">
+  <link rel="stylesheet" crossorigin href="/assets/prefs-C1zR8xcO.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-DKdZKhKS.css">
+  <link rel="stylesheet" crossorigin href="/assets/admin-D6LuXdTf.css">
+</head>
+<body class="site admin-body">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top site-top" id="top">
+  <a class="brand" href="/" aria-label="NEET Forecast home"><svg class="brand-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+      <defs>
+        <linearGradient id="nf-brand-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" style="stop-color:var(--brand-start)"/>
+          <stop offset="100%" style="stop-color:var(--brand-end)"/>
+        </linearGradient>
+        <radialGradient id="nf-brand-glow" cx="30" cy="10" r="18" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-brand-grad)"/>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="10.5" fill="url(#nf-brand-glow)"/>
+      <rect x="2.25" y="2.25" width="35.5" height="35.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="10.5" cy="11" r="2.1" fill="none" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1.4"/>
+      <circle cx="17" cy="11" r="2.1" fill="#ffffff" fill-opacity="0.48"/>
+      <circle cx="10.5" cy="17.5" r="2.1" fill="#ffffff" fill-opacity="0.34"/>
+      <line x1="29.5" y1="16.5" x2="29.5" y2="30" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
+      <path d="M 7.5 26.5 L 12 26.5 L 15 19.5 L 18.8 30 L 23.2 17 L 28.8 11.8" fill="none" stroke="#ffffff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="29.5" cy="11" r="6" fill="#ffffff" fill-opacity="0.2"/>
+      <circle cx="29.5" cy="11" r="3.6" fill="#ffffff"/>
+      <circle cx="29.5" cy="11" r="1.5" style="fill:var(--brand-end)"/>
+    </svg><span class="brand-text"><span class="brand-name"><strong>NEET</strong> Forecast</span></span></a>
+  <div class="site-actions"><button type="button" class="mode-btn" id="mode" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13Z"/></svg></button><a class="btn quiet wide-only" href="/account">Account</a><a class="btn quiet" href="/app">My papers</a></div>
+</header>
+
+<main id="main" class="admin" tabindex="-1">
+  <div class="ad-head"><h1>Site overview</h1>
+    <div class="seg" role="group" aria-label="Period" id="period"><button type="button" data-days="7" aria-pressed="false">7 days</button><button type="button" data-days="30" aria-pressed="true">30 days</button><button type="button" data-days="90" aria-pressed="false">90 days</button></div></div>
+  <div id="notes"></div>
+  <div id="overview" aria-busy="true"><div class="skel"></div><div class="skel"></div></div>
+  <section class="ad-users" id="people" hidden>
+    <div class="ad-head"><h2>People <span id="how-many"></span></h2>
+      <div class="ad-tools"><label class="sr" for="find">Search by name or email</label><input id="find" type="search" placeholder="Name or email" autocomplete="off"></div></div>
+    <div class="scroll"><table class="plain people"><thead><tr><th aria-sort="none"><button type="button" data-sort="name">Name</button></th><th>Email</th><th aria-sort="descending"><button type="button" data-sort="seen">Last here</button></th><th aria-sort="none"><button type="button" data-sort="joined">Joined</button></th><th aria-sort="none"><button type="button" data-sort="answers">Answers</button></th><th>Papers</th><th>Topics revised</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="ad-pages"><span id="range" role="status"></span><button type="button" class="btn small" id="prev">Previous</button><button type="button" class="btn small" id="next">Next</button></div>
+  </section>
+</main>
+<dialog class="viewer short" id="person" aria-labelledby="p-name"></dialog>
+<div id="tip" role="status" hidden></div>
+<footer class="legal">
+  <div class="legal-inner">
+    <p>Practice papers predicted from past papers. These are not real or leaked NEET papers. NEET Forecast is not connected with NTA or NCERT.</p>
+    <div class="legal-actions"><a class="linkish" href="/app#accuracy">Accuracy</a><a class="linkish" href="/privacy">Privacy</a><a class="linkish" href="/terms">Terms</a></div>
+  </div>
+</footer>
+</body>
+</html>
