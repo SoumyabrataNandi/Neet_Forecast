@@ -3,6 +3,7 @@ import { calm, count, OUT, reveal } from "../lib/motion";
 import { changed } from "../lib/sync";
 import type { Revision, RevisionList, RevisionState, RevisionTopic, SubjectFilter } from "../lib/types";
 import { bandCls, get, ICO, math, meta, onSearch, press, searchBox, seg, st, toast, updateRevBadge, view, type Draw } from "./core";
+import { readSwitch } from "./reading";
 import { sourceLine } from "./source";
 
 const DAY = 864e5, GAPS = [1, 3, 7, 21] as const;
@@ -35,7 +36,7 @@ export async function revise(): Promise<Draw> {
         <div class="kpi"><span>To revisit today</span><strong><b id="k-due"></b></strong><small id="k-say"></small></div>
         <div class="kpi"><span>Finished all four reviews</span><strong><b id="k-full"></b></strong><small>After 1, 3, 7 and 21 days</small></div></div>
       <div class="toolbar-card"><div class="tools">${seg("Show", "m", [["top", "Top 40"], ["all", "By chapter"], ["due", "Revisit"]], st.rmode)}${seg("Subject", "rs", (["All", "Biology", "Physics", "Chemistry"] as const).map(s => [s, s] as const), st.subject)}
-        ${searchBox("rfind", "Search notes", "Search notes or topics", st.rfind)}<button type="button" class="btn" id="rexpand" hidden>Expand all</button><button type="button" class="btn" id="rprint">${ICO.print} Print notes</button></div></div>
+        ${searchBox("rfind", "Search notes", "Search notes or topics", st.rfind)}<button type="button" class="btn" id="rexpand" hidden>Expand all</button><button type="button" class="btn" id="rprint">${ICO.print} Print notes</button>${readSwitch()}</div></div>
       <p class="count" role="status"></p><div id="notes"></div>`;
 
     const kpis = (r: RevisionList): void => {

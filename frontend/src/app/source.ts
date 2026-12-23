@@ -29,7 +29,7 @@ function openPage(r: PageRef): void {
   dialog.classList.remove("short"); shown = { r, page: r.page };
   dialog.innerHTML = `<header><div><h2 id="v-title">${esc(r.chapter)}</h2><p id="v-sub" aria-live="polite"></p></div><button type="button" class="btn small" data-v="close">Close</button></header>
     <div class="v-body" tabindex="0" aria-label="Textbook page"></div>
-    <footer><button type="button" class="btn small" data-v="-1" id="v-prev">Previous page</button><div class="v-mid"><span id="v-pgnum"></span><a class="linkish" id="v-chapter" href="#ncert">Open chapter</a></div><button type="button" class="btn small" data-v="1">Next page</button></footer>`;
+    <footer><button type="button" class="btn small" data-v="-1" id="v-prev" aria-keyshortcuts="ArrowLeft" title="Previous page (Left arrow)">Previous page</button><div class="v-mid"><span id="v-pgnum"></span><a class="linkish" id="v-chapter" href="#ncert">Open chapter</a></div><button type="button" class="btn small" data-v="1" aria-keyshortcuts="ArrowRight" title="Next page (Right arrow)">Next page</button></footer>`;
   draw(); if (!dialog.open) dialog.showModal();
 }
 /** Shows a list of questions or a short message in the same window. */

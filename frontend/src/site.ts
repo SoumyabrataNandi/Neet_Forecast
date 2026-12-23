@@ -1,13 +1,13 @@
-/** Shared by every public page: styles, the light and dark switch, and the buttons that depend on being signed in. */
+/** Shared by every public page: styles, the theme switcher, and the buttons that depend on being signed in. */
 import "./styles/app.css";
 import "./styles/site.css";
 import "./lib/beat";
 import { all, maybe } from "./lib/dom";
-import { isDark, setPref } from "./lib/prefs";
+import { wireThemePanel } from "./lib/prefs";
 import type { Me } from "./lib/types";
 
-const mode = maybe("#mode"), top = maybe("#top");
-mode?.addEventListener("click", () => setPref("mode", isDark() ? "light" : "dark", mode));
+const top = maybe("#top");
+wireThemePanel();
 addEventListener("scroll", () => top?.classList.toggle("scrolled", scrollY > 8), { passive: true });
 
 if (all("[data-in]").length) fetch("/api/auth/me").then(r => r.json() as Promise<Me>).then(m => { // already signed in, or a personal copy with no accounts

@@ -4,7 +4,7 @@ import { $, all, hit } from "../lib/dom";
 import { Field } from "../field/field";
 import type { Formation } from "../field/formations";
 import { calm, odometer, swap } from "../lib/motion";
-import { setPref } from "../lib/prefs";
+import { wireThemePanel } from "../lib/prefs";
 import { account, start, whenRefreshed } from "../lib/sync";
 import type { Meta } from "../lib/types";
 import { sawTab } from "../lib/beat";
@@ -12,6 +12,7 @@ import { accuracy } from "./accuracy";
 import { askSignIn, get, go, guest, meta, outdated, setMeta, st, TABS, toast, updateRevBadge, view, type Draw, type Tab } from "./core";
 import { ncert } from "./ncert";
 import { paper } from "./paper";
+import { showReading } from "./reading";
 import { revise } from "./revise";
 import { resetTimer, stopTimer } from "./timer";
 import { weightage } from "./weightage";
@@ -75,7 +76,7 @@ async function render(): Promise<void> {
   const slow = setTimeout(() => { if (t === token) view.innerHTML = '<div class="skel"></div><div class="skel"></div><div class="skel"></div>'; }, 250);
   try {
     const draw = await LOAD[st.tab](); clearTimeout(slow); if (t !== token) return;
-    const update = (): void => { header(); draw(); if (moved && drawn) scrollTo(0, 0); drawn = place; };
+    const update = (): void => { header(); draw(); showReading(); if (moved && drawn) scrollTo(0, 0); drawn = place; };
     if (drawn) await swap(update, moved ? "tab" : "set"); else update();
   } catch (e) {
     clearTimeout(slow); if (t !== token) return; console.error(e); header();
@@ -105,19 +106,8 @@ $("#year-form").addEventListener("submit", e => {
 $("#quick").addEventListener("click", e => { const y = hit(e, "[data-y]")?.dataset.y; if (y) { $("#year-msg").textContent = ""; $("#year").removeAttribute("aria-invalid"); go(st.tab, Number(y), 0, st.ch); } });
 
 /* ---------- theme panel ---------- */
-const themeBtn = $<HTMLButtonElement>("#theme-btn"), panel = $("#theme-panel");
-function openTheme(open: boolean, back = false): void {
-  panel.hidden = !open; themeBtn.setAttribute("aria-expanded", String(open));
-  if (open) (panel.querySelector<HTMLElement>('[data-set-theme][aria-pressed="true"]') ?? panel).focus({ preventScroll: true }); else if (back) themeBtn.focus({ preventScroll: true });
-}
-themeBtn.addEventListener("click", () => openTheme(Boolean(panel.hidden)));
+const openTheme = wireThemePanel(toast);
 $("#footer-theme").addEventListener("click", () => { scrollTo({ top: 0, behavior: calm() ? "auto" : "smooth" }); setTimeout(() => openTheme(true), 260); });
-panel.addEventListener("click", e => {
-  const b = hit(e, "button"); if (!b) return; const { setMode, setTheme, setScale } = b.dataset;
-  const said = setMode ? ["Appearance", setPref("mode", setMode, b)] : setTheme ? ["Theme", setPref("theme", setTheme, b)] : setScale ? ["Text size", setPref("scale", setScale)] : null;
-  if (said?.[1]) toast(said.join(": "));
-});
-document.addEventListener("click", e => { if (!panel.hidden && e.target instanceof Node && !panel.contains(e.target) && !themeBtn.contains(e.target)) openTheme(false); });
 
 /* ---------- scrolling and tooltips ---------- */
 const toTop = $("#to-top"), bar = $("#top"), up = (): void => scrollTo({ top: 0, behavior: calm() ? "auto" : "smooth" });
@@ -130,7 +120,15 @@ const showTip = (e: Event): void => {
   tip.style.left = `${Math.max(8, Math.min(innerWidth - tip.offsetWidth - 8, r.left + r.width / 2 - tip.offsetWidth / 2))}px`; tip.style.top = `${above ? r.top - tip.offsetHeight - 8 : r.bottom + 8}px`; tip.style.transformOrigin = above ? "bottom" : "top";
 };
 document.addEventListener("mouseover", showTip); document.addEventListener("focusin", showTip);
-document.addEventListener("keydown", e => { if (e.key === "Escape") { tip.hidden = true; if (!panel.hidden) openTheme(false, true); } });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { tip.hidden = true; return; }
+  if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+    const t = e.target;
+    if (t instanceof HTMLElement && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.closest("dialog[open]"))) return;
+    const box = document.querySelector<HTMLInputElement>("#find, #wfind, #nfind, #rfind");
+    if (box) { e.preventDefault(); box.focus(); box.select(); }
+  }
+});
 
 whenRefreshed(() => { updateRevBadge(); if (st.tab === "paper" || st.tab === "revise") void render(); });
 Promise.all([get<Meta>("/api/meta"), start()]).then(([m]) => { accountLink(); setMeta(m); st.year = m.default; route(); })

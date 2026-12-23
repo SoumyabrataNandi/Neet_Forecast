@@ -2,6 +2,7 @@ import { $, all, esc, hit, maybe, one, plural } from "../lib/dom";
 import { reveal } from "../lib/motion";
 import type { BookChapter, ChapterPages, Focus, Mark, Subject } from "../lib/types";
 import { get, math, meta, onSearch, press, searchBox, seg, st, stem, view, type Draw } from "./core";
+import { readSwitch } from "./reading";
 import { askAgain, clearPage, creditHtml, drawPage, failedHtml, officialPdf, pageHtml } from "./book";
 import { boxesHtml, openList } from "./source";
 
@@ -47,7 +48,7 @@ async function chapter(file: string): Promise<Draw> {
   return () => {
     st.subject = c.subject;
     const max = Math.max(...c.heat, 0.01), asked = c.pages.flatMap(p => p.marks).reduce((t, m) => t + (m.kind === "asked" ? m.n : 0), 0);
-    view.innerHTML = `<p class="crumb"><a href="#ncert?year=${st.year}">NCERT books</a><span>/</span><span>${esc(c.book)}</span></p>
+    view.innerHTML = `<p class="crumb"><a href="#ncert?year=${st.year}">NCERT books</a><span>/</span><span>${esc(c.book)}</span>${meta.viewer ? readSwitch() : ""}</p>
       <div class="reader"><aside><h2>${esc(c.name)}</h2><p class="note">About ${one(c.expected)} questions expected in ${st.year}. ${plural(asked, "past question")} matched to ${meta.viewer ? "exact lines" : "a page"}.</p>
         ${strip(c, max, true)}<h3>Sections by weight</h3><ol class="secs">${c.sections.map(s => `<li><a href="#pg${s.page}" data-pg="${s.page}"><span>${s.s ? esc(s.s) + " " : ""}${esc(s.t)}</span><b>${one(s.expected)}</b><small>Page ${s.printed}${s.asked ? `, asked ${plural(s.asked, "time")}` : ""}</small></a></li>`).join("")}</ol>
         ${meta.viewer ? `<div class="legend"><span><i class="key asked"></i>Asked in past papers. Select it to see the questions.</span><span><i class="key concept"></i>Likely topic in ${st.year}, not yet asked from these lines</span></div>` : ""}</aside>

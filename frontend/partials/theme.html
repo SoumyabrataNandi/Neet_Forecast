@@ -1,0 +1,53 @@
+<div class="theme-wrap">
+  <button type="button" class="theme-trigger" id="theme-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="theme-panel" aria-label="Change theme and display settings">
+    <span class="theme-dot" aria-hidden="true"></span>
+    <span class="theme-label">Theme</span>
+    <svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.5 3.5 3.5 3.5-3.5"/></svg>
+  </button>
+  <div class="theme-panel" id="theme-panel" role="dialog" aria-label="Theme and display settings" hidden>
+    <div class="tp-group">
+      <span class="tp-title">Appearance</span>
+      <div class="tp-seg" role="group" aria-label="Color mode">
+        <button type="button" data-set-mode="system" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="8" rx="1.2"/><path d="M6 13.5h4M8 11v2.5"/></svg>System</button>
+        <button type="button" data-set-mode="light" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.8"/><path d="M8 1.5v1.8M8 12.7v1.8M1.5 8h1.8M12.7 8h1.8M3.4 3.4l1.3 1.3M11.3 11.3l1.3 1.3M12.6 3.4l-1.3 1.3M4.7 11.3l-1.3 1.3"/></svg>Light</button>
+        <button type="button" data-set-mode="dark" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.6 9.8A5.2 5.2 0 0 1 6.2 3.4a5.4 5.4 0 1 0 6.4 6.4Z"/></svg>Dark</button>
+      </div>
+    </div>
+    <div class="tp-group">
+      <span class="tp-title">Color theme</span>
+      <div class="tp-swatches" role="group" aria-label="Color theme">
+        <button type="button" class="swatch-btn" data-set-theme="berry" aria-pressed="true">
+          <span class="sw-preview sw-berry" aria-hidden="true"></span>
+          <span class="sw-name">Berry</span>
+        </button>
+        <button type="button" class="swatch-btn" data-set-theme="ocean" aria-pressed="false">
+          <span class="sw-preview sw-ocean" aria-hidden="true"></span>
+          <span class="sw-name">Ocean</span>
+        </button>
+        <button type="button" class="swatch-btn" data-set-theme="botany" aria-pressed="false">
+          <span class="sw-preview sw-botany" aria-hidden="true"></span>
+          <span class="sw-name">Botany</span>
+        </button>
+        <button type="button" class="swatch-btn" data-set-theme="amber" aria-pressed="false">
+          <span class="sw-preview sw-amber" aria-hidden="true"></span>
+          <span class="sw-name">Amber</span>
+        </button>
+        <button type="button" class="swatch-btn" data-set-theme="paper" aria-pressed="false">
+          <span class="sw-preview sw-paper" aria-hidden="true"></span>
+          <span class="sw-name">Paper</span>
+        </button>
+      </div>
+    </div>
+    <div class="tp-group">
+      <span class="tp-title">Reading text size</span>
+      <div class="tp-seg" role="group" aria-label="Text size">
+        <button type="button" data-set-scale="sm" aria-pressed="false">Compact</button>
+        <button type="button" data-set-scale="md" aria-pressed="true">Default</button>
+        <button type="button" data-set-scale="lg" aria-pressed="false">Large</button>
+      </div>
+    </div>
+    <div class="tp-foot">
+      <button type="button" class="linkish tp-reset" id="theme-reset" hidden>Reset to defaults</button>
+    </div>
+  </div>
+</div>
